@@ -1,5 +1,53 @@
 [
   {
+    "dedupeKey": "job:0364d541-b458-4b6e-b416-1f33f1c72507",
+    "companyId": "company_3358a7da1cfeea0b357e4563a4e1d151",
+    "company": "Positron",
+    "companyDomain": "positron.ai",
+    "role": "Customer Engineer, Inference Systems (Mid/Senior)",
+    "applyUrl": "https://go.landed.jobs/yiadolo",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "LLM"
+    ],
+    "posted": "2026-11-26T02:56:22.719Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$1B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:2b144605-55ae-47aa-a0ac-e4b3f2681ccf",
+    "companyId": "company_48cd2559e09cff8172a0f69a9399b9b7",
+    "company": "Netskope",
+    "companyDomain": "netskope.com",
+    "role": "Manager, Solutions Engineer (Healthcare)",
+    "applyUrl": "https://go.landed.jobs/k6fwytp",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [],
+    "posted": "2026-11-26T00:14:16.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Security 50",
+      "$7.5B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:1b9107ac-6881-435a-9967-6b0ceae0f21e",
     "companyId": "company_8333eb4073192d57cffad4d658223694",
     "company": "Skydio",
@@ -96,31 +144,6 @@
     "companyBadges": [
       "YC S16",
       "$29B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:6cb2d6eb-515c-4748-8540-11fe4952266a",
-    "companyId": "company_38c0d1a14d4a7fad161691eab805119e",
-    "company": "Samsara",
-    "companyDomain": "samsara.com",
-    "role": "Solutions Integration Engineer II",
-    "applyUrl": "https://go.landed.jobs/xrd9y1d",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Canada",
-      "Chicago, IL",
-      "Seattle, WA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-11-25T21:14:03.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hardware 50",
-      "$21.7B valuation"
     ]
   },
   {
@@ -271,6 +294,322 @@
     "companyBadges": [
       "TrueUp Power 50",
       "$13.7B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:3f43f7bc-863e-4549-ad7d-a5b0189bbd8d",
+    "companyId": "company_6268792d1010ee198befb473acab3907",
+    "company": "Salesforce",
+    "companyDomain": "salesforce.com",
+    "role": "Senior Technical Architect - Voice - Contact Center",
+    "applyUrl": "https://go.landed.jobs/qnvqajx",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Chicago, IL",
+      "Atlanta, GA",
+      "Seattle, WA",
+      "Indianapolis, IN",
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "Salesforce",
+      "Kafka",
+      "GraphQL",
+      "CI/CD",
+      "infrastructure as code"
+    ],
+    "posted": "2026-11-25T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$151B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:4279c201-39bf-40ec-9e3b-c47f0efeb53c",
+    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
+    "company": "NVIDIA",
+    "companyDomain": "nvidia.com",
+    "role": "Solutions Architect, AI Software",
+    "applyUrl": "https://go.landed.jobs/t8emt6f",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Austin, TX"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [
+      "large language models",
+      "Kubernetes",
+      "model serving",
+      "RAG",
+      "fine-tuning",
+      "Python",
+      "PyTorch",
+      "TensorFlow"
+    ],
+    "posted": "2026-11-25T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$4.9T valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:59b2b772-cac6-4456-a495-0e4d309fede0",
+    "companyId": "company_38a66f9eb8b1b1888b86733e4e4f49f4",
+    "company": "Proofpoint",
+    "companyDomain": "proofpoint.com",
+    "role": "Senior Sales Engineer, Mid-Atlantic Region",
+    "applyUrl": "https://go.landed.jobs/3xblrdg",
+    "location": "Maryland, Australia +6",
+    "locations": [
+      "Maryland, Australia",
+      "North Carolina, NC",
+      "West Virginia, WV",
+      "Delaware, DE",
+      "Tennessee, TN",
+      "Alabama, NY",
+      "Virginia, South Africa"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-25T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Security 50",
+      "$12.3B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:5f10c070-5350-4fb8-8012-ce3c987ce6d3",
+    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
+    "company": "NVIDIA",
+    "companyDomain": "nvidia.com",
+    "role": "Senior Software Engineer, SimTech",
+    "applyUrl": "https://go.landed.jobs/mmvzn0x",
+    "location": "Santa Clara, CA",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "AWS",
+      "Azure"
+    ],
+    "posted": "2026-11-25T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$4.9T valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:7c4bcea8-9bac-4365-a7da-d433a2c11b3d",
+    "companyId": "company_6268792d1010ee198befb473acab3907",
+    "company": "Salesforce",
+    "companyDomain": "salesforce.com",
+    "role": "Applied AI Architect, Governance & Trust",
+    "applyUrl": "https://go.landed.jobs/oavcyld",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "New York City, NY",
+      "Massachusetts, MA",
+      "Chicago, IL",
+      "Boston, MA",
+      "Seattle, WA",
+      "Georgia",
+      "Illinois, IL",
+      "Atlanta, GA",
+      "San Francisco, CA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [
+      "Salesforce",
+      "AI agents"
+    ],
+    "posted": "2026-11-25T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$151B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:87322b2a-32f1-4f0d-956c-8df1c96b1e48",
+    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
+    "company": "NVIDIA",
+    "companyDomain": "nvidia.com",
+    "role": "System Software Engineer - Autonomous Vehicles",
+    "applyUrl": "https://go.landed.jobs/tamws7b",
+    "location": "Santa Clara, CA",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [
+      "Computer Vision"
+    ],
+    "posted": "2026-11-25T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$4.9T valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:8c035335-9add-4f16-8549-12b10721ab06",
+    "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
+    "company": "Palo Alto Networks",
+    "companyDomain": "paloaltonetworks.com",
+    "role": "Solutions Consultant, Cortex XCOR",
+    "applyUrl": "https://go.landed.jobs/ysjs8uc",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "observability",
+      "AWS",
+      "Azure",
+      "Kubernetes"
+    ],
+    "posted": "2026-11-25T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$270B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:aacc6117-ad91-4609-84f3-1b2fa73e43ba",
+    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
+    "company": "NVIDIA",
+    "companyDomain": "nvidia.com",
+    "role": "Solutions Architect, Data Center Infrastructure",
+    "applyUrl": "https://go.landed.jobs/2jgpzvl",
+    "location": "Santa Clara, CA",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-25T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$4.9T valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:b5e5580d-49a7-43b2-b0c3-23a06c76d38a",
+    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
+    "company": "NVIDIA",
+    "companyDomain": "nvidia.com",
+    "role": "Senior Network Solution Architect – AI Fabrics",
+    "applyUrl": "https://go.landed.jobs/n2bjqp3",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Santa Clara, CA",
+      "Wa, Ghana"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-11-25T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$4.9T valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:e997c5f3-2560-4ed6-a887-4571819c5abd",
+    "companyId": "company_6268792d1010ee198befb473acab3907",
+    "company": "Salesforce",
+    "companyDomain": "salesforce.com",
+    "role": "Principal Architect Evangelist",
+    "applyUrl": "https://go.landed.jobs/krq8lms",
+    "location": "Atlanta, GA · Indianapolis, IN",
+    "locations": [
+      "Atlanta, GA",
+      "Indianapolis, IN"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "principal",
+    "skills": [
+      "Salesforce",
+      "AI agents"
+    ],
+    "posted": "2026-11-25T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$151B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:f23d7511-f5b8-4961-81c5-9c91b1b87343",
+    "companyId": "company_6268792d1010ee198befb473acab3907",
+    "company": "Salesforce",
+    "companyDomain": "salesforce.com",
+    "role": "Senior Solution Engineer - Nonprofits",
+    "applyUrl": "https://go.landed.jobs/934igsh",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "McLean, VA",
+      "Washington, VA",
+      "Wa, Ghana",
+      "Austin, TX",
+      "California, CA",
+      "Washington, WA",
+      "New York City, NY"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "Salesforce",
+      "AI agents"
+    ],
+    "posted": "2026-11-25T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$151B valuation"
     ]
   },
   {
@@ -639,6 +978,279 @@
     ]
   },
   {
+    "dedupeKey": "job:0afa4d28-2efb-49ca-8e1f-28f8f29ed84c",
+    "companyId": "company_a8ba89e0fdb5a6e1ac1ee6ccce7cb058",
+    "company": "CrowdStrike",
+    "companyDomain": "crowdstrike.com",
+    "role": "Corporate Sales Engineer",
+    "applyUrl": "https://go.landed.jobs/2v5bt0z",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [
+      "AWS",
+      "Azure"
+    ],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Cloud Infra 50",
+      "$194B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:0c7ca649-8e37-4b54-a76d-03099386bdeb",
+    "companyId": "company_b5b63142bc58c6ae10cf40c55a7d7855",
+    "company": "KLA",
+    "companyDomain": "kla.com",
+    "role": "Customer Engagement Applications Engineer - SFS",
+    "applyUrl": "https://go.landed.jobs/ii4nfga",
+    "location": "Austin, TX",
+    "locations": [
+      "Austin, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "entry",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$239B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:210dbb15-8ccd-4fdf-afbf-5e6ea3f20fc3",
+    "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
+    "company": "Palo Alto Networks",
+    "companyDomain": "paloaltonetworks.com",
+    "role": "Domain Consultant (Cortex)",
+    "applyUrl": "https://go.landed.jobs/cpcmzl3",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Atlanta, GA",
+      "Raleigh, NC",
+      "Jacksonville, FL"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$270B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:45070ec7-098a-4293-88f1-55c7dc158e5b",
+    "companyId": "company_b5b63142bc58c6ae10cf40c55a7d7855",
+    "company": "KLA",
+    "companyDomain": "kla.com",
+    "role": "Customer Engagement Applications Engineer - eBeam Metrology",
+    "applyUrl": "https://go.landed.jobs/tbpo5ns",
+    "location": "Austin, TX",
+    "locations": [
+      "Austin, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$239B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:7c7c0e55-8314-4c92-9276-6f9f738e666a",
+    "companyId": "company_b5f69449ca7b530e0650630af1e38abc",
+    "company": "Broadcom",
+    "companyDomain": "broadcom.com",
+    "role": "Global Solution Architect - ValueOps - Remote",
+    "applyUrl": "https://go.landed.jobs/ecexawk",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US",
+      "New York City, NY"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$1.9T valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:863d096d-a31a-498a-98f2-58665380901a",
+    "companyId": "company_b5b63142bc58c6ae10cf40c55a7d7855",
+    "company": "KLA",
+    "companyDomain": "kla.com",
+    "role": "Customer Engagement Applications Engineer - eBeam Review",
+    "applyUrl": "https://go.landed.jobs/v2pftxl",
+    "location": "Austin, TX",
+    "locations": [
+      "Austin, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$239B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:978c0253-2576-4b70-b262-616b89eb92bf",
+    "companyId": "company_b5b63142bc58c6ae10cf40c55a7d7855",
+    "company": "KLA",
+    "companyDomain": "kla.com",
+    "role": "Customer Engagement Applications Engineer - SFS applications",
+    "applyUrl": "https://go.landed.jobs/wbmhctg",
+    "location": "Austin, TX",
+    "locations": [
+      "Austin, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$239B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:9a390787-9574-4783-bcfc-06ee8a08f1f1",
+    "companyId": "company_c26456e17d213224adcbf8ab7cf545a7",
+    "company": "ASML",
+    "companyDomain": "asml.com",
+    "role": "Field Applications Engineer",
+    "applyUrl": "https://go.landed.jobs/6gf7bc0",
+    "location": "Albany, NY",
+    "locations": [
+      "Albany, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$632B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:bfa0e778-1081-44cc-a553-612324f075c4",
+    "companyId": "company_b5b63142bc58c6ae10cf40c55a7d7855",
+    "company": "KLA",
+    "companyDomain": "kla.com",
+    "role": "Customer Engagement Applications Engineer",
+    "applyUrl": "https://go.landed.jobs/8bfusq3",
+    "location": "Phoenix, AZ",
+    "locations": [
+      "Phoenix, AZ"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "entry",
+    "skills": [],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$239B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:cc13a8ee-14d6-4f4e-a0a8-708f7aa3e690",
+    "companyId": "company_b5f69449ca7b530e0650630af1e38abc",
+    "company": "Broadcom",
+    "companyDomain": "broadcom.com",
+    "role": "Federal ValueOps Solution Consultant / Principal Solution Engineer",
+    "applyUrl": "https://go.landed.jobs/dg80zfs",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "principal",
+    "skills": [],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$1.9T valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:ffce3ad1-5cb7-405c-9b4e-8986a81d07a8",
+    "companyId": "company_c26456e17d213224adcbf8ab7cf545a7",
+    "company": "ASML",
+    "companyDomain": "asml.com",
+    "role": "Field Applications Engineer",
+    "applyUrl": "https://go.landed.jobs/r7uxxvm",
+    "location": "Boise, ID",
+    "locations": [
+      "Boise, ID"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [
+      "node"
+    ],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$632B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:52b9fa2b-4fbb-426a-9127-28a40e4f8fcd",
     "companyId": "company_6cd957379a1b5ae0fdd1bfa0636841b4",
     "company": "Together AI",
@@ -989,6 +1601,166 @@
     ]
   },
   {
+    "dedupeKey": "job:74f5c7e8-c2ea-4357-aac4-9f9b29c03279",
+    "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
+    "company": "Palo Alto Networks",
+    "companyDomain": "paloaltonetworks.com",
+    "role": "Solutions Consultant",
+    "applyUrl": "https://go.landed.jobs/zbemepr",
+    "location": "Boston, MA",
+    "locations": [
+      "Boston, MA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-23T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$270B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:97709bc8-af3e-402d-adbd-cac30f159bc5",
+    "companyId": "company_c964ecf636b967c61e4031e1fc090998",
+    "company": "ServiceTitan",
+    "companyDomain": "servicetitan.com",
+    "role": "Associate Solutions Architect",
+    "applyUrl": "https://go.landed.jobs/jqydol3",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [
+      "SQL",
+      "Salesforce"
+    ],
+    "posted": "2026-11-23T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "$7.9B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:a9caaf0f-a38e-425d-b46d-6ad70fdefafd",
+    "companyId": "company_a8ba89e0fdb5a6e1ac1ee6ccce7cb058",
+    "company": "CrowdStrike",
+    "companyDomain": "crowdstrike.com",
+    "role": "Regional Sales Engineer (Remote)",
+    "applyUrl": "https://go.landed.jobs/8599dsl",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "AWS",
+      "Azure"
+    ],
+    "posted": "2026-11-23T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Cloud Infra 50",
+      "$194B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:aa7d8de9-3f2c-4f77-9197-e6b49a01f2bf",
+    "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
+    "company": "Palo Alto Networks",
+    "companyDomain": "paloaltonetworks.com",
+    "role": "Global Solutions Architect – AI Security",
+    "applyUrl": "https://go.landed.jobs/9ns63cb",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "AWS",
+      "Azure",
+      "LLM",
+      "PyTorch",
+      "TensorFlow",
+      "Python",
+      "Terraform"
+    ],
+    "posted": "2026-11-23T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$270B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:d0b5a0ba-5a4d-4c2e-b3ca-6f79604f8415",
+    "companyId": "company_6268792d1010ee198befb473acab3907",
+    "company": "Salesforce",
+    "companyDomain": "salesforce.com",
+    "role": "Sr. Director, Architect - Availability & Resiliency",
+    "applyUrl": "https://go.landed.jobs/gjzytbl",
+    "location": "McLean, VA +3",
+    "locations": [
+      "McLean, VA",
+      "New York City, NY",
+      "Burlington, MA",
+      "Indianapolis, IN"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "director",
+    "skills": [
+      "Salesforce",
+      "AWS",
+      "Azure"
+    ],
+    "posted": "2026-11-23T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$151B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:dc21eb23-a3df-45ba-a026-ba51bac0394b",
+    "companyId": "company_c26456e17d213224adcbf8ab7cf545a7",
+    "company": "ASML",
+    "companyDomain": "asml.com",
+    "role": "Senior OPC Field Applications Engineer",
+    "applyUrl": "https://go.landed.jobs/7gz8jbq",
+    "location": "Austin, TX",
+    "locations": [
+      "Austin, TX"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-23T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$632B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:680e6c60-ca81-46ac-97b6-3983a957c0cd",
     "companyId": "company_6cd957379a1b5ae0fdd1bfa0636841b4",
     "company": "Together AI",
@@ -1042,6 +1814,29 @@
     "companyBadges": [
       "TrueUp Hot 200",
       "$8.3B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:de620474-db79-4391-ae02-29f948b57959",
+    "companyId": "company_c27504569443304f08e446a8921f7917",
+    "company": "F5",
+    "companyDomain": "f5.com",
+    "role": "Senior Solutions Engineer - Major Accounts",
+    "applyUrl": "https://go.landed.jobs/al960hs",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-21T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Security 50",
+      "$22.9B valuation"
     ]
   },
   {
@@ -1533,11 +2328,111 @@
     ]
   },
   {
+    "dedupeKey": "job:48482e16-11ac-4195-9297-0d7cf0eeac86",
+    "companyId": "company_24518088d9929534199e88eb0d2a46cc",
+    "company": "Analog Devices",
+    "companyDomain": "analog.com",
+    "role": "Staff Field Applications Engineer - Instrumentation",
+    "applyUrl": "https://go.landed.jobs/9bi2jew",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Home, WA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "staff",
+    "skills": [
+      "Python",
+      "go"
+    ],
+    "posted": "2026-11-20T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:6bd1da13-d039-45a9-84ec-38858e5f5710",
+    "companyId": "company_496a9a7de0a1eb537f6db5d919ea81a0",
+    "company": "Intel",
+    "companyDomain": "intel.com",
+    "role": "AI GPU Solution Architect",
+    "applyUrl": "https://go.landed.jobs/gbf2afr",
+    "location": "Hillsboro, OR",
+    "locations": [
+      "Hillsboro, OR"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [],
+    "posted": "2026-11-20T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$455B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:9b8a7917-c192-4249-a32e-269efce1dd2c",
+    "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
+    "company": "Palo Alto Networks",
+    "companyDomain": "paloaltonetworks.com",
+    "role": "Sr Director, Technical Marketing Engineering (NetSec)",
+    "applyUrl": "https://go.landed.jobs/1cca9cu",
+    "location": "California, CA",
+    "locations": [
+      "California, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "director",
+    "skills": [
+      "go",
+      "AWS",
+      "Azure"
+    ],
+    "posted": "2026-11-20T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$270B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:ea0678b1-02b3-463c-95da-c54fabac469c",
+    "companyId": "company_0540d28255fa04e676793ae3b30a7db8",
+    "company": "Zoom",
+    "companyDomain": "zoom.com",
+    "role": "Solutions Engineer",
+    "applyUrl": "https://go.landed.jobs/03wo6vy",
+    "location": "US · New York City, NY",
+    "locations": [
+      "US",
+      "New York City, NY"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-20T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "$28.2B valuation",
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:6ed99d91-eb22-49c6-bc57-f8ed7d841362",
     "companyId": "company_505aadec12321d72d448e7366c49ab96",
     "company": "Databricks",
     "companyDomain": "databricks.com",
-    "role": "Solutions Architect - Public Sector (Manufacturing / Supply Chain)",
+    "role": "Sr. Solutions Architect - Public Sector (Manufacturing / Supply Chain)",
     "applyUrl": "https://go.landed.jobs/119hg52",
     "location": "🌐 Remote (US)",
     "locations": [
@@ -1547,7 +2442,7 @@
     "remote": "remote",
     "region": "remote",
     "family": "developer_relations_solutions",
-    "level": "",
+    "level": "senior",
     "skills": [
       "Databricks",
       "Python",
@@ -1951,6 +2846,30 @@
     "companyBadges": [
       "TrueUp Hot 200",
       "$13B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:883e863b-d6ee-4c32-9605-150f83b28d7a",
+    "companyId": "company_24518088d9929534199e88eb0d2a46cc",
+    "company": "Analog Devices",
+    "companyDomain": "analog.com",
+    "role": "Senior Product Applications Engineer",
+    "applyUrl": "https://go.landed.jobs/xfw6nqt",
+    "location": "Wilmington, MA · Durham, NC",
+    "locations": [
+      "Wilmington, MA",
+      "Durham, NC"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-19T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "Public"
     ]
   },
   {
@@ -2868,6 +3787,30 @@
     ]
   },
   {
+    "dedupeKey": "job:f42fdcd2-1ff5-4f3d-ae20-4e113818298d",
+    "companyId": "company_496a9a7de0a1eb537f6db5d919ea81a0",
+    "company": "Intel",
+    "companyDomain": "intel.com",
+    "role": "Sr. Manager, Intel vPro Enterprise Deployments",
+    "applyUrl": "https://go.landed.jobs/u1e1kmj",
+    "location": "Hillsboro, OR · Folsom, CA",
+    "locations": [
+      "Hillsboro, OR",
+      "Folsom, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "staff",
+    "skills": [],
+    "posted": "2026-11-17T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$455B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:79a6d767-821a-4380-acf9-8d68525eec71",
     "companyId": "company_836ffd48c7b0e62aeefda44a2ffcbb1c",
     "company": "Anduril Industries",
@@ -3281,6 +4224,34 @@
     "companyBadges": [
       "TrueUp Hardware 50",
       "$1.4T valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:50873b42-4dbd-4f5b-9ec1-2c06a2061785",
+    "companyId": "company_a8ba89e0fdb5a6e1ac1ee6ccce7cb058",
+    "company": "CrowdStrike",
+    "companyDomain": "crowdstrike.com",
+    "role": "Principal, Security Solutions Platform Architect (Remote)",
+    "applyUrl": "https://go.landed.jobs/yjxp7bw",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "principal",
+    "skills": [
+      "AWS",
+      "Azure",
+      "AI agents",
+      "natural language processing"
+    ],
+    "posted": "2026-11-16T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Cloud Infra 50",
+      "$194B valuation"
     ]
   },
   {
@@ -3716,43 +4687,6 @@
     ]
   },
   {
-    "dedupeKey": "job:13fb39ee-8363-4030-b161-d09d29468073",
-    "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
-    "company": "Palo Alto Networks",
-    "companyDomain": "paloaltonetworks.com",
-    "role": "Sr Domain Consultant",
-    "applyUrl": "https://go.landed.jobs/3eknplj",
-    "location": "Charlotte, NC +2",
-    "locations": [
-      "Charlotte, NC",
-      "Baltimore, MD",
-      "Philadelphia, PA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "sales_business_development",
-    "level": "senior",
-    "skills": [
-      "pre-sales/sales engineering",
-      "L2-L4 Networking",
-      "NGFW",
-      "Network Security",
-      "SASE",
-      "SD-WAN",
-      "CASB",
-      "Proxy",
-      "DLP",
-      "BYOD Solutions",
-      "On-Premise and Cloud-Delivered Network Security Technologies"
-    ],
-    "posted": "2026-11-13T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$270B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:18c00e0a-78f3-425f-9f41-d791403a3172",
     "companyId": "company_24518088d9929534199e88eb0d2a46cc",
     "company": "Analog Devices",
@@ -3824,59 +4758,28 @@
     ]
   },
   {
-    "dedupeKey": "job:c64ee469-3e8f-4fa6-9016-177ac6514822",
-    "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
-    "company": "Palo Alto Networks",
-    "companyDomain": "paloaltonetworks.com",
-    "role": "Domain Consultant 1",
-    "applyUrl": "https://go.landed.jobs/dw0f1p5",
-    "location": "🌐 Remote (US)",
+    "dedupeKey": "job:ffbfe092-2cc8-43fc-9d8c-c2f78bf3bd41",
+    "companyId": "company_c26456e17d213224adcbf8ab7cf545a7",
+    "company": "ASML",
+    "companyDomain": "asml.com",
+    "role": "Senior Applications Engineer",
+    "applyUrl": "https://go.landed.jobs/so6u28g",
+    "location": "US",
     "locations": [
-      "Baltimore, MD"
+      "US"
     ],
-    "remote": "remote",
-    "region": "remote",
+    "remote": "",
+    "region": "us",
     "family": "developer_relations_solutions",
     "level": "senior",
-    "skills": [],
-    "posted": "2026-11-13T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$270B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:d610d5e0-bfa2-4389-8686-10d5a32a1008",
-    "companyId": "company_6268792d1010ee198befb473acab3907",
-    "company": "Salesforce",
-    "companyDomain": "salesforce.com",
-    "role": "Distinguished/Principal Platform Solution Engineer - Data Foundations",
-    "applyUrl": "https://go.landed.jobs/i5wy7st",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Chicago, IL",
-      "Boston, MA",
-      "New York City, NY",
-      "Atlanta, GA",
-      "Dallas, TX",
-      "San Francisco, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "principal",
     "skills": [
-      "Java",
-      "LLMs",
-      "AI agents",
-      "Salesforce"
+      "Python"
     ],
     "posted": "2026-11-13T00:00:00.000Z",
     "companyTier": "A",
     "companyBadges": [
       "TrueUp Power 50",
-      "$151B valuation"
+      "$632B valuation"
     ]
   },
   {
@@ -4166,183 +5069,6 @@
     ]
   },
   {
-    "dedupeKey": "job:2d5f4c6a-842a-417f-b96a-841944ff201c",
-    "companyId": "company_b5b63142bc58c6ae10cf40c55a7d7855",
-    "company": "KLA",
-    "companyDomain": "kla.com",
-    "role": "Director, Technical Engagement",
-    "applyUrl": "https://go.landed.jobs/3io06go",
-    "location": "Austin, TX",
-    "locations": [
-      "Austin, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "director",
-    "skills": [],
-    "posted": "2026-11-12T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$239B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:3f396029-aac9-4fe1-aa9f-07f7de125833",
-    "companyId": "company_b5b63142bc58c6ae10cf40c55a7d7855",
-    "company": "KLA",
-    "companyDomain": "kla.com",
-    "role": "North America Inspection Technical Engagement Manager",
-    "applyUrl": "https://go.landed.jobs/nba4xz6",
-    "location": "Austin, TX",
-    "locations": [
-      "Austin, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-11-12T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$239B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:79fac071-04b1-40dd-bb27-77e7f09ec758",
-    "companyId": "company_6268792d1010ee198befb473acab3907",
-    "company": "Salesforce",
-    "companyDomain": "salesforce.com",
-    "role": "Senior/Lead Platform Solution Engineer - Data Foundations",
-    "applyUrl": "https://go.landed.jobs/nc6jken",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "San Francisco, CA",
-      "California, CA",
-      "Austin, TX"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "Java",
-      "LLMs",
-      "AI agents",
-      "Salesforce"
-    ],
-    "posted": "2026-11-12T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$151B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:800d686d-9f24-4f86-aca1-c88258f356f6",
-    "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
-    "company": "Palo Alto Networks",
-    "companyDomain": "paloaltonetworks.com",
-    "role": "Sr. Technical Product Engineer (Cortex)",
-    "applyUrl": "https://go.landed.jobs/fi7ote0",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "principal",
-    "skills": [],
-    "posted": "2026-11-12T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$270B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:8de7137a-5e3f-4092-8803-cb57b4f274ea",
-    "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
-    "company": "Palo Alto Networks",
-    "companyDomain": "paloaltonetworks.com",
-    "role": "Domain Consultant - SecOps and NGFW",
-    "applyUrl": "https://go.landed.jobs/flkwe8d",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Oklahoma City, OK",
-      "St. Louis, MO",
-      "Kansas City, MO"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-11-12T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$270B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:9dd4d5a6-18f2-4eb3-8f85-134638e1810a",
-    "companyId": "company_b5b63142bc58c6ae10cf40c55a7d7855",
-    "company": "KLA",
-    "companyDomain": "kla.com",
-    "role": "North America Technical Engagement Manager (TEM)",
-    "applyUrl": "https://go.landed.jobs/n54gn70",
-    "location": "Austin, TX",
-    "locations": [
-      "Austin, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-11-12T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$239B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:a26477a9-4f74-4370-b930-ec92625cc7a1",
-    "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
-    "company": "Palo Alto Networks",
-    "companyDomain": "paloaltonetworks.com",
-    "role": "Domain Consultant, Southwest",
-    "applyUrl": "https://go.landed.jobs/sv4ey4m",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Phoenix, AZ"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "enterprise deals",
-      "AWS",
-      "Azure",
-      "Python",
-      "javascript",
-      "Go"
-    ],
-    "posted": "2026-11-12T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$270B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:dc904a36-fd0c-454a-90a6-a6db05af2921",
     "companyId": "company_836ffd48c7b0e62aeefda44a2ffcbb1c",
     "company": "Anduril Industries",
@@ -4392,30 +5118,6 @@
     ]
   },
   {
-    "dedupeKey": "job:4c104465-a696-4f53-98bf-410ea61951bf",
-    "companyId": "company_9ea79d0d119ecb49ac45fb78f11ecb30",
-    "company": "Zscaler",
-    "companyDomain": "zscaler.com",
-    "role": "Senior Sales Engineer - Enterprise, Michigan",
-    "applyUrl": "https://go.landed.jobs/l814avw",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Michigan, MI",
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-11T17:46:51.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Security 50",
-      "$24.4B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:f72b75b8-87cf-4c84-a89e-3c55590082a6",
     "companyId": "company_ab6dbf28b31577a984afd46b4edc3065",
     "company": "Qualcomm",
@@ -4440,29 +5142,6 @@
     "companyBadges": [
       "TrueUp Power 50",
       "$155B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:59579c7c-a0ab-42c9-9203-822dfeec015d",
-    "companyId": "company_e7173bdc8f00bdcbc52f9d3111b6f4b6",
-    "company": "Choco",
-    "companyDomain": "choco.com",
-    "role": "Solutions Engineer (Integrations)",
-    "applyUrl": "https://go.landed.jobs/3f0rrz0",
-    "location": "Chicago, IL",
-    "locations": [
-      "Chicago, IL"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "entry",
-    "skills": [],
-    "posted": "2026-11-11T15:25:07.413Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Marketplace 50",
-      "$1.2B valuation"
     ]
   },
   {
@@ -4518,1168 +5197,205 @@
     ]
   },
   {
-    "dedupeKey": "job:6601eb4c-4f03-4690-81b1-ce35327219d0",
-    "companyId": "company_6268792d1010ee198befb473acab3907",
-    "company": "Salesforce",
-    "companyDomain": "salesforce.com",
-    "role": "Life Sciences Product Liaison Senior Director",
-    "applyUrl": "https://go.landed.jobs/epogvrz",
-    "location": "🌐 Remote (US)",
+    "dedupeKey": "job:f10e41eb-fa08-48fb-b6a9-0792525167bb",
+    "companyId": "company_e96935dc34ea0b379466da7da9a2cbb8",
+    "company": "Equinix",
+    "companyDomain": "equinix.com",
+    "role": "Interconnection Sales Specialist (Commercial)",
+    "applyUrl": "https://go.landed.jobs/6sdcuou",
+    "location": "Redwood City, CA · Denver, CO",
     "locations": [
-      "Chicago, IL",
-      "Pennsylvania, PA",
-      "New York, NY",
-      "California, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "director",
-    "skills": [
-      "Salesforce",
-      "AI agents"
-    ],
-    "posted": "2026-11-11T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$151B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:961d5614-a949-4531-a1f8-fdc35f93719c",
-    "companyId": "company_6268792d1010ee198befb473acab3907",
-    "company": "Salesforce",
-    "companyDomain": "salesforce.com",
-    "role": "Life Sciences Product Liaison Director",
-    "applyUrl": "https://go.landed.jobs/alawaw8",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Indianapolis, IN",
-      "Tampa, FL",
-      "Washington, WA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "director",
-    "skills": [
-      "Salesforce",
-      "AI agents"
-    ],
-    "posted": "2026-11-11T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$151B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:fcff5b05-ea7e-41be-ac75-ff8fcb5f8d41",
-    "companyId": "company_b5b63142bc58c6ae10cf40c55a7d7855",
-    "company": "KLA",
-    "companyDomain": "kla.com",
-    "role": "Customer Engagement Applications Engineer",
-    "applyUrl": "https://go.landed.jobs/doirgzo",
-    "location": "Chandler, AZ",
-    "locations": [
-      "Chandler, AZ"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-11-11T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$239B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:d141fdb3-b981-4fa8-8619-caa06a6b88a2",
-    "companyId": "company_377ba8161427409a2ea78ff74c54bcfe",
-    "company": "Eve",
-    "companyDomain": "eve.legal",
-    "role": "Senior CRM Solutions Architect",
-    "applyUrl": "https://go.landed.jobs/l3gmlaz",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "go",
-      "Python",
-      "JavaScript",
-      "Salesforce",
-      "HubSpot",
-      "AI agents"
-    ],
-    "posted": "2026-11-10T23:02:34.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Future of Work 50",
-      "$1B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:e9ff8495-e02f-44e9-aada-0c06acde2827",
-    "companyId": "company_221c41f34f39ae924362c24ae50580ae",
-    "company": "Legora",
-    "companyDomain": "legora.com",
-    "role": "Principal Solutions Architect, NYC",
-    "applyUrl": "https://go.landed.jobs/trks85e",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "principal",
-    "skills": [],
-    "posted": "2026-11-10T21:36:01.244Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "YC W24",
-      "$5.5B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:fe33fc88-040f-4ee4-ae9a-38ad49b7c84a",
-    "companyId": "company_08a07ef1a38da36f3dd7ae9ba6b2e71c",
-    "company": "Temporal Technologies",
-    "companyDomain": "temporal.io",
-    "role": "Senior Developer Success Engineer",
-    "applyUrl": "https://go.landed.jobs/me63aan",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "New York City, NY",
-      "Austin, TX",
-      "Dallas, TX",
-      "Boston, MA",
-      "Raleigh, NC"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "Go",
-      "Python",
-      "Java",
-      "Kubernetes",
-      "Docker",
-      "Prometheus"
-    ],
-    "posted": "2026-11-10T21:05:22.067Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$12.6B valuation",
-      "Series D"
-    ]
-  },
-  {
-    "dedupeKey": "job:8453ba05-7938-459e-9e25-a9198e15b7c4",
-    "companyId": "company_682bc7133c8585ec87f978b6060a38c1",
-    "company": "Teleport",
-    "companyDomain": "goteleport.com",
-    "role": "Solutions Engineer - West Coast",
-    "applyUrl": "https://go.landed.jobs/ywi4nps",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [
-      "containers",
-      "IaC",
-      "LLMs",
-      "vector databases",
-      "Kubernetes"
-    ],
-    "posted": "2026-11-10T20:45:58.297Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Remote 200",
-      "$1.1B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:fccfeff1-7f04-4a31-b6e0-11461de77892",
-    "companyId": "company_682bc7133c8585ec87f978b6060a38c1",
-    "company": "Teleport",
-    "companyDomain": "goteleport.com",
-    "role": "Staff Solutions Engineer - West Coast",
-    "applyUrl": "https://go.landed.jobs/ebm6aij",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "staff",
-    "skills": [
-      "containers",
-      "IaC",
-      "LLMs",
-      "vector databases",
-      "Kubernetes"
-    ],
-    "posted": "2026-11-10T20:43:47.604Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Remote 200",
-      "$1.1B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:63c3ba7e-f389-493d-9f2b-29af1180eec8",
-    "companyId": "company_0f370f5f4cd52a2ced02692095c66062",
-    "company": "Vanta",
-    "companyDomain": "vanta.com",
-    "role": "Solutions Engineer, Mid-Market",
-    "applyUrl": "https://go.landed.jobs/yytjgxv",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [
-      "AWS",
-      "Google Cloud",
-      "Azure"
-    ],
-    "posted": "2026-11-10T20:07:58.310Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "YC W18",
-      "$4.2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:b6da992e-d6b9-4178-883e-d2f5b686da44",
-    "companyId": "company_bcafe00004ab4360110a2c8857a2acaa",
-    "company": "Simile",
-    "companyDomain": "simile.ai",
-    "role": "Deployment Strategist - Healthcare",
-    "applyUrl": "https://go.landed.jobs/76khs59",
-    "location": "New York City, NY · San Francisco, CA",
-    "locations": [
-      "New York City, NY",
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [],
-    "posted": "2026-11-10T18:51:16.419Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:d9a8387a-8fa7-4e09-bf4d-29c61fe41b14",
-    "companyId": "company_bcafe00004ab4360110a2c8857a2acaa",
-    "company": "Simile",
-    "companyDomain": "simile.ai",
-    "role": "Deployment Strategist - Financial Services",
-    "applyUrl": "https://go.landed.jobs/jw4l3au",
-    "location": "New York City, NY · San Francisco, CA",
-    "locations": [
-      "New York City, NY",
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [],
-    "posted": "2026-11-10T18:50:23.151Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:4633a649-8070-4424-a0b7-6f9c6fee84da",
-    "companyId": "company_e550cf8bae3f0d98d405838238702947",
-    "company": "Motive",
-    "companyDomain": "gomotive.com",
-    "role": "Director, Customer Engineering",
-    "applyUrl": "https://go.landed.jobs/fy3fyg6",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "director",
-    "skills": [],
-    "posted": "2026-11-10T17:28:17.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$2.9B valuation",
-      "Series F"
-    ]
-  },
-  {
-    "dedupeKey": "job:232568be-2f2c-49f5-bfed-b3c528fc3519",
-    "companyId": "company_8fe9b30d92d73dc8ed58dcd22019720f",
-    "company": "Western Digital",
-    "companyDomain": "westerndigital.com",
-    "role": "Kinaxis Solution Architect - Supply Chain Planning",
-    "applyUrl": "https://go.landed.jobs/81pe7tf",
-    "location": "San Jose, CA",
-    "locations": [
-      "San Jose, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "SQL",
-      "Tableau",
-      "Power BI"
-    ],
-    "posted": "2026-11-10T16:39:00.342Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$188B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:3a0adbae-5971-4fdc-a300-08fabdf61ccc",
-    "companyId": "company_aceab037d62565779bb09c183a4793c8",
-    "company": "Cribl",
-    "companyDomain": "cribl.io",
-    "role": "Sales Engineer, Global System Integrators (GSIs)",
-    "applyUrl": "https://go.landed.jobs/xyh29xk",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US",
-      "New York City, NY"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [],
-    "posted": "2026-11-10T16:24:58.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp SaaS 50",
-      "$3.5B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:9c12addb-ae28-4cdd-b9b3-a1c5902404be",
-    "companyId": "company_067a3ff791863417522f914224a554a8",
-    "company": "Cloudflare",
-    "companyDomain": "cloudflare.com",
-    "role": "Senior Customer Engineer, Majors - NE",
-    "applyUrl": "https://go.landed.jobs/5pz8wrg",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "go"
-    ],
-    "posted": "2026-11-10T16:22:19.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Remote 200",
-      "$99B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:35626876-cef4-45ee-b347-ec5b02cd86af",
-    "companyId": "company_9ea79d0d119ecb49ac45fb78f11ecb30",
-    "company": "Zscaler",
-    "companyDomain": "zscaler.com",
-    "role": "Principal Specialist Sales Engineer, Data Security - Federal / Fed Civ",
-    "applyUrl": "https://go.landed.jobs/41mo11t",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "principal",
-    "skills": [],
-    "posted": "2026-11-10T15:41:37.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Security 50",
-      "$24.4B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:c4fc592a-3342-4ecc-bd09-d6e846e38fdc",
-    "companyId": "company_9facb1e63562260c80259e43c6c155fb",
-    "company": "HiBob",
-    "companyDomain": "hibob.com",
-    "role": "Pre-Sales Solution Architect",
-    "applyUrl": "https://go.landed.jobs/0tnb3lh",
-    "location": "🌐 Remote (UK)",
-    "locations": [
-      "UK"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [
-      "APIs",
-      "JSON",
-      "webhooks",
-      "enterprise integrations",
-      "troubleshooting authentication and data flows",
-      "prototyping AI integrations",
-      "MCP",
-      "integration and workflow automation platforms"
-    ],
-    "posted": "2026-11-10T09:47:50.918Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$2.5B valuation",
-      "Series D"
-    ]
-  },
-  {
-    "dedupeKey": "job:38151152-ef97-432e-ad30-63c0166afeea",
-    "companyId": "company_2688e000e0491926ab2750639c7aebf9",
-    "company": "Datadog",
-    "companyDomain": "datadoghq.com",
-    "role": "Technical Account Manager 2 - New York",
-    "applyUrl": "https://go.landed.jobs/dwjvikg",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [
-      "Datadog",
-      "AWS",
-      "Azure",
-      "Python",
-      "Javascript",
-      "Go",
-      "Ruby",
-      "PHP",
-      "CI/CD",
-      "Kubernetes",
-      "Docker"
-    ],
-    "posted": "2026-11-10T09:35:54.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp SaaS 50",
-      "$95.4B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:44278f48-067c-4af9-8002-e0dd3bba679b",
-    "companyId": "company_9facb1e63562260c80259e43c6c155fb",
-    "company": "HiBob",
-    "companyDomain": "hibob.com",
-    "role": "Senior Sales Engineer - UK Payroll",
-    "applyUrl": "https://go.landed.jobs/ifsp620",
-    "location": "🌐 Remote (UK)",
-    "locations": [
-      "UK"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "sales_business_development",
-    "level": "senior",
-    "skills": [
-      "Sales Engineering",
-      "Solutions Consulting",
-      "UK payroll expertise",
-      "data flows",
-      "APIs",
-      "migration considerations",
-      "security requirements"
-    ],
-    "posted": "2026-11-10T09:33:03.289Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$2.5B valuation",
-      "Series D"
-    ]
-  },
-  {
-    "dedupeKey": "job:0b67e1d5-6aca-4d3f-a039-7c342c5d6c13",
-    "companyId": "company_b5b63142bc58c6ae10cf40c55a7d7855",
-    "company": "KLA",
-    "companyDomain": "kla.com",
-    "role": "Regional Development Applications Engineer - eBeam",
-    "applyUrl": "https://go.landed.jobs/br5qhfk",
-    "location": "Austin, TX",
-    "locations": [
-      "Austin, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "entry",
-    "skills": [],
-    "posted": "2026-11-10T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$239B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:25fefcb2-9575-4943-8b5c-14bf85e9dcd3",
-    "companyId": "company_1a1f1762241d4347f22ce5defa6ebcc5",
-    "company": "Applied Materials",
-    "companyDomain": "appliedmaterials.com",
-    "role": "Process Support Engineer II",
-    "applyUrl": "https://go.landed.jobs/vadyd1e",
-    "location": "Hillsboro, OR",
-    "locations": [
-      "Hillsboro, OR"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-11-10T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$403B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:70bc2c67-4814-40db-bff3-ad6f2448b326",
-    "companyId": "company_1a1f1762241d4347f22ce5defa6ebcc5",
-    "company": "Applied Materials",
-    "companyDomain": "appliedmaterials.com",
-    "role": "Account Technoloist",
-    "applyUrl": "https://go.landed.jobs/c0oz323",
-    "location": "Santa Clara, CA",
-    "locations": [
-      "Santa Clara, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-10T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$403B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:767753f5-af87-4c63-82b3-0c5a58d6da83",
-    "companyId": "company_6268792d1010ee198befb473acab3907",
-    "company": "Salesforce",
-    "companyDomain": "salesforce.com",
-    "role": "Analytics Specialist SE (Commercial FINS & Canada) - Lead Solution Engineer",
-    "applyUrl": "https://go.landed.jobs/33de8ix",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "Salesforce",
-      "Tableau"
-    ],
-    "posted": "2026-11-10T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$151B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:f96c0a78-6b3b-4dd0-ba1a-f7c84b464a21",
-    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
-    "company": "OpenAI",
-    "companyDomain": "openai.com",
-    "role": "Solutions Engineer, Ads Solutions - Tokyo",
-    "applyUrl": "https://go.landed.jobs/0dmorps",
-    "location": "Tokyo, Japan",
-    "locations": [
-      "Tokyo, Japan"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "SQL"
-    ],
-    "posted": "2026-11-09T22:55:05.140Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$852B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:306535ef-a621-4954-b3ec-f901c5d87059",
-    "companyId": "company_1ffda32ad70e3cac6d6a04e2fbb00c06",
-    "company": "Stripe",
-    "companyDomain": "stripe.com",
-    "role": "Solutions Architect, Metronome (AI Native)",
-    "applyUrl": "https://go.landed.jobs/9mfago3",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "staff",
-    "skills": [
-      "MongoDB",
-      "Salesforce"
-    ],
-    "posted": "2026-11-09T22:53:24.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "YC S09",
-      "$159B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:35be6b0a-6f3f-4736-82a4-50b58af426c5",
-    "companyId": "company_1ffda32ad70e3cac6d6a04e2fbb00c06",
-    "company": "Stripe",
-    "companyDomain": "stripe.com",
-    "role": "Head of Strategic Accounts, Solutions Architecture",
-    "applyUrl": "https://go.landed.jobs/y9davvs",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "San Francisco, CA",
-      "New York City, NY",
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "director",
-    "skills": [],
-    "posted": "2026-11-09T21:54:55.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "YC S09",
-      "$159B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:cd6982a5-1d12-4725-863b-0f78046d0779",
-    "companyId": "company_96c60d82b0354a609a3b5df3f07fe92e",
-    "company": "Cyera",
-    "companyDomain": "cyera.com",
-    "role": "Solution Architect, Identity Security - GSI (US)",
-    "applyUrl": "https://go.landed.jobs/q0xhm5b",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "AWS",
-      "Terraform",
-      "Salesforce"
-    ],
-    "posted": "2026-11-09T18:35:16.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$12B valuation",
-      "Series G"
-    ]
-  },
-  {
-    "dedupeKey": "job:ce8a780f-d4c7-48c3-8f22-7feed6780756",
-    "companyId": "company_94331af4b4c9f156400dd00933f4ad34",
-    "company": "CoreWeave",
-    "companyDomain": "coreweave.com",
-    "role": "Principal Solutions Specialist, Inference",
-    "applyUrl": "https://go.landed.jobs/oefnqix",
-    "location": "Bellevue, WA +5",
-    "locations": [
-      "Bellevue, WA",
-      "Dallas, TX",
-      "Livingston, NJ",
-      "Manhattan, NY",
-      "San Francisco, CA",
-      "Sunnyvale, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "principal",
-    "skills": [
-      "LLM",
-      "vLLM",
-      "distributed systems",
-      "product strategy"
-    ],
-    "posted": "2026-11-09T16:59:32.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$39.2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:7aefa043-0dbe-4b4e-b803-318c426c315b",
-    "companyId": "company_2688e000e0491926ab2750639c7aebf9",
-    "company": "Datadog",
-    "companyDomain": "datadoghq.com",
-    "role": "Technical Account Manager 3 - Denver",
-    "applyUrl": "https://go.landed.jobs/su7m4oq",
-    "location": "Denver, CO",
-    "locations": [
+      "Redwood City, CA",
       "Denver, CO"
     ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "Datadog",
-      "AWS",
-      "Azure",
-      "Python",
-      "Javascript",
-      "Go",
-      "Ruby",
-      "PHP",
-      "CI/CD",
-      "Kubernetes",
-      "Docker"
-    ],
-    "posted": "2026-11-09T15:16:59.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp SaaS 50",
-      "$95.4B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:9e61b22a-9ba3-4f96-9e5b-954b72d0f315",
-    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
-    "company": "OpenAI",
-    "companyDomain": "openai.com",
-    "role": "Solutions Engineer, Ads Solutions - NYC",
-    "applyUrl": "https://go.landed.jobs/ldns3xp",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
     "remote": "",
     "region": "us",
-    "family": "developer_relations_solutions",
+    "family": "sales_business_development",
     "level": "senior",
-    "skills": [
-      "SQL"
-    ],
-    "posted": "2026-11-09T14:14:33.198Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$852B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:2b27845e-5e72-44c7-b607-371fb15a4110",
-    "companyId": "company_f7681a4176c5efc97ba5c6e90eacf91d",
-    "company": "Micron",
-    "companyDomain": "micron.com",
-    "role": "Senior Solutions Architect - AI and Emerging Technologies",
-    "applyUrl": "https://go.landed.jobs/fh9u0pb",
-    "location": "Boise, ID",
-    "locations": [
-      "Boise, ID"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "AI agents",
-      "Snowflake",
-      "Python",
-      "JavaScript",
-      "Java",
-      ".NET",
-      "SQL"
-    ],
-    "posted": "2026-11-09T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$930B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:3da85167-e5d6-46c5-b0e6-2dd0834e7f66",
-    "companyId": "company_38a66f9eb8b1b1888b86733e4e4f49f4",
-    "company": "Proofpoint",
-    "companyDomain": "proofpoint.com",
-    "role": "Senior Sales Engineer - Southeast",
-    "applyUrl": "https://go.landed.jobs/62tqidf",
-    "location": "Georgia · Florida, FL",
-    "locations": [
-      "Georgia",
-      "Florida, FL"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "AI agents"
-    ],
-    "posted": "2026-11-09T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Security 50",
-      "$12.3B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:d4a5f23b-65ff-4351-b5ae-17b2eabcb535",
-    "companyId": "company_4c306dea6121a656a12ba4b4f767902c",
-    "company": "Torq",
-    "companyDomain": "torq.io",
-    "role": "Sales Engineer, Carolinas",
-    "applyUrl": "https://go.landed.jobs/h84zxyp",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "go",
-      "LLMs",
-      "prompt engineering",
-      "AWS",
-      "Azure",
-      "Python",
-      "REST APIs"
-    ],
-    "posted": "2026-11-08T05:06:24.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Security 50",
-      "$1.2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:3d41db85-c4ca-42cc-a633-1db88fbc3e3b",
-    "companyId": "company_bb2482a076be65ee154085b6f75ca1d4",
-    "company": "Factory",
-    "companyDomain": "factory.ai",
-    "role": "Member of Deployed Staff",
-    "applyUrl": "https://go.landed.jobs/pl8853e",
-    "location": "San Francisco, CA +5",
-    "locations": [
-      "San Francisco, CA",
-      "Singapore",
-      "New York City, NY",
-      "London, UK",
-      "Washington, D.C., DC",
-      "Australia"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "staff",
     "skills": [],
-    "posted": "2026-11-06T23:48:55.639Z",
+    "posted": "2026-11-11T00:00:00.000Z",
     "companyTier": "A",
     "companyBadges": [
-      "TrueUp Hot 200",
-      "$1.5B valuation"
+      "TrueUp Real Estate Tech 50",
+      "$101B valuation"
     ]
   },
   {
-    "dedupeKey": "job:3f285e09-7317-4dd1-9fcc-aa0845b48c99",
-    "companyId": "company_20a83b42cd540c2fcdee61e4f14793ed",
-    "company": "GitLab",
-    "companyDomain": "gitlab.com",
-    "role": "Customer Success LATAM",
-    "applyUrl": "https://go.landed.jobs/6sroihl",
-    "location": "🌐 Remote (US, Mexico, Brazil)",
+    "dedupeKey": "job:fa617a3a-6513-4f04-a537-3915a179f012",
+    "companyId": "company_e96935dc34ea0b379466da7da9a2cbb8",
+    "company": "Equinix",
+    "companyDomain": "equinix.com",
+    "role": "Interconnection Sales Specialist (SLED)",
+    "applyUrl": "https://go.landed.jobs/yj5uuk9",
+    "location": "Redwood City, CA",
     "locations": [
-      "US"
+      "Redwood City, CA"
     ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [
-      "continuous integration"
-    ],
-    "posted": "2026-11-06T22:55:25.000Z",
+    "remote": "",
+    "region": "us",
+    "family": "sales_business_development",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-11T00:00:00.000Z",
     "companyTier": "A",
     "companyBadges": [
-      "TrueUp Remote 200",
-      "$5.8B valuation"
+      "TrueUp Real Estate Tech 50",
+      "$101B valuation"
     ]
   },
   {
-    "dedupeKey": "job:693c02cb-c6e1-410e-a73c-50b26a14778a",
-    "companyId": "company_e2d214894af79bc48397ee7d0a069db1",
-    "company": "ElevenLabs",
-    "companyDomain": "elevenlabs.io",
-    "role": "Deployment Strategist, Public Sector (Federal & SLED) - North America",
-    "applyUrl": "https://go.landed.jobs/8rmg5zi",
-    "location": "🌐 Remote (US)",
+    "dedupeKey": "job:25dbf6cc-6a2c-4fa4-9c12-670b91e17f28",
+    "companyId": "company_5fbd59d8e9c61ae85dcdb87de5c0edd3",
+    "company": "Clear Labs",
+    "companyDomain": "clearlabs.com",
+    "role": "Solutions Engineer II, Healthcare (C1 - B2B)",
+    "applyUrl": "https://go.landed.jobs/9ax23rg",
+    "location": "New York City, NY",
     "locations": [
-      "US",
-      "Washington, D.C., DC"
+      "New York City, NY"
     ],
-    "remote": "remote",
-    "region": "remote",
+    "remote": "",
+    "region": "us",
     "family": "developer_relations_solutions",
     "level": "mid",
-    "skills": [
-      "Go",
-      "enterprise sales cycles",
-      "Python",
-      "LLM"
-    ],
-    "posted": "2026-11-06T22:37:16.834Z",
-    "companyTier": "A",
+    "skills": [],
+    "posted": "2026-11-27T22:51:09.000Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Hot 200",
-      "$11B valuation"
+      "Series D"
     ]
   },
   {
-    "dedupeKey": "job:59ca3a11-8e8b-4541-929b-6eb5a27c9378",
-    "companyId": "company_38c0d1a14d4a7fad161691eab805119e",
-    "company": "Samsara",
-    "companyDomain": "samsara.com",
-    "role": "Enterprise Sales Engineer - Public Sector - West",
-    "applyUrl": "https://go.landed.jobs/fwbkzsa",
-    "location": "🌐 Remote (US)",
+    "dedupeKey": "job:551f010b-34e9-48f2-8e08-c117806443f1",
+    "companyId": "company_f11cc57bbc6d4936027ca2138278825a",
+    "company": "Formance",
+    "companyDomain": "formance.com",
+    "role": "Pre-Sales Solutions Engineer",
+    "applyUrl": "https://go.landed.jobs/kannsvl",
+    "location": "New York City, NY",
     "locations": [
-      "US"
+      "New York City, NY"
     ],
-    "remote": "remote",
-    "region": "remote",
+    "remote": "hybrid",
+    "region": "us",
     "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "RESTful APIs",
-      "Python",
-      "JavaScript"
-    ],
-    "posted": "2026-11-06T22:33:59.000Z",
-    "companyTier": "A",
+    "level": "",
+    "skills": [],
+    "posted": "2026-11-27T17:46:32.174Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Hardware 50",
-      "$21.7B valuation"
+      "YC S21",
+      "Series A"
     ]
   },
   {
-    "dedupeKey": "job:e9cee44a-6a51-4c0e-a8a8-244c0389b074",
-    "companyId": "company_8da9315b3dc92894301348634cca4f0d",
-    "company": "Rubrik",
-    "companyDomain": "rubrik.com",
-    "role": "Sales Engineering Intern, Summer 2027",
-    "applyUrl": "https://go.landed.jobs/my6o13l",
-    "location": "Austin, TX",
+    "dedupeKey": "job:1fc3cd5a-df5d-4561-ba2f-e4dcfceac3f4",
+    "companyId": "company_e96861c5e5152ede64618a0e277d9c81",
+    "company": "Charles Schwab",
+    "companyDomain": "schwab.com",
+    "role": "Principal Architect - Customer and Account Technology",
+    "applyUrl": "https://go.landed.jobs/g4in3sl",
+    "location": "Southlake, TX · Austin, TX",
     "locations": [
+      "Southlake, TX",
       "Austin, TX"
     ],
     "remote": "",
     "region": "us",
     "family": "developer_relations_solutions",
-    "level": "intern",
-    "skills": [],
-    "posted": "2026-11-06T22:01:49.000Z",
-    "companyTier": "A",
+    "level": "principal",
+    "skills": [
+      "distributed systems",
+      "microservices",
+      "Amazon Web Services",
+      "Google Cloud",
+      "Azure",
+      "Kubernetes",
+      "Infrastructure as Code",
+      "continuous integration",
+      "observability"
+    ],
+    "posted": "2026-11-27T05:00:00.000Z",
+    "companyTier": "B",
     "companyBadges": [
-      "$14.9B valuation",
       "Public"
     ]
   },
   {
-    "dedupeKey": "job:8a70f564-02d8-46d4-9930-d898099755eb",
-    "companyId": "company_8bfbef6809fa36799af70a92b1045958",
-    "company": "MongoDB",
-    "companyDomain": "mongodb.com",
-    "role": "Advisory Solutions Architect (Pre-Sales)",
-    "applyUrl": "https://go.landed.jobs/qegebyl",
-    "location": "San Francisco, CA",
+    "dedupeKey": "job:f6e5187e-bfe9-48b4-a920-13d5a4052183",
+    "companyId": "company_b0cf29a2a328e83c15bcabe363ed9a95",
+    "company": "Hex",
+    "companyDomain": "hex.tech",
+    "role": "Sales Engineering Manager, Commercial",
+    "applyUrl": "https://go.landed.jobs/1zrdmxh",
+    "location": "🌐 Remote (US)",
     "locations": [
-      "San Francisco, CA"
+      "US"
     ],
-    "remote": "hybrid",
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "Figma"
+    ],
+    "posted": "2026-11-26T16:59:18.411Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Series C"
+    ]
+  },
+  {
+    "dedupeKey": "job:3c1cfe0b-22f3-4688-8a89-ce111a6a3a8d",
+    "companyId": "company_271194ed05c052b9b98a6be596010fe4",
+    "company": "SUSE",
+    "companyDomain": "suse.com",
+    "role": "Global AI Ecosystem Lead Solution Architect",
+    "applyUrl": "https://go.landed.jobs/o3j5nhv",
+    "location": "Utah, UT",
+    "locations": [
+      "Utah, UT"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "Kubernetes",
+      "go",
+      "RAG",
+      "vector databases"
+    ],
+    "posted": "2026-11-26T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "TrueUp Remote 200",
+      "$3B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:de482d3a-b601-400e-8ad4-75e5da0f8c60",
+    "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
+    "company": "Cisco",
+    "companyDomain": "cisco.com",
+    "role": "Consulting Engineering Technical Leader",
+    "applyUrl": "https://go.landed.jobs/oefhtm7",
+    "location": "Seattle, WA",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "remote": "",
     "region": "us",
     "family": "developer_relations_solutions",
     "level": "staff",
     "skills": [
-      "MongoDB",
-      "Python",
-      "js",
-      "Java",
-      "C++",
-      "C#",
-      "SQL",
-      "distributed systems",
-      "Kafka",
-      "Kubernetes"
+      "Kubernetes",
+      "Microservices"
     ],
-    "posted": "2026-11-06T20:59:31.000Z",
-    "companyTier": "A",
+    "posted": "2026-11-26T00:00:00.000Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Open Source 50",
-      "$27.1B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:20a4d075-bc01-4eac-a48f-279afe45bc83",
-    "companyId": "company_420fca1f6f86287bc1e902ad8f9c8773",
-    "company": "TRM Labs",
-    "companyDomain": "trmlabs.com",
-    "role": "Solutions Architect, Onchain Compliance",
-    "applyUrl": "https://go.landed.jobs/jyz9j1d",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [
-      "go"
-    ],
-    "posted": "2026-11-06T20:49:07.340Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "YC S19",
-      "$2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:7ba43044-f9a4-4f8f-a12c-ce86d3c7bd00",
-    "companyId": "company_ff46a0108c4cc4c985cbefa96bbf5a50",
-    "company": "Lessen",
-    "companyDomain": "lessen.com",
-    "role": "Director, Solution Architecture",
-    "applyUrl": "https://go.landed.jobs/z8rkqrq",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Remote"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "sales_business_development",
-    "level": "director",
-    "skills": [
-      "financial modeling"
-    ],
-    "posted": "2026-11-06T17:14:45.710Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Real Estate Tech 50",
-      "$1B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:155d48c5-1400-4618-a317-193a82fa3b1c",
-    "companyId": "company_b56af5d564bb1f330e9c8db07a625d1f",
-    "company": "Horizon3.ai",
-    "companyDomain": "horizon3.ai",
-    "role": "Senior Sales Engineer (SLED)",
-    "applyUrl": "https://go.landed.jobs/v1k9o3r",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-06T16:35:35.677Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Security 50",
-      "$2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:5ea91a1a-780b-4de7-9a4f-0de12e318d8f",
-    "companyId": "company_b43f97075dbf294f85a415c2b6472894",
-    "company": "Exa",
-    "companyDomain": "exa.ai",
-    "role": "Solutions Architect, US Remote",
-    "applyUrl": "https://go.landed.jobs/jk4iiia",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [
-      "LLMs",
-      "RAG"
-    ],
-    "posted": "2026-11-06T00:17:51.024Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Cloud Infra 50",
-      "$2.2B valuation"
+      "Public"
     ]
   },
   {
@@ -5956,6 +5672,117 @@
     ]
   },
   {
+    "dedupeKey": "job:2c4c321c-ac70-4af9-9d9b-3ede971b742c",
+    "companyId": "company_da51505795a3f650af3f7423264a3526",
+    "company": "Motorola Solutions",
+    "companyDomain": "motorolasolutions.com",
+    "role": "Systems Engineer - Cybersecurity Deployment",
+    "applyUrl": "https://go.landed.jobs/ye2xgo3",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-11-25T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:3c379ff4-94b3-4eb6-8f68-9ac09ccaf709",
+    "companyId": "company_da51505795a3f650af3f7423264a3526",
+    "company": "Motorola Solutions",
+    "companyDomain": "motorolasolutions.com",
+    "role": "Field Engineer – (Silent Sentinel) – US Remote",
+    "applyUrl": "https://go.landed.jobs/m6pr0zd",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-11-25T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:4087e1bf-ff68-40aa-b735-86a420b632a6",
+    "companyId": "company_0b0a2e208e003d9ffe3c5fae5c685c0c",
+    "company": "Medtronic",
+    "companyDomain": "medtronic.com",
+    "role": "Endoscopy Clinical Specialist - South Florida",
+    "applyUrl": "https://go.landed.jobs/9kyxrk2",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Fort Lauderdale, FL",
+      "Miami, FL"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-11-25T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:568b3b68-3bf8-4903-b964-9067b3578e0c",
+    "companyId": "company_548fff8316ff3b8a015354bf692b1657",
+    "company": "3M",
+    "companyDomain": "3m.com",
+    "role": "Application Engineer - Transportation Safety",
+    "applyUrl": "https://go.landed.jobs/s36w7g2",
+    "location": "Maplewood, MN",
+    "locations": [
+      "Maplewood, MN"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-11-25T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:7405476e-0f1c-424f-a0d5-682131fb545c",
+    "companyId": "company_0b0a2e208e003d9ffe3c5fae5c685c0c",
+    "company": "Medtronic",
+    "companyDomain": "medtronic.com",
+    "role": "Clinical Specialist CRM - Richmond, VA",
+    "applyUrl": "https://go.landed.jobs/ymsh0cj",
+    "location": "Richmond, VA",
+    "locations": [
+      "Richmond, VA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "sales_business_development",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-25T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:7d6f713c-b948-4e82-b8b4-472e469ce7d5",
     "companyId": "company_5ab4686cb44bbd5a0d76c5536061a8c2",
     "company": "Red Hat",
@@ -5988,6 +5815,29 @@
     "companyTier": "B",
     "companyBadges": [
       "TrueUp Remote 200"
+    ]
+  },
+  {
+    "dedupeKey": "job:9a021de4-0c6d-4692-9d9a-d38b13a592db",
+    "companyId": "company_d7b824f4372bb3451701af40e8055d08",
+    "company": "Thomson Reuters",
+    "companyDomain": "thomsonreuters.com",
+    "role": "Legal Engineer",
+    "applyUrl": "https://go.landed.jobs/rc6b8s1",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Frisco, TX",
+      "New York City, NY"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [],
+    "posted": "2026-11-25T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
     ]
   },
   {
@@ -6034,6 +5884,81 @@
     "companyTier": "B",
     "companyBadges": [
       "$2.6B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:ad5ae69d-dfbf-4c87-8136-64362502bda6",
+    "companyId": "company_da51505795a3f650af3f7423264a3526",
+    "company": "Motorola Solutions",
+    "companyDomain": "motorolasolutions.com",
+    "role": "Senior Presales Business Manager",
+    "applyUrl": "https://go.landed.jobs/4eibhdx",
+    "location": "San Diego, CA +4",
+    "locations": [
+      "San Diego, CA",
+      "Colorado, Brazil",
+      "Allen, TX",
+      "Westminster, CO",
+      "Arizona, Honduras"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "sales_business_development",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-25T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:bde8ebe6-ccbc-456f-a54b-cf335ef9d48c",
+    "companyId": "company_20751c6afb30b56e8243e199076331ba",
+    "company": "CDW",
+    "companyDomain": "cdw.com",
+    "role": "Sr. Consulting Engineer",
+    "applyUrl": "https://go.landed.jobs/4tjjzqi",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "AWS",
+      "Azure",
+      "Python"
+    ],
+    "posted": "2026-11-25T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$18.9B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:d9702657-0073-4858-a152-cffca3734d80",
+    "companyId": "company_da51505795a3f650af3f7423264a3526",
+    "company": "Motorola Solutions",
+    "companyDomain": "motorolasolutions.com",
+    "role": "Solutions Architect - US Remote",
+    "applyUrl": "https://go.landed.jobs/f06ziws",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-25T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
       "Public"
     ]
   },
@@ -6263,6 +6188,74 @@
     ]
   },
   {
+    "dedupeKey": "job:077bd1dd-4766-4650-b3f1-d4f332279197",
+    "companyId": "company_75f3d63182bdeeb6c00395e656dadafc",
+    "company": "FIS",
+    "companyDomain": "fisglobal.com",
+    "role": "Pre-Sales Solution Consultant, Network & Issuing Payments",
+    "applyUrl": "https://go.landed.jobs/vo4558b",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$19.3B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:0a2d28e1-8375-4df0-b593-f292f52de452",
+    "companyId": "company_20751c6afb30b56e8243e199076331ba",
+    "company": "CDW",
+    "companyDomain": "cdw.com",
+    "role": "Managing Consultant Engineer - Managed Services",
+    "applyUrl": "https://go.landed.jobs/10mxop8",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$18.9B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:0c48ffe6-c7cf-48ed-be51-b01c59e91cce",
+    "companyId": "company_0b0a2e208e003d9ffe3c5fae5c685c0c",
+    "company": "Medtronic",
+    "companyDomain": "medtronic.com",
+    "role": "Principal IT Architect - - SAP Business AI Platform, S/4 HANA, and ABAP",
+    "applyUrl": "https://go.landed.jobs/4cj8vig",
+    "location": "Minneapolis, MN",
+    "locations": [
+      "Minneapolis, MN"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "principal",
+    "skills": [],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:0fbad02f-e73f-4a5d-a41b-6dcd97426710",
     "companyId": "company_e30e56d309468ded6ff9d1fbc80ec130",
     "company": "GE HealthCare",
@@ -6277,6 +6270,77 @@
     "region": "us",
     "family": "developer_relations_solutions",
     "level": "mid",
+    "skills": [],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:168bf2ac-326b-4412-8bc3-b3fa09980855",
+    "companyId": "company_84c33598585ab300e104a6fe98165004",
+    "company": "GlobalFoundries",
+    "companyDomain": "gf.com",
+    "role": "Member of Technical Staff- Field Application Engineering",
+    "applyUrl": "https://go.landed.jobs/3uc3bxi",
+    "location": "Austin, TX · Santa Clara, CA",
+    "locations": [
+      "Austin, TX",
+      "Santa Clara, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$27.4B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:16ef58ee-98c5-47bf-a2fe-69316d01a136",
+    "companyId": "company_c0ad371f40ff12034e550a293a5509d5",
+    "company": "TD SYNNEX",
+    "companyDomain": "tdsynnex.com",
+    "role": "Pre-Sales Engineer (Microsoft) – CCA (TEMP 1 Year)",
+    "applyUrl": "https://go.landed.jobs/tun12hi",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Miramar, FL"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [
+      "Azure"
+    ],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$20.4B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:1eb03315-2963-45fb-8894-75dd327186b9",
+    "companyId": "company_0b0a2e208e003d9ffe3c5fae5c685c0c",
+    "company": "Medtronic",
+    "companyDomain": "medtronic.com",
+    "role": "Clinical Specialist CRM - Denver",
+    "applyUrl": "https://go.landed.jobs/xe5gnju",
+    "location": "Denver, CO",
+    "locations": [
+      "Denver, CO"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "sales_business_development",
+    "level": "senior",
     "skills": [],
     "posted": "2026-11-24T00:00:00.000Z",
     "companyTier": "B",
@@ -6354,24 +6418,182 @@
     ]
   },
   {
-    "dedupeKey": "job:8a53fccb-126e-4f30-a8d9-4d3464764fec",
-    "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
-    "company": "Cisco",
-    "companyDomain": "cisco.com",
-    "role": "Senior Solutions Engineer - FDSE - Splunk (Remote)",
-    "applyUrl": "https://go.landed.jobs/4vsusa2",
+    "dedupeKey": "job:5e271aa5-d758-4dc2-b338-fdca84fea661",
+    "companyId": "company_20751c6afb30b56e8243e199076331ba",
+    "company": "CDW",
+    "companyDomain": "cdw.com",
+    "role": "Principal Consulting Engineer - ServiceNow",
+    "applyUrl": "https://go.landed.jobs/v9t565a",
     "location": "🌐 Remote (US)",
     "locations": [
-      "New York City, NY",
-      "Georgia",
-      "Boston, MA",
-      "Boulder, CO",
-      "Chicago, IL",
-      "Dallas, TX",
-      "Denver, CO",
-      "Reston, VA",
-      "US",
-      "San Jose, CA"
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "principal",
+    "skills": [
+      "go"
+    ],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$18.9B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:7073cb0e-7973-47a8-9c59-4c7faf8ca36f",
+    "companyId": "company_03866735a7929b513430a27473f5caa7",
+    "company": "Fiserv",
+    "companyDomain": "fiserv.com",
+    "role": "Enterprise Architect -Dynamics 365",
+    "applyUrl": "https://go.landed.jobs/k4hbnq6",
+    "location": "Omaha, NE · Frisco, TX",
+    "locations": [
+      "Omaha, NE",
+      "Frisco, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [
+      ".NET",
+      "Azure",
+      "Kubernetes",
+      "LLMs",
+      "RAG",
+      "AI agents",
+      "REST APIs",
+      "microservices",
+      "Kafka",
+      "SQL",
+      "PostgreSQL",
+      "MongoDB"
+    ],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$28.8B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:836a58df-2876-4604-a5cc-520669c946f7",
+    "companyId": "company_d4ed29c11d3e1867937f29b4a7b35de5",
+    "company": "RELX",
+    "companyDomain": "relx.com",
+    "role": "Sr Consulting/Principal Software Engineer",
+    "applyUrl": "https://go.landed.jobs/v2bw1t9",
+    "location": "Alpharetta, GA",
+    "locations": [
+      "Alpharetta, GA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "principal",
+    "skills": [
+      "Java",
+      "AWS",
+      "Azure",
+      "microservices",
+      "observability",
+      "Kubernetes",
+      "Docker",
+      "CI/CD",
+      "LLM",
+      "prompting"
+    ],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$61.5B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:90ee4a0e-72ba-4a67-ac95-247fd4a6fdcc",
+    "companyId": "company_0b0a2e208e003d9ffe3c5fae5c685c0c",
+    "company": "Medtronic",
+    "companyDomain": "medtronic.com",
+    "role": "Clinical Specialist CRM - Sacramento, CA",
+    "applyUrl": "https://go.landed.jobs/pr1xfat",
+    "location": "Sacramento, CA",
+    "locations": [
+      "Sacramento, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "sales_business_development",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:93bd3a9d-4fd2-4b52-8880-63a0f5a6b708",
+    "companyId": "company_8a0803fb8e3a80ce9027259a6a4703bc",
+    "company": "Mimecast",
+    "companyDomain": "mimecast.com",
+    "role": "Sales Engineer",
+    "applyUrl": "https://go.landed.jobs/hmw1e6c",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Massachusetts, MA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [
+      "Salesforce",
+      "Azure"
+    ],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$5.8B valuation",
+      "Series D"
+    ]
+  },
+  {
+    "dedupeKey": "job:b5c8692d-d248-47d4-8aa8-577219e1300e",
+    "companyId": "company_c16fac952b7d6b36fbb53d5f5e61abf3",
+    "company": "Cohesity",
+    "companyDomain": "cohesity.com",
+    "role": "Senior Sales Enginner",
+    "applyUrl": "https://go.landed.jobs/dx0f07h",
+    "location": "San Diego, CA",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$3.7B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:bbe1972c-f7c9-4bea-8a5c-41e6b59b6776",
+    "companyId": "company_8a0803fb8e3a80ce9027259a6a4703bc",
+    "company": "Mimecast",
+    "companyDomain": "mimecast.com",
+    "role": "Senior Sales Engineer",
+    "applyUrl": "https://go.landed.jobs/upwerry",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "California, CA",
+      "Washington, WA"
     ],
     "remote": "remote",
     "region": "remote",
@@ -6381,6 +6603,104 @@
     "posted": "2026-11-24T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
+      "$5.8B valuation",
+      "Series D"
+    ]
+  },
+  {
+    "dedupeKey": "job:ceb6a4f9-5e9f-40b6-9f1a-36f470e9b796",
+    "companyId": "company_2b00db9c2e2c3d6441160b132c1d4081",
+    "company": "Cadence",
+    "companyDomain": "cadence.com",
+    "role": "Sr Application Engineer AE2",
+    "applyUrl": "https://go.landed.jobs/03rvt1s",
+    "location": "San Jose, CA",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$93.6B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:d60d8580-5de4-4a64-9b0c-7ed742fb217c",
+    "companyId": "company_c16fac952b7d6b36fbb53d5f5e61abf3",
+    "company": "Cohesity",
+    "companyDomain": "cohesity.com",
+    "role": "Senior Channel Sales Engineer",
+    "applyUrl": "https://go.landed.jobs/6cqagmf",
+    "location": "Phoenix, AZ",
+    "locations": [
+      "Phoenix, AZ"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$3.7B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:da5c2b7b-1b25-4ee9-bb1e-439d95307e84",
+    "companyId": "company_20751c6afb30b56e8243e199076331ba",
+    "company": "CDW",
+    "companyDomain": "cdw.com",
+    "role": "Consulting Solution Architect - IBM Software Solutions",
+    "applyUrl": "https://go.landed.jobs/jksngt2",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "enterprise sales cycles"
+    ],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$18.9B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:e990b602-a68e-4774-9c25-5d46bc884a76",
+    "companyId": "company_44fa6b50c755aac9f8df7257aaa72246",
+    "company": "Samsung",
+    "companyDomain": "samsung.com",
+    "role": "Sr. Manager, Technical Sales - OSS/NMS, Intelligent RAN, RIC & Autonomous Networks",
+    "applyUrl": "https://go.landed.jobs/j47gvvv",
+    "location": "Berkeley Heights, NJ",
+    "locations": [
+      "Berkeley Heights, NJ"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "sales_business_development",
+    "level": "senior",
+    "skills": [
+      "LLM"
+    ],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$1.2T valuation",
       "Public"
     ]
   },
@@ -6695,6 +7015,39 @@
     ]
   },
   {
+    "dedupeKey": "job:09d2f645-9d5f-4905-8b91-e2e4d089ed71",
+    "companyId": "company_03866735a7929b513430a27473f5caa7",
+    "company": "Fiserv",
+    "companyDomain": "fiserv.com",
+    "role": "Tech Lead Software Engineering Sr Advisor -Mainframe",
+    "applyUrl": "https://go.landed.jobs/rkohxva",
+    "location": "Omaha, NE · Berkeley Heights, NJ",
+    "locations": [
+      "Omaha, NE",
+      "Berkeley Heights, NJ"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "Java",
+      "CI/CD",
+      "AWS",
+      "Google Cloud",
+      "Azure",
+      "Python",
+      ".NET",
+      "Angular"
+    ],
+    "posted": "2026-11-23T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$28.8B valuation",
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:0b369c6b-267c-4746-a75b-603e5c13e5f0",
     "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
     "company": "Cisco",
@@ -6721,6 +7074,86 @@
     ]
   },
   {
+    "dedupeKey": "job:0e543f75-617c-4eed-9b64-14858a31c595",
+    "companyId": "company_84c33598585ab300e104a6fe98165004",
+    "company": "GlobalFoundries",
+    "companyDomain": "gf.com",
+    "role": "Corporate Application Engineer, Physical AI (2027 New College Graduate)",
+    "applyUrl": "https://go.landed.jobs/kuefhnj",
+    "location": "Richardson, TX · Austin, TX",
+    "locations": [
+      "Richardson, TX",
+      "Austin, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "entry",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-11-23T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$27.4B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:111ac3f8-59ac-4daa-b0fd-420b307cb8c8",
+    "companyId": "company_0d41c92e2a48b017251dd17874b55454",
+    "company": "Wolters Kluwer",
+    "companyDomain": "wolterskluwer.com",
+    "role": "Technology Sales Support Specialist -Pre Sales",
+    "applyUrl": "https://go.landed.jobs/3oiyizn",
+    "location": "Coppell, TX · Wichita, KS",
+    "locations": [
+      "Coppell, TX",
+      "Wichita, KS"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [
+      "complex sales"
+    ],
+    "posted": "2026-11-23T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$17.4B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:26b23f12-182e-4072-828d-6d043ac39a68",
+    "companyId": "company_55c75470e87717e08d6ee6ad5871cef1",
+    "company": "Automation Anywhere",
+    "companyDomain": "automationanywhere.com",
+    "role": "Sr. Sales Engineer",
+    "applyUrl": "https://go.landed.jobs/phonjgi",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "AI agents",
+      "Python",
+      "JavaScript",
+      "Java"
+    ],
+    "posted": "2026-11-23T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$6.8B valuation",
+      "Late stage"
+    ]
+  },
+  {
     "dedupeKey": "job:33ffee96-add9-4afa-a532-73af47652633",
     "companyId": "company_9d61174c99bfe8e347abf2cf62b6ad55",
     "company": "Trane Technologies",
@@ -6743,6 +7176,85 @@
     ]
   },
   {
+    "dedupeKey": "job:4fa3c1f7-3fa7-468c-9803-117f28a1d03a",
+    "companyId": "company_20751c6afb30b56e8243e199076331ba",
+    "company": "CDW",
+    "companyDomain": "cdw.com",
+    "role": "Consulting Solution Architect – Power & Cooling",
+    "applyUrl": "https://go.landed.jobs/8k6juaf",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-23T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$18.9B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:57c0a3c5-bf24-4672-8000-4f0c9f3aa696",
+    "companyId": "company_c0df3da73ab6a4f316b6352d5ded4778",
+    "company": "HP",
+    "companyDomain": "hp.com",
+    "role": "Solution Architect - Managed Services",
+    "applyUrl": "https://go.landed.jobs/nkipe0z",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-23T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$24.9B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:64739e82-6bca-4e92-94d4-2a7604a096ed",
+    "companyId": "company_c9f11edc4e84b17e063df23e9ba34525",
+    "company": "SailPoint",
+    "companyDomain": "sailpoint.com",
+    "role": "Solution Architect",
+    "applyUrl": "https://go.landed.jobs/zvsi0rd",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "Typescript",
+      "JavaScript",
+      "React",
+      "Angular",
+      "MySQL",
+      "MongoDB",
+      "Redis",
+      "Vue",
+      "usability testing"
+    ],
+    "posted": "2026-11-23T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$9.5B valuation",
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:72ea1811-d3e0-4673-9dbf-5da25b03b5b2",
     "companyId": "company_56ad9432c3cd24bdd75c68396f2c7c15",
     "company": "Microchip Technology",
@@ -6758,6 +7270,52 @@
     "region": "us",
     "family": "developer_relations_solutions",
     "level": "staff",
+    "skills": [],
+    "posted": "2026-11-23T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$40.3B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:a97e4037-800a-4bf4-9373-09d884bb101a",
+    "companyId": "company_75f3d63182bdeeb6c00395e656dadafc",
+    "company": "FIS",
+    "companyDomain": "fisglobal.com",
+    "role": "Professional Services Engineer Sr Lead",
+    "applyUrl": "https://go.landed.jobs/ya008au",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "staff",
+    "skills": [],
+    "posted": "2026-11-23T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$19.3B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:aa4e07b6-2b35-4d7b-ad12-d56e3a9f57b8",
+    "companyId": "company_56ad9432c3cd24bdd75c68396f2c7c15",
+    "company": "Microchip Technology",
+    "companyDomain": "microchip.com",
+    "role": "Engineer I- Applications",
+    "applyUrl": "https://go.landed.jobs/63ie3u5",
+    "location": "Austin, TX",
+    "locations": [
+      "Austin, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "entry",
     "skills": [],
     "posted": "2026-11-23T00:00:00.000Z",
     "companyTier": "B",
@@ -6787,6 +7345,52 @@
     "companyTier": "B",
     "companyBadges": [
       "$40.3B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:efd2a520-7e23-49cb-ba60-e781e0299038",
+    "companyId": "company_e41a97aa99e291b0a2e219a8605cd8ca",
+    "company": "Genesys",
+    "companyDomain": "genesys.com",
+    "role": "Professional Services Senior Principal Consultant",
+    "applyUrl": "https://go.landed.jobs/ocopheq",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Indiana, PA",
+      "North Carolina, NC"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "principal",
+    "skills": [],
+    "posted": "2026-11-23T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$20B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:f69b13be-2a1a-460d-97ff-6205c132d1d5",
+    "companyId": "company_0b390856f26b184641aee4406f46078d",
+    "company": "PTC",
+    "companyDomain": "ptc.com",
+    "role": "Principal Solutions Engineer",
+    "applyUrl": "https://go.landed.jobs/ute5iqf",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "principal",
+    "skills": [],
+    "posted": "2026-11-23T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$15.8B valuation",
       "Public"
     ]
   },
@@ -7169,667 +7773,6 @@
     "posted": "2026-11-20T16:46:06.000Z",
     "companyTier": "B",
     "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:c5e59803-da16-431e-bedb-d54dd7f52602",
-    "companyId": "company_901b9cb54fc763b2db2e8c8409962a1b",
-    "company": "Xero",
-    "companyDomain": "xero.com",
-    "role": "Solutions Consultant, Accounting & Payroll",
-    "applyUrl": "https://go.landed.jobs/piunkc4",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "sales_business_development",
-    "level": "",
-    "skills": [],
-    "posted": "2026-11-20T16:01:27.718Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$8.6B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:440d012c-46dd-4e35-86ba-2e041b4501ca",
-    "companyId": "company_e96861c5e5152ede64618a0e277d9c81",
-    "company": "Charles Schwab",
-    "companyDomain": "schwab.com",
-    "role": "Director, Platform Architect Principal - Investment Operations, Sales & Distribution",
-    "applyUrl": "https://go.landed.jobs/3xvmwl5",
-    "location": "Austin, TX · Southlake, TX",
-    "locations": [
-      "Austin, TX",
-      "Southlake, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "director",
-    "skills": [
-      "AWS",
-      "Kubernetes",
-      "Docker",
-      "SQL",
-      "Snowflake",
-      "SalesForce"
-    ],
-    "posted": "2026-11-20T05:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:1bdb360d-0870-4bec-845a-f6d72fc2c3ea",
-    "companyId": "company_4ccf2fd66701575f6f9741a05f00fc5a",
-    "company": "John Deere",
-    "companyDomain": "deere.com",
-    "role": "Product Consultant - Large Earthmoving Products",
-    "applyUrl": "https://go.landed.jobs/ck62ltu",
-    "location": "Davenport, IA",
-    "locations": [
-      "Davenport, IA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [],
-    "posted": "2026-11-20T00:12:04.988Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:1c1bf511-0ec3-463e-89d7-ff05993bbb8d",
-    "companyId": "company_9300cb9584710caebc5243eadca13040",
-    "company": "Twist Bioscience",
-    "companyDomain": "twistbioscience.com",
-    "role": "Manager, Field Application Scientists - NGS",
-    "applyUrl": "https://go.landed.jobs/o3imzyw",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-20T00:04:29.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$5.7B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:86a3ae10-7c02-425c-8b61-ebfc120c8249",
-    "companyId": "company_80641756e29e927f68609b3cba4f009d",
-    "company": "Zimmer Biomet",
-    "companyDomain": "zimmerbiomet.com",
-    "role": "Program Development Assoc Manager",
-    "applyUrl": "https://go.landed.jobs/loptp0m",
-    "location": "Salt Lake City, UT",
-    "locations": [
-      "Salt Lake City, UT"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-20T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:c221a075-5e00-4a8e-abf0-0082ded95318",
-    "companyId": "company_20751c6afb30b56e8243e199076331ba",
-    "company": "CDW",
-    "companyDomain": "cdw.com",
-    "role": "Solution Architect - Ohio Valley",
-    "applyUrl": "https://go.landed.jobs/8xveocj",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Indiana, IN",
-      "Michigan, MI",
-      "Ohio, OH"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-11-20T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$18.9B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:f47faea4-3c84-4ab8-ad8c-67945f0e903f",
-    "companyId": "company_2412a11d937cd925979b43ccc383e95f",
-    "company": "Texas Instruments",
-    "companyDomain": "ti.com",
-    "role": "Applications Engineer – Temperature & Environmental Sensors",
-    "applyUrl": "https://go.landed.jobs/tscn833",
-    "location": "Tucson, AZ",
-    "locations": [
-      "Tucson, AZ"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [],
-    "posted": "2026-11-19T21:22:28.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:3049ea6a-543f-4abf-b510-d5f219220041",
-    "companyId": "company_9f29ebebf84d42208c59e34721042bf9",
-    "company": "C3 AI",
-    "companyDomain": "c3.ai",
-    "role": "Industry Solution Leader, AI Deployments (Supply Chain)",
-    "applyUrl": "https://go.landed.jobs/bfuqiic",
-    "location": "Chicago, IL",
-    "locations": [
-      "Chicago, IL"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "SQL"
-    ],
-    "posted": "2026-11-19T19:51:06.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1.4B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:1ce81f7f-7ee9-4205-a24e-d6deb9658f0b",
-    "companyId": "company_9f29ebebf84d42208c59e34721042bf9",
-    "company": "C3 AI",
-    "companyDomain": "c3.ai",
-    "role": "Industry Solution Leader, AI Deployments (Supply Chain)",
-    "applyUrl": "https://go.landed.jobs/q6tue2s",
-    "location": "Redwood City, CA",
-    "locations": [
-      "Redwood City, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "SQL"
-    ],
-    "posted": "2026-11-19T19:50:59.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1.4B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:0cf138ee-7b8b-42f3-8cab-be690f319eff",
-    "companyId": "company_9f29ebebf84d42208c59e34721042bf9",
-    "company": "C3 AI",
-    "companyDomain": "c3.ai",
-    "role": "Industry Solution Leader, AI Deployments (Supply Chain)",
-    "applyUrl": "https://go.landed.jobs/ri7gqtw",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "SQL"
-    ],
-    "posted": "2026-11-19T19:50:52.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1.4B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:4d53a0b3-a8a8-493f-8b4a-80bc5b4cf83a",
-    "companyId": "company_9f29ebebf84d42208c59e34721042bf9",
-    "company": "C3 AI",
-    "companyDomain": "c3.ai",
-    "role": "Industry Solution Leader, AI Deployments (Supply Chain)",
-    "applyUrl": "https://go.landed.jobs/j4y65ju",
-    "location": "Georgia",
-    "locations": [
-      "Georgia"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "SQL"
-    ],
-    "posted": "2026-11-19T19:50:43.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1.4B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:3ace081e-2fc5-4390-b3e1-5fe9e04b5a6a",
-    "companyId": "company_5c5452170f6afd4e78081df0cb1e7661",
-    "company": "JITX",
-    "companyDomain": "jitx.com",
-    "role": "Pre-Sales Engineer",
-    "applyUrl": "https://go.landed.jobs/d9vytq3",
-    "location": "Berkeley, CA",
-    "locations": [
-      "Berkeley, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [
-      "AI agents",
-      "LLM"
-    ],
-    "posted": "2026-11-19T19:37:47.240Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "YC S18",
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:3cc89a2b-34f1-40b6-83b3-b62a2dc4bccf",
-    "companyId": "company_bf31163933faa3d925cbb97524525c6c",
-    "company": "Collectly",
-    "companyDomain": "collectly.co",
-    "role": "RCM Consultant (Solutions Consultant)",
-    "applyUrl": "https://go.landed.jobs/s2tg4hj",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [
-      "go"
-    ],
-    "posted": "2026-11-19T18:26:07.633Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "YC W17",
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:29ad504c-51b6-43de-9ed5-6a74269b3bca",
-    "companyId": "company_d77690d154655d22420035c41db64d5a",
-    "company": "Forter",
-    "companyDomain": "forter.com",
-    "role": "Senior Solutions Consultant",
-    "applyUrl": "https://go.landed.jobs/hafo8ad",
-    "location": "San Francisco, CA · Denver, CO",
-    "locations": [
-      "San Francisco, CA",
-      "Denver, CO"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "go",
-      "enterprise sales cycles"
-    ],
-    "posted": "2026-11-19T17:41:24.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$3B valuation",
-      "Series F"
-    ]
-  },
-  {
-    "dedupeKey": "job:469e5178-7c96-4371-bfd4-b3a4ba2f1e8f",
-    "companyId": "company_e7be5e4ede08c17d09cd56d03799f8bf",
-    "company": "Wise",
-    "companyDomain": "wise.com",
-    "role": "Presales Consultant - Banks",
-    "applyUrl": "https://go.landed.jobs/e1iqrx0",
-    "location": "Austin, TX",
-    "locations": [
-      "Austin, TX"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [
-      "complex sales",
-      "REST APIs"
-    ],
-    "posted": "2026-11-19T17:05:56.207Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$12.3B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:cc7fa76d-83b6-429f-9cbc-d243f17e78c0",
-    "companyId": "company_e7be5e4ede08c17d09cd56d03799f8bf",
-    "company": "Wise",
-    "companyDomain": "wise.com",
-    "role": "Senior Presales Consultant - Online Platforms",
-    "applyUrl": "https://go.landed.jobs/l4izk9a",
-    "location": "Austin, TX",
-    "locations": [
-      "Austin, TX"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "complex sales",
-      "REST APIs"
-    ],
-    "posted": "2026-11-19T17:05:40.285Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$12.3B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:fbc7ddd1-5f68-4a4e-8180-5c12055b414e",
-    "companyId": "company_e49bea78acf14f5d1cc797297d3e2be4",
-    "company": "Everpure",
-    "companyDomain": "everpuredata.com",
-    "role": "Associate Systems Engineer",
-    "applyUrl": "https://go.landed.jobs/ju06n7q",
-    "location": "Chicago, IL +3",
-    "locations": [
-      "Chicago, IL",
-      "Lehi, UT",
-      "Raleigh, NC",
-      "North Carolina, NC"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "entry",
-    "skills": [
-      "Salesforce"
-    ],
-    "posted": "2026-11-19T14:16:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$25.6B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:c0e74e08-cda4-4543-bc39-56e29cf15f57",
-    "companyId": "company_bf2135f0a81783cc2ecd362c368c5d64",
-    "company": "zerohash",
-    "companyDomain": "zerohash.com",
-    "role": "Senior Solutions Engineer",
-    "applyUrl": "https://go.landed.jobs/2kucfmy",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "JavaScript",
-      "Go",
-      "SQL"
-    ],
-    "posted": "2026-11-19T12:14:36.776Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1B valuation",
-      "Series D"
-    ]
-  },
-  {
-    "dedupeKey": "job:630a9cc5-bad8-4abe-9495-902cd4194fb5",
-    "companyId": "company_80641756e29e927f68609b3cba4f009d",
-    "company": "Zimmer Biomet",
-    "companyDomain": "zimmerbiomet.com",
-    "role": "Systems Staff Architect",
-    "applyUrl": "https://go.landed.jobs/y03r4mz",
-    "location": "Warsaw, IN · Broadview Heights, OH",
-    "locations": [
-      "Warsaw, IN",
-      "Broadview Heights, OH"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "staff",
-    "skills": [],
-    "posted": "2026-11-19T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:514ac4bc-06ce-45a0-a212-59245e22e333",
-    "companyId": "company_2412a11d937cd925979b43ccc383e95f",
-    "company": "Texas Instruments",
-    "companyDomain": "ti.com",
-    "role": "System Engineer | SR-WVB",
-    "applyUrl": "https://go.landed.jobs/p5vlxuu",
-    "location": "Dallas, TX",
-    "locations": [
-      "Dallas, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-18T20:19:05.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:7f8a3d49-c409-475d-98bf-5484a355ca61",
-    "companyId": "company_2412a11d937cd925979b43ccc383e95f",
-    "company": "Texas Instruments",
-    "companyDomain": "ti.com",
-    "role": "Applications Manager | SR-WVB",
-    "applyUrl": "https://go.landed.jobs/ri1e6h8",
-    "location": "Dallas, TX",
-    "locations": [
-      "Dallas, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-18T20:07:45.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:f3ca9c17-c56f-4e74-9023-3d4230f4320c",
-    "companyId": "company_2412a11d937cd925979b43ccc383e95f",
-    "company": "Texas Instruments",
-    "companyDomain": "ti.com",
-    "role": "Applications Engineer | SR-WVB",
-    "applyUrl": "https://go.landed.jobs/g06pa3z",
-    "location": "Dallas, TX",
-    "locations": [
-      "Dallas, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-18T20:06:11.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:96e20be9-141d-4462-bca2-96e4424d54a1",
-    "companyId": "company_1c981def6d6ed2f1d4b7e4f4f61350c2",
-    "company": "AECOM",
-    "companyDomain": "aecom.com",
-    "role": "Advisory Associate Director, Data & AI Architect Solutions",
-    "applyUrl": "https://go.landed.jobs/mmsbkz1",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "director",
-    "skills": [],
-    "posted": "2026-11-18T18:44:53.745Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:c33d2baf-79d2-484d-9dcd-d2d7557dd708",
-    "companyId": "company_1c981def6d6ed2f1d4b7e4f4f61350c2",
-    "company": "AECOM",
-    "companyDomain": "aecom.com",
-    "role": "AI Advisory Director, Data and AI Engineering Solutions",
-    "applyUrl": "https://go.landed.jobs/mi7fkc5",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "director",
-    "skills": [],
-    "posted": "2026-11-18T18:44:08.248Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:aa12b9a9-851e-42e8-9862-f2dd5d5cce05",
-    "companyId": "company_77def3268f5a6166cd4b7161af017d33",
-    "company": "Natera",
-    "companyDomain": "natera.com",
-    "role": "Senior Sales Engineer",
-    "applyUrl": "https://go.landed.jobs/lc1hw8f",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-18T18:42:21.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$38.4B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:92625015-e2f4-4e0d-9cc5-c979a829db43",
-    "companyId": "company_e49bea78acf14f5d1cc797297d3e2be4",
-    "company": "Everpure",
-    "companyDomain": "everpuredata.com",
-    "role": "Senior Cloud Native Architect",
-    "applyUrl": "https://go.landed.jobs/utmj3bw",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Santa Clara, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "Kubernetes"
-    ],
-    "posted": "2026-11-18T16:46:05.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$25.6B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:e59009a2-1b34-474c-8e89-f77bfa26e5cf",
-    "companyId": "company_2ae835063866a2e53eb30ac824c9c80b",
-    "company": "Freshworks",
-    "companyDomain": "freshworks.com",
-    "role": "Lead - Solution Engineer",
-    "applyUrl": "https://go.landed.jobs/hiij0bd",
-    "location": "Boston, MA",
-    "locations": [
-      "Boston, MA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-18T14:58:02.636Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$3.1B valuation",
       "Public"
     ]
   }
