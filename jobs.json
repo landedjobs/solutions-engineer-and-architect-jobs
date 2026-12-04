@@ -1,5 +1,505 @@
 [
   {
+    "dedupeKey": "job:482dfd82-3d73-407f-b53d-68b7d7b9e70f",
+    "companyId": "company_6268792d1010ee198befb473acab3907",
+    "company": "Salesforce",
+    "companyDomain": "salesforce.com",
+    "role": "Account Solution Engineer - Higher Education",
+    "applyUrl": "https://www.landed.jobs/jobs/482dfd82-3d73-407f-b53d-68b7d7b9e70f?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A482dfd82-3d73-407f-b53d-68b7d7b9e70f",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Chicago, IL",
+      "Indiana, IN",
+      "Tennessee, TN",
+      "Georgia",
+      "Illinois, IL"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "Salesforce",
+      "AI agents"
+    ],
+    "posted": "2026-12-03T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$151B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:61aeab0b-9c26-4218-bb80-2d4aa591ffef",
+    "companyId": "company_6268792d1010ee198befb473acab3907",
+    "company": "Salesforce",
+    "companyDomain": "salesforce.com",
+    "role": "Account Solution Engineer - Higher Education",
+    "applyUrl": "https://www.landed.jobs/jobs/61aeab0b-9c26-4218-bb80-2d4aa591ffef?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A61aeab0b-9c26-4218-bb80-2d4aa591ffef",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Denver, CO",
+      "Arizona, Honduras",
+      "Colorado, Brazil",
+      "Chicago, IL",
+      "California, CA",
+      "Texas, TX",
+      "Indianapolis, IN"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "Salesforce",
+      "AI agents"
+    ],
+    "posted": "2026-12-03T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$151B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:c1c9fa25-054a-4944-aee0-bb3b88506cdd",
+    "companyId": "company_c26456e17d213224adcbf8ab7cf545a7",
+    "company": "ASML",
+    "companyDomain": "asml.com",
+    "role": "Internship - Field Applications Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/c1c9fa25-054a-4944-aee0-bb3b88506cdd?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ac1c9fa25-054a-4944-aee0-bb3b88506cdd",
+    "location": "Chandler, AZ",
+    "locations": [
+      "Chandler, AZ"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "intern",
+    "skills": [],
+    "posted": "2026-12-03T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$632B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:f2dcd6f4-7874-444c-9b10-b14449ac9890",
+    "companyId": "company_6268792d1010ee198befb473acab3907",
+    "company": "Salesforce",
+    "companyDomain": "salesforce.com",
+    "role": "Principal Solution Engineer, Tableau - Regulated Industries",
+    "applyUrl": "https://www.landed.jobs/jobs/f2dcd6f4-7874-444c-9b10-b14449ac9890?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Af2dcd6f4-7874-444c-9b10-b14449ac9890",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "principal",
+    "skills": [
+      "Tableau",
+      "Salesforce"
+    ],
+    "posted": "2026-12-03T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$151B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:eae7540e-4b43-4d00-bfca-2fa8d18a535a",
+    "companyId": "company_067a3ff791863417522f914224a554a8",
+    "company": "Cloudflare",
+    "companyDomain": "cloudflare.com",
+    "role": "Senior Customer Engineer, Digital Native Enterprise",
+    "applyUrl": "https://www.landed.jobs/jobs/eae7540e-4b43-4d00-bfca-2fa8d18a535a?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Aeae7540e-4b43-4d00-bfca-2fa8d18a535a",
+    "location": "Boston, MA · Washington, D.C., DC",
+    "locations": [
+      "Boston, MA",
+      "Washington, D.C., DC"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "go"
+    ],
+    "posted": "2026-12-02T23:13:12.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Remote 200",
+      "$99B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:4b94e8f2-36f8-4923-88a9-2b2f7a206467",
+    "companyId": "company_2688e000e0491926ab2750639c7aebf9",
+    "company": "Datadog",
+    "companyDomain": "datadoghq.com",
+    "role": "Enterprise Sales Engineer - NorthCentral",
+    "applyUrl": "https://www.landed.jobs/jobs/4b94e8f2-36f8-4923-88a9-2b2f7a206467?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A4b94e8f2-36f8-4923-88a9-2b2f7a206467",
+    "location": "Illinois, IL +3",
+    "locations": [
+      "Illinois, IL",
+      "Minnesota, MN",
+      "Missouri, MO",
+      "Wisconsin, WI"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "AWS",
+      "Azure",
+      "Kubernetes",
+      "observability"
+    ],
+    "posted": "2026-12-02T22:42:15.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp SaaS 50",
+      "$95.4B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:a9e63838-954f-4bd0-9939-7c6cf986479d",
+    "companyId": "company_08a07ef1a38da36f3dd7ae9ba6b2e71c",
+    "company": "Temporal Technologies",
+    "companyDomain": "temporal.io",
+    "role": "Senior Platform Architect, US",
+    "applyUrl": "https://www.landed.jobs/jobs/a9e63838-954f-4bd0-9939-7c6cf986479d?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Aa9e63838-954f-4bd0-9939-7c6cf986479d",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "observability",
+      "distributed systems",
+      "Kubernetes"
+    ],
+    "posted": "2026-12-02T22:11:36.460Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "$12.6B valuation",
+      "Series D"
+    ]
+  },
+  {
+    "dedupeKey": "job:9fe69496-8bca-4d6f-8fd2-a86845960070",
+    "companyId": "company_f3ac1dcdf59a10a205d7f6ab1ec41254",
+    "company": "SpaceX",
+    "companyDomain": "spacex.com",
+    "role": "Lead Security Architect",
+    "applyUrl": "https://www.landed.jobs/jobs/9fe69496-8bca-4d6f-8fd2-a86845960070?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A9fe69496-8bca-4d6f-8fd2-a86845960070",
+    "location": "New York City, NY · San Francisco, CA",
+    "locations": [
+      "New York City, NY",
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "staff",
+    "skills": [
+      "offensive security",
+      "AI agents"
+    ],
+    "posted": "2026-12-02T21:24:54.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hardware 50",
+      "$1.4T valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:c4d65b87-de27-4147-970b-103f7de95178",
+    "companyId": "company_f3ac1dcdf59a10a205d7f6ab1ec41254",
+    "company": "SpaceX",
+    "companyDomain": "spacex.com",
+    "role": "Lead Security Architect",
+    "applyUrl": "https://www.landed.jobs/jobs/c4d65b87-de27-4147-970b-103f7de95178?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ac4d65b87-de27-4147-970b-103f7de95178",
+    "location": "San Francisco, CA · New York City, NY",
+    "locations": [
+      "San Francisco, CA",
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "staff",
+    "skills": [
+      "offensive security",
+      "AI agents"
+    ],
+    "posted": "2026-12-02T21:24:52.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hardware 50",
+      "$1.4T valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:67230c74-bc88-4033-b28b-77d6143eb51e",
+    "companyId": "company_8c529411bc82bdba1703ca5df2acec3c",
+    "company": "Intuitive",
+    "companyDomain": "intuitive.com",
+    "role": "Manager Anaplan Applications",
+    "applyUrl": "https://www.landed.jobs/jobs/67230c74-bc88-4033-b28b-77d6143eb51e?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A67230c74-bc88-4033-b28b-77d6143eb51e",
+    "location": "Sunnyvale, CA",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [
+      "LLM",
+      "Salesforce",
+      "go"
+    ],
+    "posted": "2026-12-02T21:07:11.513Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$13.7B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:74a465f6-9492-4ea8-840a-acb235333ad4",
+    "companyId": "company_20a83b42cd540c2fcdee61e4f14793ed",
+    "company": "GitLab",
+    "companyDomain": "gitlab.com",
+    "role": "Solutions Architect",
+    "applyUrl": "https://www.landed.jobs/jobs/74a465f6-9492-4ea8-840a-acb235333ad4?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A74a465f6-9492-4ea8-840a-acb235333ad4",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [
+      "containers",
+      "CI/CD"
+    ],
+    "posted": "2026-12-02T19:47:51.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Remote 200",
+      "$5.8B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:5ffe2c87-862a-4578-a620-5de40021c7bd",
+    "companyId": "company_afc07e995dda27ededbeaeb5fa4a0b10",
+    "company": "DriveNets",
+    "companyDomain": "drivenets.com",
+    "role": "Senior Solution Architect AI/HPC",
+    "applyUrl": "https://www.landed.jobs/jobs/5ffe2c87-862a-4578-a620-5de40021c7bd?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A5ffe2c87-862a-4578-a620-5de40021c7bd",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "East Coast US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "AWS",
+      "Azure"
+    ],
+    "posted": "2026-12-02T19:01:13.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "$8.5B valuation",
+      "Series C"
+    ]
+  },
+  {
+    "dedupeKey": "job:0003edd2-7bbd-49ce-b0b6-420a8187d557",
+    "companyId": "company_72b1261e6e83a25464808432b6170584",
+    "company": "EliseAI",
+    "companyDomain": "eliseai.com",
+    "role": "Senior Solutions Engineer (Product Expert) | Housing",
+    "applyUrl": "https://www.landed.jobs/jobs/0003edd2-7bbd-49ce-b0b6-420a8187d557?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A0003edd2-7bbd-49ce-b0b6-420a8187d557",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "AI agents"
+    ],
+    "posted": "2026-12-02T16:55:44.456Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Real Estate Tech 50",
+      "$2.2B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:0ce86392-e6ba-4f04-8fe0-a5bb555a41e1",
+    "companyId": "company_dce40a21252f1457bbd8496f616220f2",
+    "company": "Clay",
+    "companyDomain": "clay.com",
+    "role": "GTM Engineer (Sales Assist)",
+    "applyUrl": "https://www.landed.jobs/jobs/0ce86392-e6ba-4f04-8fe0-a5bb555a41e1?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A0ce86392-e6ba-4f04-8fe0-a5bb555a41e1",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-12-02T16:29:52.436Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "$5B valuation",
+      "Series C"
+    ]
+  },
+  {
+    "dedupeKey": "job:a8124c13-6bbd-43d9-b576-5f443cdb1535",
+    "companyId": "company_505aadec12321d72d448e7366c49ab96",
+    "company": "Databricks",
+    "companyDomain": "databricks.com",
+    "role": "Deployment Strategist - AMER Enterprise",
+    "applyUrl": "https://www.landed.jobs/jobs/a8124c13-6bbd-43d9-b576-5f443cdb1535?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Aa8124c13-6bbd-43d9-b576-5f443cdb1535",
+    "location": "US · California, CA",
+    "locations": [
+      "US",
+      "California, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [
+      "Databricks"
+    ],
+    "posted": "2026-12-02T16:07:26.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$190B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:25a93a76-744a-4de9-ab54-ffbeef4b377a",
+    "companyId": "company_c7a3a3404203007c982a14a1b3961014",
+    "company": "Fluidstack",
+    "companyDomain": "fluidstack.io",
+    "role": "PLM Solutions Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/25a93a76-744a-4de9-ab54-ffbeef4b377a?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A25a93a76-744a-4de9-ab54-ffbeef4b377a",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Austin, TX",
+      "Phoenix, AZ",
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-12-02T16:04:28.705Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Cloud Infra 50",
+      "$7.5B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:86b5b0de-f566-43d9-bdb3-d6f801d3ebd6",
+    "companyId": "company_f0a0ba7bbe65887e2541c893748f28cb",
+    "company": "7AI",
+    "companyDomain": "7ai.com",
+    "role": "AI Sales Engineer - SoCal",
+    "applyUrl": "https://www.landed.jobs/jobs/86b5b0de-f566-43d9-bdb3-d6f801d3ebd6?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A86b5b0de-f566-43d9-bdb3-d6f801d3ebd6",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Remote"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-02T13:10:06.811Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Security 50",
+      "$100M valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:0a4ddc02-9e1a-403f-8993-91e2d976a356",
+    "companyId": "company_c9cdffe855fbf98ef02dc07d9646ea98",
+    "company": "Glean",
+    "companyDomain": "glean.com",
+    "role": "Strategic Solutions Engineer, West",
+    "applyUrl": "https://www.landed.jobs/jobs/0a4ddc02-9e1a-403f-8993-91e2d976a356?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A0a4ddc02-9e1a-403f-8993-91e2d976a356",
+    "location": "US · Mountain View, CA",
+    "locations": [
+      "US",
+      "Mountain View, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "LLM",
+      "AI agents"
+    ],
+    "posted": "2026-12-02T06:24:28.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$7.2B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:a1f29f7f-ba28-4340-b17c-999d4d93ac69",
+    "companyId": "company_96c60d82b0354a609a3b5df3f07fe92e",
+    "company": "Cyera",
+    "companyDomain": "cyera.com",
+    "role": "Sales Engineering Manager - Commercial",
+    "applyUrl": "https://www.landed.jobs/jobs/a1f29f7f-ba28-4340-b17c-999d4d93ac69?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Aa1f29f7f-ba28-4340-b17c-999d4d93ac69",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-02T02:14:32.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "$12B valuation",
+      "Series G"
+    ]
+  },
+  {
     "dedupeKey": "job:c00e65d4-f3c7-4582-9fa3-cf9744745069",
     "companyId": "company_5a00883f75b4e926e06957b0989f13d7",
     "company": "Snowflake",
@@ -32,6 +532,83 @@
     "companyBadges": [
       "TrueUp Remote 200",
       "$102B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:02c3cf86-47e6-4206-aef5-e91a7868faee",
+    "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
+    "company": "Palo Alto Networks",
+    "companyDomain": "paloaltonetworks.com",
+    "role": "Solutions Consultant 2",
+    "applyUrl": "https://www.landed.jobs/jobs/02c3cf86-47e6-4206-aef5-e91a7868faee?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A02c3cf86-47e6-4206-aef5-e91a7868faee",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-02T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$270B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:72e72a99-810c-4c1d-b1cf-7f78af1e6ffe",
+    "companyId": "company_6268792d1010ee198befb473acab3907",
+    "company": "Salesforce",
+    "companyDomain": "salesforce.com",
+    "role": "Principal, Specialist SE",
+    "applyUrl": "https://www.landed.jobs/jobs/72e72a99-810c-4c1d-b1cf-7f78af1e6ffe?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A72e72a99-810c-4c1d-b1cf-7f78af1e6ffe",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "New York City, NY",
+      "Boston, MA",
+      "Texas, TX",
+      "Chicago, IL",
+      "San Francisco, CA",
+      "Georgia"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "principal",
+    "skills": [
+      "Salesforce",
+      "AI agents"
+    ],
+    "posted": "2026-12-02T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$151B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:967406ee-65d9-40ea-95c7-721b6cd06c94",
+    "companyId": "company_1a1f1762241d4347f22ce5defa6ebcc5",
+    "company": "Applied Materials",
+    "companyDomain": "appliedmaterials.com",
+    "role": "Manager III, Field Service/Customer Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/967406ee-65d9-40ea-95c7-721b6cd06c94?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A967406ee-65d9-40ea-95c7-721b6cd06c94",
+    "location": "Austin, TX",
+    "locations": [
+      "Austin, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-02T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$403B valuation"
     ]
   },
   {
@@ -225,33 +802,6 @@
     ]
   },
   {
-    "dedupeKey": "job:a09a8412-cd03-49a7-a452-34b8290713b0",
-    "companyId": "company_9ea79d0d119ecb49ac45fb78f11ecb30",
-    "company": "Zscaler",
-    "companyDomain": "zscaler.com",
-    "role": "Commercial Sales Engineer - South",
-    "applyUrl": "https://www.landed.jobs/jobs/a09a8412-cd03-49a7-a452-34b8290713b0?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Aa09a8412-cd03-49a7-a452-34b8290713b0",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Alabama, NY",
-      "Florida, NY",
-      "Georgia",
-      "North Carolina, NC",
-      "South Carolina, SC"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-12-01T18:45:34.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Security 50",
-      "$24.4B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:2dc8a3df-522b-4bf5-a2b9-600074698728",
     "companyId": "company_88ed6a00f9e01e53c0b3008743cdef25",
     "company": "n8n",
@@ -366,6 +916,93 @@
     ]
   },
   {
+    "dedupeKey": "job:08d91c19-f17c-49dc-a99b-f1a9d3749299",
+    "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
+    "company": "Palo Alto Networks",
+    "companyDomain": "paloaltonetworks.com",
+    "role": "Solutions Consultant 1, Navy",
+    "applyUrl": "https://www.landed.jobs/jobs/08d91c19-f17c-49dc-a99b-f1a9d3749299?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A08d91c19-f17c-49dc-a99b-f1a9d3749299",
+    "location": "Reston, VA +3",
+    "locations": [
+      "Reston, VA",
+      "US",
+      "Charlotte, NC",
+      "Baltimore, MD"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [
+      "complex sales"
+    ],
+    "posted": "2026-12-01T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$270B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:5a75f967-03f2-449d-935e-ac14aa4104d2",
+    "companyId": "company_c26456e17d213224adcbf8ab7cf545a7",
+    "company": "ASML",
+    "companyDomain": "asml.com",
+    "role": "Field Applications Engineer - Austin, TX",
+    "applyUrl": "https://www.landed.jobs/jobs/5a75f967-03f2-449d-935e-ac14aa4104d2?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A5a75f967-03f2-449d-935e-ac14aa4104d2",
+    "location": "Austin, TX",
+    "locations": [
+      "Austin, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-12-01T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$632B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:c4818164-b614-4645-b0d6-73e7615d995e",
+    "companyId": "company_a27705725f43cf3bcd3f42c56569bb4b",
+    "company": "Darktrace",
+    "companyDomain": "darktrace.com",
+    "role": "Senior Solutions Engineer, Enterprise",
+    "applyUrl": "https://www.landed.jobs/jobs/c4818164-b614-4645-b0d6-73e7615d995e?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ac4818164-b614-4645-b0d6-73e7615d995e",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Illinois, IL",
+      "Minnesota, MN",
+      "Indiana, IN",
+      "Wisconsin, WI",
+      "Iowa, LA",
+      "Nebraska, NE",
+      "South Dakota, SD",
+      "Michigan, MI",
+      "North Dakota, ND",
+      "Kansas, KS",
+      "Missouri, MO",
+      "Ohio, OH"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "enterprise sales cycles"
+    ],
+    "posted": "2026-12-01T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Security 50",
+      "$5B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:c6636f2e-727d-44dc-bdcd-31ea43ff5a2a",
     "companyId": "company_9443de2e1010fe6ee34f4c6b39ca2846",
     "company": "Harvey",
@@ -466,58 +1103,6 @@
     ]
   },
   {
-    "dedupeKey": "job:85011dae-7249-4fdc-b29d-1b8ff06b019d",
-    "companyId": "company_f3ac1dcdf59a10a205d7f6ab1ec41254",
-    "company": "SpaceX",
-    "companyDomain": "spacex.com",
-    "role": "Field Engineer (Grok Bot), Financial Services",
-    "applyUrl": "https://www.landed.jobs/jobs/85011dae-7249-4fdc-b29d-1b8ff06b019d?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A85011dae-7249-4fdc-b29d-1b8ff06b019d",
-    "location": "New York City, NY · US",
-    "locations": [
-      "New York City, NY",
-      "US"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [
-      "go"
-    ],
-    "posted": "2026-11-30T19:44:04.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hardware 50",
-      "$1.4T valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:230c754d-16c7-4bd0-a070-a28cd82ab373",
-    "companyId": "company_f3ac1dcdf59a10a205d7f6ab1ec41254",
-    "company": "SpaceX",
-    "companyDomain": "spacex.com",
-    "role": "Field Engineer (Grok Bot), Financial Services",
-    "applyUrl": "https://www.landed.jobs/jobs/230c754d-16c7-4bd0-a070-a28cd82ab373?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A230c754d-16c7-4bd0-a070-a28cd82ab373",
-    "location": "San Francisco, CA · US",
-    "locations": [
-      "San Francisco, CA",
-      "US"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [
-      "go"
-    ],
-    "posted": "2026-11-30T19:44:02.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hardware 50",
-      "$1.4T valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:77c34398-154a-451a-9c15-db5dc43d867a",
     "companyId": "company_8333eb4073192d57cffad4d658223694",
     "company": "Skydio",
@@ -561,6 +1146,29 @@
     "companyBadges": [
       "$4.4B valuation",
       "Series F"
+    ]
+  },
+  {
+    "dedupeKey": "job:866a653c-d1a4-4647-9fa5-161e89bd4b1c",
+    "companyId": "company_8da9315b3dc92894301348634cca4f0d",
+    "company": "Rubrik",
+    "companyDomain": "rubrik.com",
+    "role": "SLED Sales Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/866a653c-d1a4-4647-9fa5-161e89bd4b1c?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A866a653c-d1a4-4647-9fa5-161e89bd4b1c",
+    "location": "Nebraska, NE",
+    "locations": [
+      "Nebraska, NE"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-30T17:59:17.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "$14.9B valuation",
+      "Public"
     ]
   },
   {
@@ -805,6 +1413,125 @@
     ]
   },
   {
+    "dedupeKey": "job:3038b4f9-8374-48b0-92e5-d63ff1bb710b",
+    "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
+    "company": "Palo Alto Networks",
+    "companyDomain": "paloaltonetworks.com",
+    "role": "Solutions Consultant 2",
+    "applyUrl": "https://www.landed.jobs/jobs/3038b4f9-8374-48b0-92e5-d63ff1bb710b?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A3038b4f9-8374-48b0-92e5-d63ff1bb710b",
+    "location": "San Diego, CA",
+    "locations": [
+      "San Diego, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-30T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$270B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:53aed718-e773-4e99-930c-ef41d84cf13b",
+    "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
+    "company": "Palo Alto Networks",
+    "companyDomain": "paloaltonetworks.com",
+    "role": "Strategic Advisor",
+    "applyUrl": "https://www.landed.jobs/jobs/53aed718-e773-4e99-930c-ef41d84cf13b?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A53aed718-e773-4e99-930c-ef41d84cf13b",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [],
+    "posted": "2026-11-30T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$270B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:70d9b54c-76cf-43e6-ad9d-39d07edaf2bd",
+    "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
+    "company": "Palo Alto Networks",
+    "companyDomain": "paloaltonetworks.com",
+    "role": "Senior Solutions Architect - Idira",
+    "applyUrl": "https://www.landed.jobs/jobs/70d9b54c-76cf-43e6-ad9d-39d07edaf2bd?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A70d9b54c-76cf-43e6-ad9d-39d07edaf2bd",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-30T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$270B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:a115ee1f-e38e-402f-a78c-83977e75659d",
+    "companyId": "company_f7681a4176c5efc97ba5c6e90eacf91d",
+    "company": "Micron",
+    "companyDomain": "micron.com",
+    "role": "Principal IT AI Ops Architect",
+    "applyUrl": "https://www.landed.jobs/jobs/a115ee1f-e38e-402f-a78c-83977e75659d?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Aa115ee1f-e38e-402f-a78c-83977e75659d",
+    "location": "Boise, ID",
+    "locations": [
+      "Boise, ID"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "principal",
+    "skills": [
+      "observability",
+      "LLM"
+    ],
+    "posted": "2026-11-30T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$930B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:edc866fd-eb64-4212-a662-3b203505104e",
+    "companyId": "company_b5f69449ca7b530e0650630af1e38abc",
+    "company": "Broadcom",
+    "companyDomain": "broadcom.com",
+    "role": "Solutions Architect Federal",
+    "applyUrl": "https://www.landed.jobs/jobs/edc866fd-eb64-4212-a662-3b203505104e?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Aedc866fd-eb64-4212-a662-3b203505104e",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US",
+      "Reston, VA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "staff",
+    "skills": [],
+    "posted": "2026-11-30T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$1.9T valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:82d39599-8dc9-4bfa-b577-04a7ae13598c",
     "companyId": "company_afc07e995dda27ededbeaeb5fa4a0b10",
     "company": "DriveNets",
@@ -853,29 +1580,6 @@
     "companyBadges": [
       "TrueUp Hot 200",
       "$1B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:2b144605-55ae-47aa-a0ac-e4b3f2681ccf",
-    "companyId": "company_48cd2559e09cff8172a0f69a9399b9b7",
-    "company": "Netskope",
-    "companyDomain": "netskope.com",
-    "role": "Manager, Solutions Engineer (Healthcare)",
-    "applyUrl": "https://www.landed.jobs/jobs/2b144605-55ae-47aa-a0ac-e4b3f2681ccf?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A2b144605-55ae-47aa-a0ac-e4b3f2681ccf",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [],
-    "posted": "2026-11-26T00:14:16.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Security 50",
-      "$7.5B valuation"
     ]
   },
   {
@@ -1161,21 +1865,99 @@
     ]
   },
   {
-    "dedupeKey": "job:59b2b772-cac6-4456-a495-0e4d309fede0",
-    "companyId": "company_38a66f9eb8b1b1888b86733e4e4f49f4",
-    "company": "Proofpoint",
-    "companyDomain": "proofpoint.com",
-    "role": "Senior Sales Engineer, Mid-Atlantic Region",
-    "applyUrl": "https://www.landed.jobs/jobs/59b2b772-cac6-4456-a495-0e4d309fede0?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A59b2b772-cac6-4456-a495-0e4d309fede0",
-    "location": "Maryland, Australia +6",
+    "dedupeKey": "job:4279c201-39bf-40ec-9e3b-c47f0efeb53c",
+    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
+    "company": "NVIDIA",
+    "companyDomain": "nvidia.com",
+    "role": "Solutions Architect, AI Software",
+    "applyUrl": "https://www.landed.jobs/jobs/4279c201-39bf-40ec-9e3b-c47f0efeb53c?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A4279c201-39bf-40ec-9e3b-c47f0efeb53c",
+    "location": "🌐 Remote (US)",
     "locations": [
-      "Maryland, Australia",
-      "North Carolina, NC",
-      "West Virginia, WV",
-      "Delaware, DE",
-      "Tennessee, TN",
-      "Alabama, NY",
-      "Virginia, South Africa"
+      "Austin, TX"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [
+      "large language models",
+      "Kubernetes",
+      "model serving",
+      "RAG",
+      "fine-tuning",
+      "Python",
+      "PyTorch",
+      "TensorFlow"
+    ],
+    "posted": "2026-11-25T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$4.9T valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:5f10c070-5350-4fb8-8012-ce3c987ce6d3",
+    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
+    "company": "NVIDIA",
+    "companyDomain": "nvidia.com",
+    "role": "Senior Software Engineer, SimTech",
+    "applyUrl": "https://www.landed.jobs/jobs/5f10c070-5350-4fb8-8012-ce3c987ce6d3?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A5f10c070-5350-4fb8-8012-ce3c987ce6d3",
+    "location": "Santa Clara, CA",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "AWS",
+      "Azure"
+    ],
+    "posted": "2026-11-25T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$4.9T valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:87322b2a-32f1-4f0d-956c-8df1c96b1e48",
+    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
+    "company": "NVIDIA",
+    "companyDomain": "nvidia.com",
+    "role": "System Software Engineer - Autonomous Vehicles",
+    "applyUrl": "https://www.landed.jobs/jobs/87322b2a-32f1-4f0d-956c-8df1c96b1e48?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A87322b2a-32f1-4f0d-956c-8df1c96b1e48",
+    "location": "Santa Clara, CA",
+    "locations": [
+      "Santa Clara, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [
+      "Computer Vision"
+    ],
+    "posted": "2026-11-25T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$4.9T valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:aacc6117-ad91-4609-84f3-1b2fa73e43ba",
+    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
+    "company": "NVIDIA",
+    "companyDomain": "nvidia.com",
+    "role": "Solutions Architect, Data Center Infrastructure",
+    "applyUrl": "https://www.landed.jobs/jobs/aacc6117-ad91-4609-84f3-1b2fa73e43ba?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Aaacc6117-ad91-4609-84f3-1b2fa73e43ba",
+    "location": "Santa Clara, CA",
+    "locations": [
+      "Santa Clara, CA"
     ],
     "remote": "",
     "region": "us",
@@ -1185,63 +1967,34 @@
     "posted": "2026-11-25T00:00:00.000Z",
     "companyTier": "A",
     "companyBadges": [
-      "TrueUp Security 50",
-      "$12.3B valuation"
+      "TrueUp Power 50",
+      "$4.9T valuation"
     ]
   },
   {
-    "dedupeKey": "job:8c035335-9add-4f16-8549-12b10721ab06",
-    "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
-    "company": "Palo Alto Networks",
-    "companyDomain": "paloaltonetworks.com",
-    "role": "Solutions Consultant, Cortex XCOR",
-    "applyUrl": "https://www.landed.jobs/jobs/8c035335-9add-4f16-8549-12b10721ab06?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A8c035335-9add-4f16-8549-12b10721ab06",
+    "dedupeKey": "job:b5e5580d-49a7-43b2-b0c3-23a06c76d38a",
+    "companyId": "company_1411e994b70efbb47875c9e3174a2954",
+    "company": "NVIDIA",
+    "companyDomain": "nvidia.com",
+    "role": "Senior Network Solution Architect – AI Fabrics",
+    "applyUrl": "https://www.landed.jobs/jobs/b5e5580d-49a7-43b2-b0c3-23a06c76d38a?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ab5e5580d-49a7-43b2-b0c3-23a06c76d38a",
     "location": "🌐 Remote (US)",
     "locations": [
-      "New York City, NY"
+      "Santa Clara, CA",
+      "Wa, Ghana"
     ],
     "remote": "remote",
     "region": "remote",
     "family": "developer_relations_solutions",
     "level": "senior",
     "skills": [
-      "observability",
-      "AWS",
-      "Azure",
-      "Kubernetes"
+      "Python"
     ],
     "posted": "2026-11-25T00:00:00.000Z",
     "companyTier": "A",
     "companyBadges": [
       "TrueUp Power 50",
-      "$270B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:e997c5f3-2560-4ed6-a887-4571819c5abd",
-    "companyId": "company_6268792d1010ee198befb473acab3907",
-    "company": "Salesforce",
-    "companyDomain": "salesforce.com",
-    "role": "Principal Architect Evangelist",
-    "applyUrl": "https://www.landed.jobs/jobs/e997c5f3-2560-4ed6-a887-4571819c5abd?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ae997c5f3-2560-4ed6-a887-4571819c5abd",
-    "location": "Atlanta, GA · Indianapolis, IN",
-    "locations": [
-      "Atlanta, GA",
-      "Indianapolis, IN"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "principal",
-    "skills": [
-      "Salesforce",
-      "AI agents"
-    ],
-    "posted": "2026-11-25T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$151B valuation"
+      "$4.9T valuation"
     ]
   },
   {
@@ -1636,22 +2389,20 @@
     ]
   },
   {
-    "dedupeKey": "job:210dbb15-8ccd-4fdf-afbf-5e6ea3f20fc3",
-    "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
-    "company": "Palo Alto Networks",
-    "companyDomain": "paloaltonetworks.com",
-    "role": "Domain Consultant (Cortex)",
-    "applyUrl": "https://www.landed.jobs/jobs/210dbb15-8ccd-4fdf-afbf-5e6ea3f20fc3?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A210dbb15-8ccd-4fdf-afbf-5e6ea3f20fc3",
-    "location": "🌐 Remote (US)",
+    "dedupeKey": "job:0c7ca649-8e37-4b54-a76d-03099386bdeb",
+    "companyId": "company_b5b63142bc58c6ae10cf40c55a7d7855",
+    "company": "KLA",
+    "companyDomain": "kla.com",
+    "role": "Customer Engagement Applications Engineer - SFS",
+    "applyUrl": "https://www.landed.jobs/jobs/0c7ca649-8e37-4b54-a76d-03099386bdeb?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A0c7ca649-8e37-4b54-a76d-03099386bdeb",
+    "location": "Austin, TX",
     "locations": [
-      "Atlanta, GA",
-      "Raleigh, NC",
-      "Jacksonville, FL"
+      "Austin, TX"
     ],
-    "remote": "remote",
-    "region": "remote",
+    "remote": "",
+    "region": "us",
     "family": "developer_relations_solutions",
-    "level": "senior",
+    "level": "entry",
     "skills": [
       "Python"
     ],
@@ -1659,7 +2410,106 @@
     "companyTier": "A",
     "companyBadges": [
       "TrueUp Power 50",
-      "$270B valuation"
+      "$239B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:45070ec7-098a-4293-88f1-55c7dc158e5b",
+    "companyId": "company_b5b63142bc58c6ae10cf40c55a7d7855",
+    "company": "KLA",
+    "companyDomain": "kla.com",
+    "role": "Customer Engagement Applications Engineer - eBeam Metrology",
+    "applyUrl": "https://www.landed.jobs/jobs/45070ec7-098a-4293-88f1-55c7dc158e5b?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A45070ec7-098a-4293-88f1-55c7dc158e5b",
+    "location": "Austin, TX",
+    "locations": [
+      "Austin, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$239B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:7c7c0e55-8314-4c92-9276-6f9f738e666a",
+    "companyId": "company_b5f69449ca7b530e0650630af1e38abc",
+    "company": "Broadcom",
+    "companyDomain": "broadcom.com",
+    "role": "Global Solution Architect - ValueOps - Remote",
+    "applyUrl": "https://www.landed.jobs/jobs/7c7c0e55-8314-4c92-9276-6f9f738e666a?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A7c7c0e55-8314-4c92-9276-6f9f738e666a",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US",
+      "New York City, NY"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$1.9T valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:863d096d-a31a-498a-98f2-58665380901a",
+    "companyId": "company_b5b63142bc58c6ae10cf40c55a7d7855",
+    "company": "KLA",
+    "companyDomain": "kla.com",
+    "role": "Customer Engagement Applications Engineer - eBeam Review",
+    "applyUrl": "https://www.landed.jobs/jobs/863d096d-a31a-498a-98f2-58665380901a?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A863d096d-a31a-498a-98f2-58665380901a",
+    "location": "Austin, TX",
+    "locations": [
+      "Austin, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$239B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:978c0253-2576-4b70-b262-616b89eb92bf",
+    "companyId": "company_b5b63142bc58c6ae10cf40c55a7d7855",
+    "company": "KLA",
+    "companyDomain": "kla.com",
+    "role": "Customer Engagement Applications Engineer - SFS applications",
+    "applyUrl": "https://www.landed.jobs/jobs/978c0253-2576-4b70-b262-616b89eb92bf?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A978c0253-2576-4b70-b262-616b89eb92bf",
+    "location": "Austin, TX",
+    "locations": [
+      "Austin, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$239B valuation"
     ]
   },
   {
@@ -1685,6 +2535,52 @@
     "companyBadges": [
       "TrueUp Power 50",
       "$632B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:bfa0e778-1081-44cc-a553-612324f075c4",
+    "companyId": "company_b5b63142bc58c6ae10cf40c55a7d7855",
+    "company": "KLA",
+    "companyDomain": "kla.com",
+    "role": "Customer Engagement Applications Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/bfa0e778-1081-44cc-a553-612324f075c4?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Abfa0e778-1081-44cc-a553-612324f075c4",
+    "location": "Phoenix, AZ",
+    "locations": [
+      "Phoenix, AZ"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "entry",
+    "skills": [],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$239B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:cc13a8ee-14d6-4f4e-a0a8-708f7aa3e690",
+    "companyId": "company_b5f69449ca7b530e0650630af1e38abc",
+    "company": "Broadcom",
+    "companyDomain": "broadcom.com",
+    "role": "Federal ValueOps Solution Consultant / Principal Solution Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/cc13a8ee-14d6-4f4e-a0a8-708f7aa3e690?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Acc13a8ee-14d6-4f4e-a0a8-708f7aa3e690",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "principal",
+    "skills": [],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$1.9T valuation"
     ]
   },
   {
@@ -2096,29 +2992,6 @@
     ]
   },
   {
-    "dedupeKey": "job:74f5c7e8-c2ea-4357-aac4-9f9b29c03279",
-    "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
-    "company": "Palo Alto Networks",
-    "companyDomain": "paloaltonetworks.com",
-    "role": "Solutions Consultant",
-    "applyUrl": "https://www.landed.jobs/jobs/74f5c7e8-c2ea-4357-aac4-9f9b29c03279?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A74f5c7e8-c2ea-4357-aac4-9f9b29c03279",
-    "location": "Boston, MA",
-    "locations": [
-      "Boston, MA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-23T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$270B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:97709bc8-af3e-402d-adbd-cac30f159bc5",
     "companyId": "company_c964ecf636b967c61e4031e1fc090998",
     "company": "ServiceTitan",
@@ -2169,67 +3042,6 @@
     "companyBadges": [
       "TrueUp Cloud Infra 50",
       "$194B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:aa7d8de9-3f2c-4f77-9197-e6b49a01f2bf",
-    "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
-    "company": "Palo Alto Networks",
-    "companyDomain": "paloaltonetworks.com",
-    "role": "Global Solutions Architect – AI Security",
-    "applyUrl": "https://www.landed.jobs/jobs/aa7d8de9-3f2c-4f77-9197-e6b49a01f2bf?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Aaa7d8de9-3f2c-4f77-9197-e6b49a01f2bf",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "AWS",
-      "Azure",
-      "LLM",
-      "PyTorch",
-      "TensorFlow",
-      "Python",
-      "Terraform"
-    ],
-    "posted": "2026-11-23T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$270B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:d0b5a0ba-5a4d-4c2e-b3ca-6f79604f8415",
-    "companyId": "company_6268792d1010ee198befb473acab3907",
-    "company": "Salesforce",
-    "companyDomain": "salesforce.com",
-    "role": "Sr. Director, Architect - Availability & Resiliency",
-    "applyUrl": "https://www.landed.jobs/jobs/d0b5a0ba-5a4d-4c2e-b3ca-6f79604f8415?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ad0b5a0ba-5a4d-4c2e-b3ca-6f79604f8415",
-    "location": "McLean, VA +3",
-    "locations": [
-      "McLean, VA",
-      "New York City, NY",
-      "Burlington, MA",
-      "Indianapolis, IN"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "director",
-    "skills": [
-      "Salesforce",
-      "AWS",
-      "Azure"
-    ],
-    "posted": "2026-11-23T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$151B valuation"
     ]
   },
   {
@@ -2312,30 +3124,26 @@
     ]
   },
   {
-    "dedupeKey": "job:0c8818af-145b-4e80-9db9-d17f88b8c260",
-    "companyId": "company_8c529411bc82bdba1703ca5df2acec3c",
-    "company": "Intuitive",
-    "companyDomain": "intuitive.com",
-    "role": "Manager Anaplan Applications",
-    "applyUrl": "https://www.landed.jobs/jobs/0c8818af-145b-4e80-9db9-d17f88b8c260?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A0c8818af-145b-4e80-9db9-d17f88b8c260",
-    "location": "Sunnyvale, CA",
+    "dedupeKey": "job:de620474-db79-4391-ae02-29f948b57959",
+    "companyId": "company_c27504569443304f08e446a8921f7917",
+    "company": "F5",
+    "companyDomain": "f5.com",
+    "role": "Senior Solutions Engineer - Major Accounts",
+    "applyUrl": "https://www.landed.jobs/jobs/de620474-db79-4391-ae02-29f948b57959?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ade620474-db79-4391-ae02-29f948b57959",
+    "location": "US",
     "locations": [
-      "Sunnyvale, CA"
+      "US"
     ],
     "remote": "",
     "region": "us",
     "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [
-      "LLM",
-      "Salesforce",
-      "go"
-    ],
-    "posted": "2026-11-20T23:53:42.612Z",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-21T00:00:00.000Z",
     "companyTier": "A",
     "companyBadges": [
-      "TrueUp Power 50",
-      "$13.7B valuation"
+      "TrueUp Security 50",
+      "$22.9B valuation"
     ]
   },
   {
@@ -2559,29 +3367,6 @@
     ]
   },
   {
-    "dedupeKey": "job:63e6b75d-a690-4534-b415-c7e848cf548d",
-    "companyId": "company_2688e000e0491926ab2750639c7aebf9",
-    "company": "Datadog",
-    "companyDomain": "datadoghq.com",
-    "role": "Manager, Commercial Sales Engineering",
-    "applyUrl": "https://www.landed.jobs/jobs/63e6b75d-a690-4534-b415-c7e848cf548d?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A63e6b75d-a690-4534-b415-c7e848cf548d",
-    "location": "Boston, MA",
-    "locations": [
-      "Boston, MA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [],
-    "posted": "2026-11-20T16:36:41.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp SaaS 50",
-      "$95.4B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:43fa0301-013f-4417-b17c-69901beead0e",
     "companyId": "company_8bfbef6809fa36799af70a92b1045958",
     "company": "MongoDB",
@@ -2748,61 +3533,50 @@
     ]
   },
   {
-    "dedupeKey": "job:9b8a7917-c192-4249-a32e-269efce1dd2c",
-    "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
-    "company": "Palo Alto Networks",
-    "companyDomain": "paloaltonetworks.com",
-    "role": "Sr Director, Technical Marketing Engineering (NetSec)",
-    "applyUrl": "https://www.landed.jobs/jobs/9b8a7917-c192-4249-a32e-269efce1dd2c?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A9b8a7917-c192-4249-a32e-269efce1dd2c",
-    "location": "California, CA",
+    "dedupeKey": "job:6bd1da13-d039-45a9-84ec-38858e5f5710",
+    "companyId": "company_496a9a7de0a1eb537f6db5d919ea81a0",
+    "company": "Intel",
+    "companyDomain": "intel.com",
+    "role": "AI GPU Solution Architect",
+    "applyUrl": "https://www.landed.jobs/jobs/6bd1da13-d039-45a9-84ec-38858e5f5710?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A6bd1da13-d039-45a9-84ec-38858e5f5710",
+    "location": "Hillsboro, OR",
     "locations": [
-      "California, CA"
+      "Hillsboro, OR"
     ],
-    "remote": "",
+    "remote": "hybrid",
     "region": "us",
     "family": "developer_relations_solutions",
-    "level": "director",
-    "skills": [
-      "go",
-      "AWS",
-      "Azure"
-    ],
+    "level": "",
+    "skills": [],
     "posted": "2026-11-20T00:00:00.000Z",
     "companyTier": "A",
     "companyBadges": [
       "TrueUp Power 50",
-      "$270B valuation"
+      "$455B valuation"
     ]
   },
   {
-    "dedupeKey": "job:6ed99d91-eb22-49c6-bc57-f8ed7d841362",
-    "companyId": "company_505aadec12321d72d448e7366c49ab96",
-    "company": "Databricks",
-    "companyDomain": "databricks.com",
-    "role": "Sr. Solutions Architect - Public Sector (Manufacturing / Supply Chain)",
-    "applyUrl": "https://www.landed.jobs/jobs/6ed99d91-eb22-49c6-bc57-f8ed7d841362?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A6ed99d91-eb22-49c6-bc57-f8ed7d841362",
-    "location": "🌐 Remote (US)",
+    "dedupeKey": "job:ea0678b1-02b3-463c-95da-c54fabac469c",
+    "companyId": "company_0540d28255fa04e676793ae3b30a7db8",
+    "company": "Zoom",
+    "companyDomain": "zoom.com",
+    "role": "Solutions Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/ea0678b1-02b3-463c-95da-c54fabac469c?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Aea0678b1-02b3-463c-95da-c54fabac469c",
+    "location": "US · New York City, NY",
     "locations": [
       "US",
-      "California, CA"
+      "New York City, NY"
     ],
-    "remote": "remote",
-    "region": "remote",
+    "remote": "hybrid",
+    "region": "us",
     "family": "developer_relations_solutions",
     "level": "senior",
-    "skills": [
-      "Databricks",
-      "Python",
-      "SQL",
-      "AWS",
-      "Azure",
-      "Snowflake"
-    ],
-    "posted": "2026-11-19T22:26:57.000Z",
+    "skills": [],
+    "posted": "2026-11-20T00:00:00.000Z",
     "companyTier": "A",
     "companyBadges": [
-      "TrueUp Hot 200",
-      "$190B valuation"
+      "$28.2B valuation",
+      "Public"
     ]
   },
   {
@@ -2894,7 +3668,7 @@
     "companyId": "company_b7d743f86b4f985c29fba924f8c32084",
     "company": "Ramp",
     "companyDomain": "ramp.com",
-    "role": "Solutions Consultant, Post Sales, Strategic",
+    "role": "Solutions Consultant, Post Sales | Strategic",
     "applyUrl": "https://www.landed.jobs/jobs/37a12711-83c5-4b47-91cf-0ae2d77c372a?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A37a12711-83c5-4b47-91cf-0ae2d77c372a",
     "location": "🌐 Remote (US, Canada)",
     "locations": [
@@ -2994,40 +3768,6 @@
       "PHP"
     ],
     "posted": "2026-11-19T14:10:45.720Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$12.6B valuation",
-      "Series D"
-    ]
-  },
-  {
-    "dedupeKey": "job:c890dcb5-a4fa-4f40-a17a-8a1dac9da6dd",
-    "companyId": "company_08a07ef1a38da36f3dd7ae9ba6b2e71c",
-    "company": "Temporal Technologies",
-    "companyDomain": "temporal.io",
-    "role": "Staff Solutions Architect, Enterprise",
-    "applyUrl": "https://www.landed.jobs/jobs/c890dcb5-a4fa-4f40-a17a-8a1dac9da6dd?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ac890dcb5-a4fa-4f40-a17a-8a1dac9da6dd",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US",
-      "Los Angeles, CA",
-      "Seattle, WA",
-      "San Francisco, CA",
-      "Portland, OR"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "staff",
-    "skills": [
-      "Python",
-      "TypeScript",
-      "Java",
-      "Golang",
-      "C#",
-      "PHP"
-    ],
-    "posted": "2026-11-19T14:10:41.310Z",
     "companyTier": "A",
     "companyBadges": [
       "$12.6B valuation",
@@ -3161,32 +3901,6 @@
     "companyBadges": [
       "TrueUp Hot 200",
       "$13B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:56f13f12-b6aa-4db8-adce-bcce0d0cefcc",
-    "companyId": "company_6268792d1010ee198befb473acab3907",
-    "company": "Salesforce",
-    "companyDomain": "salesforce.com",
-    "role": "Lead Solution Engineer – Tableau, Healthcare & Life Sciences (Strategic Demo & Industry Innovation)",
-    "applyUrl": "https://www.landed.jobs/jobs/56f13f12-b6aa-4db8-adce-bcce0d0cefcc?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A56f13f12-b6aa-4db8-adce-bcce0d0cefcc",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Chicago, IL"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "staff",
-    "skills": [
-      "Tableau",
-      "Salesforce"
-    ],
-    "posted": "2026-11-19T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$151B valuation"
     ]
   },
   {
@@ -3487,36 +4201,6 @@
     ]
   },
   {
-    "dedupeKey": "job:53cf3330-dde6-49ad-b29b-98a01a01d6a9",
-    "companyId": "company_bb2482a076be65ee154085b6f75ca1d4",
-    "company": "Factory",
-    "companyDomain": "factory.ai",
-    "role": "Regional Director, Solutions Engineering, Enterprise - East",
-    "applyUrl": "https://www.landed.jobs/jobs/53cf3330-dde6-49ad-b29b-98a01a01d6a9?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A53cf3330-dde6-49ad-b29b-98a01a01d6a9",
-    "location": "Charleston, SC +4",
-    "locations": [
-      "Charleston, SC",
-      "Jacksonville, FL",
-      "New York City, NY",
-      "Miami, FL",
-      "Charlotte, NC"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "director",
-    "skills": [
-      "CI/CD",
-      "LLM"
-    ],
-    "posted": "2026-11-18T18:06:15.947Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$1.5B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:8b3c1a4b-4b3d-4a77-899f-9704563e9157",
     "companyId": "company_94a466ae155a856bd0ccc965de8384fe",
     "company": "Abridge",
@@ -3643,12 +4327,12 @@
     ]
   },
   {
-    "dedupeKey": "job:9a891f5a-46fe-4d44-9274-ef3d33414c09",
-    "companyId": "company_1ffda32ad70e3cac6d6a04e2fbb00c06",
-    "company": "Stripe",
-    "companyDomain": "stripe.com",
-    "role": "Technical Solutions Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/9a891f5a-46fe-4d44-9274-ef3d33414c09?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A9a891f5a-46fe-4d44-9274-ef3d33414c09",
+    "dedupeKey": "job:7359c317-def6-40c4-8767-0cab55c4c3f7",
+    "companyId": "company_6d2d970b060ba33b02691ea5ee137ae8",
+    "company": "IonQ",
+    "companyDomain": "ionq.com",
+    "role": "Field Engineer, Data as a Service (DaaS) & Satellite Systems",
+    "applyUrl": "https://www.landed.jobs/jobs/7359c317-def6-40c4-8767-0cab55c4c3f7?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A7359c317-def6-40c4-8767-0cab55c4c3f7",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
@@ -3656,984 +4340,202 @@
     "remote": "remote",
     "region": "remote",
     "family": "developer_relations_solutions",
-    "level": "mid",
+    "level": "senior",
     "skills": [
       "Python",
-      "NodeJS",
-      "Java",
-      "Kotlin",
-      "Swift",
-      "Go",
-      ".NET",
-      "Ruby",
-      "PHP",
-      "React",
-      "React Native"
-    ],
-    "posted": "2026-11-18T14:31:48.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "YC S09",
-      "$159B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:082ed2be-ab04-462d-8c1c-7d65d5e0c348",
-    "companyId": "company_bc305df375bbb7f42633ad74e6e558c2",
-    "company": "Meter",
-    "companyDomain": "meter.com",
-    "role": "Sales, Engineering - TOLA",
-    "applyUrl": "https://www.landed.jobs/jobs/082ed2be-ab04-462d-8c1c-7d65d5e0c348?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A082ed2be-ab04-462d-8c1c-7d65d5e0c348",
-    "location": "US +2",
-    "locations": [
-      "US",
-      "Austin, TX",
-      "Houston, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [],
-    "posted": "2026-11-18T06:53:32.596Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$1B valuation",
-      "Series C"
-    ]
-  },
-  {
-    "dedupeKey": "job:18a9aa9a-14da-4e1e-b398-493b4a1cdd75",
-    "companyId": "company_bc305df375bbb7f42633ad74e6e558c2",
-    "company": "Meter",
-    "companyDomain": "meter.com",
-    "role": "Sales, Engineering - Southwest",
-    "applyUrl": "https://www.landed.jobs/jobs/18a9aa9a-14da-4e1e-b398-493b4a1cdd75?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A18a9aa9a-14da-4e1e-b398-493b4a1cdd75",
-    "location": "US +2",
-    "locations": [
-      "US",
-      "Los Angeles, CA",
-      "Phoenix, AZ"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [],
-    "posted": "2026-11-18T06:52:51.680Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$1B valuation",
-      "Series C"
-    ]
-  },
-  {
-    "dedupeKey": "job:9a2ecc77-d515-4453-9fa7-9628a3d6f908",
-    "companyId": "company_bc305df375bbb7f42633ad74e6e558c2",
-    "company": "Meter",
-    "companyDomain": "meter.com",
-    "role": "Sales, Engineering - Pacific Northwest",
-    "applyUrl": "https://www.landed.jobs/jobs/9a2ecc77-d515-4453-9fa7-9628a3d6f908?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A9a2ecc77-d515-4453-9fa7-9628a3d6f908",
-    "location": "US · Seattle, WA",
-    "locations": [
-      "US",
-      "Seattle, WA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [],
-    "posted": "2026-11-18T06:39:39.926Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$1B valuation",
-      "Series C"
-    ]
-  },
-  {
-    "dedupeKey": "job:e69434c2-fbd7-441f-af3b-42fea5be644c",
-    "companyId": "company_bc305df375bbb7f42633ad74e6e558c2",
-    "company": "Meter",
-    "companyDomain": "meter.com",
-    "role": "Sales, Engineering - Northeast",
-    "applyUrl": "https://www.landed.jobs/jobs/e69434c2-fbd7-441f-af3b-42fea5be644c?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ae69434c2-fbd7-441f-af3b-42fea5be644c",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "New York City, NY",
-      "Boston, MA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [],
-    "posted": "2026-11-18T06:38:03.016Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$1B valuation",
-      "Series C"
-    ]
-  },
-  {
-    "dedupeKey": "job:6b3b954d-e4e7-46a2-9f6d-ed0324ebd453",
-    "companyId": "company_6268792d1010ee198befb473acab3907",
-    "company": "Salesforce",
-    "companyDomain": "salesforce.com",
-    "role": "Lead Analytics Solution Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/6b3b954d-e4e7-46a2-9f6d-ed0324ebd453?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A6b3b954d-e4e7-46a2-9f6d-ed0324ebd453",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Chicago, IL"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "staff",
-    "skills": [
-      "Salesforce",
-      "Tableau",
-      "AI agents"
-    ],
-    "posted": "2026-11-18T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$151B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:536e98df-3775-4d4c-b847-d296a920b41a",
-    "companyId": "company_067a3ff791863417522f914224a554a8",
-    "company": "Cloudflare",
-    "companyDomain": "cloudflare.com",
-    "role": "Senior Customer Engineer, Digital Native Start ups",
-    "applyUrl": "https://www.landed.jobs/jobs/536e98df-3775-4d4c-b847-d296a920b41a?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A536e98df-3775-4d4c-b847-d296a920b41a",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "go"
-    ],
-    "posted": "2026-11-17T22:53:52.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Remote 200",
-      "$99B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:88018e55-4e6d-4637-9be8-1717b4ce996c",
-    "companyId": "company_8da9315b3dc92894301348634cca4f0d",
-    "company": "Rubrik",
-    "companyDomain": "rubrik.com",
-    "role": "Global Head of GSI Solutions Architecture",
-    "applyUrl": "https://www.landed.jobs/jobs/88018e55-4e6d-4637-9be8-1717b4ce996c?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A88018e55-4e6d-4637-9be8-1717b4ce996c",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "director",
-    "skills": [
-      "go",
-      "Salesforce"
-    ],
-    "posted": "2026-11-17T20:27:57.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$14.9B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:3a28b67c-a980-4198-9298-fec684d92943",
-    "companyId": "company_545842dbc71fb14ad07e570b4bec972c",
-    "company": "Kong",
-    "companyDomain": "konghq.com",
-    "role": "Senior Director, Solutions Engineering",
-    "applyUrl": "https://www.landed.jobs/jobs/3a28b67c-a980-4198-9298-fec684d92943?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A3a28b67c-a980-4198-9298-fec684d92943",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "director",
-    "skills": [
-      "go"
-    ],
-    "posted": "2026-11-17T20:01:15.836Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Open Source 50",
-      "$2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:108b4eda-e861-4aed-8128-e7dad3bf1a89",
-    "companyId": "company_aa24b6d1867f49396574d4b78fa1150f",
-    "company": "Affirm",
-    "companyDomain": "affirm.com",
-    "role": "Staff Partner Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/108b4eda-e861-4aed-8128-e7dad3bf1a89?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A108b4eda-e861-4aed-8128-e7dad3bf1a89",
-    "location": "Canada · US",
-    "locations": [
-      "Canada",
-      "US"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "staff",
-    "skills": [
-      "go",
-      "observability"
-    ],
-    "posted": "2026-11-17T18:36:07.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Remote 200",
-      "$23.9B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:4cb74f89-c958-4d60-b2c4-f65fe1b1f456",
-    "companyId": "company_aa24b6d1867f49396574d4b78fa1150f",
-    "company": "Affirm",
-    "companyDomain": "affirm.com",
-    "role": "Staff Partner Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/4cb74f89-c958-4d60-b2c4-f65fe1b1f456?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A4cb74f89-c958-4d60-b2c4-f65fe1b1f456",
-    "location": "US · Canada",
-    "locations": [
-      "US",
-      "Canada"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "staff",
-    "skills": [
-      "go",
-      "observability"
-    ],
-    "posted": "2026-11-17T18:36:05.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Remote 200",
-      "$23.9B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:6e6d6c7e-d0ea-4e3c-8ead-141be3c775c8",
-    "companyId": "company_545842dbc71fb14ad07e570b4bec972c",
-    "company": "Kong",
-    "companyDomain": "konghq.com",
-    "role": "Staff Solutions Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/6e6d6c7e-d0ea-4e3c-8ead-141be3c775c8?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A6e6d6c7e-d0ea-4e3c-8ead-141be3c775c8",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "staff",
-    "skills": [
-      "LLM",
-      "enterprise deals",
-      "Kubernetes",
-      "Docker",
-      "CI/CD",
-      "GraphQL"
-    ],
-    "posted": "2026-11-17T15:30:06.150Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Open Source 50",
-      "$2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:64cab68e-77c3-4e31-84d0-1fca83d3612f",
-    "companyId": "company_545842dbc71fb14ad07e570b4bec972c",
-    "company": "Kong",
-    "companyDomain": "konghq.com",
-    "role": "Staff Solutions Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/64cab68e-77c3-4e31-84d0-1fca83d3612f?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A64cab68e-77c3-4e31-84d0-1fca83d3612f",
-    "location": "California, CA",
-    "locations": [
-      "California, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "staff",
-    "skills": [
-      "LLM",
-      "enterprise deals",
-      "Kubernetes",
-      "Docker",
-      "CI/CD",
-      "GraphQL"
-    ],
-    "posted": "2026-11-17T15:29:09.375Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Open Source 50",
-      "$2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:f8c582f6-8c9e-40a5-9675-a7df74a683d4",
-    "companyId": "company_48903a64fb9cfbae281779a45706fb68",
-    "company": "Verkada",
-    "companyDomain": "verkada.com",
-    "role": "Technical Project Manager, Global Services",
-    "applyUrl": "https://www.landed.jobs/jobs/f8c582f6-8c9e-40a5-9675-a7df74a683d4?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Af8c582f6-8c9e-40a5-9675-a7df74a683d4",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "fine-tuning"
-    ],
-    "posted": "2026-11-17T02:31:18.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hardware 50",
-      "$5.8B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:9620f71e-9d4c-4b4f-aeba-032d6404b049",
-    "companyId": "company_38031ba56c2d72656dd9501b20d99d91",
-    "company": "Block",
-    "companyDomain": "block.xyz",
-    "role": "Solutions Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/9620f71e-9d4c-4b4f-aeba-032d6404b049?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A9620f71e-9d4c-4b4f-aeba-032d6404b049",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US",
-      "San Francisco, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-17T00:39:52.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp E-Commerce 50",
-      "$48.4B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:f566bcd1-9b85-41e7-ac76-eac9fb1c22db",
-    "companyId": "company_4c306dea6121a656a12ba4b4f767902c",
-    "company": "Torq",
-    "companyDomain": "torq.io",
-    "role": "Senior Sales Engineer, Financial Services - NYC Metro Area",
-    "applyUrl": "https://www.landed.jobs/jobs/f566bcd1-9b85-41e7-ac76-eac9fb1c22db?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Af566bcd1-9b85-41e7-ac76-eac9fb1c22db",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "go",
-      "LLMs",
-      "prompt engineering",
       "AWS",
       "Azure",
-      "Python",
       "REST APIs"
     ],
-    "posted": "2026-11-17T00:34:26.000Z",
-    "companyTier": "A",
+    "posted": "2026-12-03T00:07:17.000Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Security 50",
-      "$1.2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:79a6d767-821a-4380-acf9-8d68525eec71",
-    "companyId": "company_836ffd48c7b0e62aeefda44a2ffcbb1c",
-    "company": "Anduril Industries",
-    "companyDomain": "anduril.com",
-    "role": "Strategic Engagement Lead, 25th ID",
-    "applyUrl": "https://www.landed.jobs/jobs/79a6d767-821a-4380-acf9-8d68525eec71?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A79a6d767-821a-4380-acf9-8d68525eec71",
-    "location": "Honolulu, HI",
-    "locations": [
-      "Honolulu, HI"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-16T23:19:59.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$61B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:66bbf1cd-b212-4ce2-96ee-2f1c63db1abc",
-    "companyId": "company_545842dbc71fb14ad07e570b4bec972c",
-    "company": "Kong",
-    "companyDomain": "konghq.com",
-    "role": "Staff Solutions Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/66bbf1cd-b212-4ce2-96ee-2f1c63db1abc?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A66bbf1cd-b212-4ce2-96ee-2f1c63db1abc",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "staff",
-    "skills": [
-      "LLM",
-      "enterprise deals",
-      "Kubernetes",
-      "Docker",
-      "CI/CD",
-      "GraphQL"
-    ],
-    "posted": "2026-11-16T23:19:24.580Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Open Source 50",
-      "$2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:c9e83145-e2e8-4622-8795-2b23368de471",
-    "companyId": "company_20a83b42cd540c2fcdee61e4f14793ed",
-    "company": "GitLab",
-    "companyDomain": "gitlab.com",
-    "role": "Director, Professional Services Technical Architects",
-    "applyUrl": "https://www.landed.jobs/jobs/c9e83145-e2e8-4622-8795-2b23368de471?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ac9e83145-e2e8-4622-8795-2b23368de471",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "director",
-    "skills": [],
-    "posted": "2026-11-16T23:18:11.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Remote 200",
-      "$5.8B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:aa3de634-ea32-4e25-bff8-22db974c1280",
-    "companyId": "company_07467d1a2512db17fe4e725c197a08ca",
-    "company": "VAST Data",
-    "companyDomain": "vastdata.com",
-    "role": "Senior Sales Engineer - Federal (DOE)",
-    "applyUrl": "https://www.landed.jobs/jobs/aa3de634-ea32-4e25-bff8-22db974c1280?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Aaa3de634-ea32-4e25-bff8-22db974c1280",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "Kubernetes",
-      "distributed systems",
-      "SQL",
-      "Docker"
-    ],
-    "posted": "2026-11-16T22:47:42.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$30B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:b9dd1230-8902-4c07-9b94-c9aa183c7236",
-    "companyId": "company_20a83b42cd540c2fcdee61e4f14793ed",
-    "company": "GitLab",
-    "companyDomain": "gitlab.com",
-    "role": "Solutions Architect - Federal",
-    "applyUrl": "https://www.landed.jobs/jobs/b9dd1230-8902-4c07-9b94-c9aa183c7236?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ab9dd1230-8902-4c07-9b94-c9aa183c7236",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US",
-      "Federal, Argentina"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [
-      "containers",
-      "CI/CD"
-    ],
-    "posted": "2026-11-16T22:25:56.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Remote 200",
-      "$5.8B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:f2b1a403-ba24-4451-9b4e-9e35a3f1882f",
-    "companyId": "company_f690060d2199c2b83e6e3eb66be19326",
-    "company": "Instacart",
-    "companyDomain": "instacart.com",
-    "role": "Sales Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/f2b1a403-ba24-4451-9b4e-9e35a3f1882f?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Af2b1a403-ba24-4451-9b4e-9e35a3f1882f",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-11-16T22:25:23.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "YC S12",
-      "$10.8B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:a36ef4ba-3978-4e1f-95e9-bfd6d9828e7c",
-    "companyId": "company_545842dbc71fb14ad07e570b4bec972c",
-    "company": "Kong",
-    "companyDomain": "konghq.com",
-    "role": "Staff Solutions Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/a36ef4ba-3978-4e1f-95e9-bfd6d9828e7c?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Aa36ef4ba-3978-4e1f-95e9-bfd6d9828e7c",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Massachusetts, MA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "staff",
-    "skills": [
-      "LLM",
-      "enterprise deals",
-      "Kubernetes",
-      "Docker",
-      "CI/CD",
-      "GraphQL"
-    ],
-    "posted": "2026-11-16T21:32:59.266Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Open Source 50",
-      "$2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:bfd95a41-abbb-4db4-be42-d10109d0ad41",
-    "companyId": "company_5624c882190ab1b8cb7b34ecf13a1e69",
-    "company": "CodeRabbit",
-    "companyDomain": "coderabbit.ai",
-    "role": "Enterprise Field Engineer - Pre-sales - Boston",
-    "applyUrl": "https://www.landed.jobs/jobs/bfd95a41-abbb-4db4-be42-d10109d0ad41?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Abfd95a41-abbb-4db4-be42-d10109d0ad41",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Boston, MA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "Kubernetes",
-      "Terraform",
-      "CI/CD"
-    ],
-    "posted": "2026-11-16T20:51:59.426Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$1.5B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:e7a4d271-4d4c-4d63-ae10-da7ed78ae7c8",
-    "companyId": "company_30b596a3b873c01c3a8e1ad2ce1b9538",
-    "company": "Veeva Systems",
-    "companyDomain": "veeva.com",
-    "role": "Solution Consultant - Medical",
-    "applyUrl": "https://www.landed.jobs/jobs/e7a4d271-4d4c-4d63-ae10-da7ed78ae7c8?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ae7a4d271-4d4c-4d63-ae10-da7ed78ae7c8",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Boston, MA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-11-16T20:24:10.491Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Remote 200",
-      "$33.1B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:c96dafad-d34d-472c-b22d-8d31b46b3b29",
-    "companyId": "company_86b616db3dfee97efbd60ba67ae128df",
-    "company": "Orca Security",
-    "companyDomain": "orca.security",
-    "role": "Sales Engineer - AI/AppSec/Cloud Security",
-    "applyUrl": "https://www.landed.jobs/jobs/c96dafad-d34d-472c-b22d-8d31b46b3b29?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ac96dafad-d34d-472c-b22d-8d31b46b3b29",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "AWS",
-      "Azure"
-    ],
-    "posted": "2026-11-16T20:06:37.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Security 50",
-      "$1.8B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:df68519d-1e93-4054-b160-f03fa4db1ddf",
-    "companyId": "company_8bfbef6809fa36799af70a92b1045958",
-    "company": "MongoDB",
-    "companyDomain": "mongodb.com",
-    "role": "Principal Engagement Architect",
-    "applyUrl": "https://www.landed.jobs/jobs/df68519d-1e93-4054-b160-f03fa4db1ddf?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Adf68519d-1e93-4054-b160-f03fa4db1ddf",
-    "location": "New York City, NY +3",
-    "locations": [
-      "New York City, NY",
-      "Austin, TX",
-      "Chicago, IL",
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "principal",
-    "skills": [
-      "MongoDB",
-      "SQL"
-    ],
-    "posted": "2026-11-16T19:48:22.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Open Source 50",
-      "$27.1B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:fe0bf3e8-7450-49a8-b73a-e59826786b18",
-    "companyId": "company_59d4a42e554723d2be72e59125b4d728",
-    "company": "Retool",
-    "companyDomain": "retool.com",
-    "role": "Senior Strategic Sales Engineer - West",
-    "applyUrl": "https://www.landed.jobs/jobs/fe0bf3e8-7450-49a8-b73a-e59826786b18?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Afe0bf3e8-7450-49a8-b73a-e59826786b18",
-    "location": "San Francisco, CA · US",
-    "locations": [
-      "San Francisco, CA",
-      "US"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "go",
-      "React"
-    ],
-    "posted": "2026-11-16T17:54:57.615Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "YC W17",
-      "$3.2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:b6a9c34c-363c-4d1c-8686-ff188e1017e3",
-    "companyId": "company_9ea79d0d119ecb49ac45fb78f11ecb30",
-    "company": "Zscaler",
-    "companyDomain": "zscaler.com",
-    "role": "Principal Product Specialist",
-    "applyUrl": "https://www.landed.jobs/jobs/b6a9c34c-363c-4d1c-8686-ff188e1017e3?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ab6a9c34c-363c-4d1c-8686-ff188e1017e3",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "principal",
-    "skills": [],
-    "posted": "2026-11-16T16:11:25.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Security 50",
-      "$24.4B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:29458c2f-0159-457b-8212-1803d447c9da",
-    "companyId": "company_cf0f4f756728eba78dd85d7cf3358e9d",
-    "company": "Perplexity",
-    "companyDomain": "perplexity.ai",
-    "role": "Member of Technical Staff (Cybersecurity Solutions Architect)",
-    "applyUrl": "https://www.landed.jobs/jobs/29458c2f-0159-457b-8212-1803d447c9da?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A29458c2f-0159-457b-8212-1803d447c9da",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "San Francisco, CA",
-      "US",
-      "London, UK",
-      "Belgrade, Serbia",
-      "New York City, NY"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "enterprise deals",
-      "SOC 2",
-      "LLM"
-    ],
-    "posted": "2026-11-16T10:25:40.822Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$18B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:5b239294-7760-4e14-adc8-b71fcff2360f",
-    "companyId": "company_bb2482a076be65ee154085b6f75ca1d4",
-    "company": "Factory",
-    "companyDomain": "factory.ai",
-    "role": "RVP, Solutions Engineering, Enterprise",
-    "applyUrl": "https://www.landed.jobs/jobs/5b239294-7760-4e14-adc8-b71fcff2360f?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A5b239294-7760-4e14-adc8-b71fcff2360f",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "vp",
-    "skills": [
-      "CI/CD",
-      "LLM"
-    ],
-    "posted": "2026-11-15T04:23:07.042Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$1.5B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:a95e303a-5974-430c-a36b-746a7e5b95a7",
-    "companyId": "company_8da9315b3dc92894301348634cca4f0d",
-    "company": "Rubrik",
-    "companyDomain": "rubrik.com",
-    "role": "Sales Engineer, SaaS Product Specialist",
-    "applyUrl": "https://www.landed.jobs/jobs/a95e303a-5974-430c-a36b-746a7e5b95a7?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Aa95e303a-5974-430c-a36b-746a7e5b95a7",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "Observability"
-    ],
-    "posted": "2026-11-13T22:35:14.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$14.9B valuation",
+      "$13.6B valuation",
       "Public"
     ]
   },
   {
-    "dedupeKey": "job:a27e5acb-2a65-4976-8bee-556a6efe300d",
-    "companyId": "company_7002c10bb0e8b46f86b4580e592a4c48",
-    "company": "Huntress",
-    "companyDomain": "huntress.com",
-    "role": "Sales Engineer II - VARs",
-    "applyUrl": "https://www.landed.jobs/jobs/a27e5acb-2a65-4976-8bee-556a6efe300d?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Aa27e5acb-2a65-4976-8bee-556a6efe300d",
+    "dedupeKey": "job:cbe4957b-7b3f-4518-b639-40620a66870f",
+    "companyId": "company_b29ca0e6ed2a0e93769db7965af87f05",
+    "company": "TalkDesk",
+    "companyDomain": "talkdesk.com",
+    "role": "Senior Solutions Engineer - Mixed Industries",
+    "applyUrl": "https://www.landed.jobs/jobs/cbe4957b-7b3f-4518-b639-40620a66870f?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Acbe4957b-7b3f-4518-b639-40620a66870f",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [
-      "Salesforce"
-    ],
-    "posted": "2026-11-13T21:30:19.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Security 50",
-      "$1.6B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:0d20f393-eb2e-4aaf-bc3a-d71615b3136d",
-    "companyId": "company_7002c10bb0e8b46f86b4580e592a4c48",
-    "company": "Huntress",
-    "companyDomain": "huntress.com",
-    "role": "Sales Engineer II - VARs",
-    "applyUrl": "https://www.landed.jobs/jobs/0d20f393-eb2e-4aaf-bc3a-d71615b3136d?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A0d20f393-eb2e-4aaf-bc3a-d71615b3136d",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [
-      "Salesforce"
-    ],
-    "posted": "2026-11-13T21:27:53.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Security 50",
-      "$1.6B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:2f54d10e-a857-4731-ae00-6158b954037d",
-    "companyId": "company_be5559b6ea506372aa935dccce6c1e50",
-    "company": "Chainguard",
-    "companyDomain": "chainguard.dev",
-    "role": "Enterprise Sales Engineer - Central",
-    "applyUrl": "https://www.landed.jobs/jobs/2f54d10e-a857-4731-ae00-6158b954037d?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A2f54d10e-a857-4731-ae00-6158b954037d",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [
-      "AI agents",
-      "Snowflake"
-    ],
-    "posted": "2026-11-13T20:49:28.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$3.5B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:5b10f31b-3524-4b69-97a1-6a8fbcdf450e",
-    "companyId": "company_fa1c0908d817b298dbc48c48bc2e3112",
-    "company": "Blitzy",
-    "companyDomain": "blitzy.com",
-    "role": "Senior Solutions Engineer (LATAM)",
-    "applyUrl": "https://www.landed.jobs/jobs/5b10f31b-3524-4b69-97a1-6a8fbcdf450e?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A5b10f31b-3524-4b69-97a1-6a8fbcdf450e",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Miami, FL"
     ],
     "remote": "remote",
     "region": "remote",
     "family": "developer_relations_solutions",
     "level": "senior",
     "skills": [
-      "CI/CD",
-      "microservices",
-      "AWS",
-      "Salesforce"
+      "Salesforce",
+      "Zendesk"
     ],
-    "posted": "2026-11-13T20:28:59.339Z",
-    "companyTier": "A",
+    "posted": "2026-12-03T00:02:24.000Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Hot 200",
-      "$1.4B valuation"
+      "$10B valuation",
+      "Series D"
     ]
   },
   {
-    "dedupeKey": "job:7552e8a0-de02-4c60-b215-ba3b6b7148fa",
-    "companyId": "company_9771214d788abf9b6e7f7feef7813050",
-    "company": "DoorDash",
-    "companyDomain": "doordash.com",
-    "role": "Solutions Architect, Business Technology Security",
-    "applyUrl": "https://www.landed.jobs/jobs/7552e8a0-de02-4c60-b215-ba3b6b7148fa?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A7552e8a0-de02-4c60-b215-ba3b6b7148fa",
+    "dedupeKey": "job:077eae5a-feb9-4f26-8959-5fb7aa9d4dbf",
+    "companyId": "company_6b8510ec45e00d4e449f6fac0c6ec511",
+    "company": "PayPal",
+    "companyDomain": "paypal.com",
+    "role": "Senior Director, Enterprise & AI Architecture",
+    "applyUrl": "https://www.landed.jobs/jobs/077eae5a-feb9-4f26-8959-5fb7aa9d4dbf?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A077eae5a-feb9-4f26-8959-5fb7aa9d4dbf",
+    "location": "San Jose, CA",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "director",
+    "skills": [
+      "agent orchestration",
+      "Salesforce"
+    ],
+    "posted": "2026-12-03T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$99.5B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:e7b8432f-e842-4951-be7a-3a0208aa79a0",
+    "companyId": "company_b5290094d7c0113315eb78b712355fbf",
+    "company": "Saviynt",
+    "companyDomain": "saviynt.com",
+    "role": "Senior Sales Engineer - San Francisco, Bay Area",
+    "applyUrl": "https://www.landed.jobs/jobs/e7b8432f-e842-4951-be7a-3a0208aa79a0?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ae7b8432f-e842-4951-be7a-3a0208aa79a0",
     "location": "🌐 Remote (US)",
     "locations": [
-      "Atlanta, GA",
-      "Charlotte, NC",
-      "Tampa, FL",
-      "Raleigh, NC",
-      "Richmond, VA",
-      "Charleston, SC",
-      "Portland, ME",
-      "Wilmington, DE"
+      "San Francisco, CA"
     ],
     "remote": "remote",
     "region": "remote",
     "family": "developer_relations_solutions",
     "level": "senior",
     "skills": [],
-    "posted": "2026-11-13T20:14:18.000Z",
-    "companyTier": "A",
+    "posted": "2026-12-02T23:31:42.958Z",
+    "companyTier": "B",
     "companyBadges": [
-      "YC S13",
-      "$85.9B valuation"
+      "$3B valuation",
+      "Late stage"
     ]
   },
   {
-    "dedupeKey": "job:ae24dd59-52be-4af8-ad73-202684b80687",
-    "companyId": "company_be5559b6ea506372aa935dccce6c1e50",
-    "company": "Chainguard",
-    "companyDomain": "chainguard.dev",
-    "role": "Enterprise Sales Engineer - Bay Area",
-    "applyUrl": "https://www.landed.jobs/jobs/ae24dd59-52be-4af8-ad73-202684b80687?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Aae24dd59-52be-4af8-ad73-202684b80687",
+    "dedupeKey": "job:923ea310-8aad-4f05-bc71-9b862d7b4d56",
+    "companyId": "company_b5290094d7c0113315eb78b712355fbf",
+    "company": "Saviynt",
+    "companyDomain": "saviynt.com",
+    "role": "Senior Sales Engineer - Bay Area",
+    "applyUrl": "https://www.landed.jobs/jobs/923ea310-8aad-4f05-bc71-9b862d7b4d56?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A923ea310-8aad-4f05-bc71-9b862d7b4d56",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-02T23:24:45.338Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$3B valuation",
+      "Late stage"
+    ]
+  },
+  {
+    "dedupeKey": "job:61559094-340b-49ad-b533-2fcecaa48c49",
+    "companyId": "company_6a4f054d7c9f610350b7fe2175fc56e8",
+    "company": "Coursera",
+    "companyDomain": "coursera.org",
+    "role": "Senior Sales Engineer, Enterprise Sales",
+    "applyUrl": "https://www.landed.jobs/jobs/61559094-340b-49ad-b533-2fcecaa48c49?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A61559094-340b-49ad-b533-2fcecaa48c49",
+    "location": "US · Mountain View, CA",
+    "locations": [
+      "US",
+      "Mountain View, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "prompt engineering",
+      "AI agents"
+    ],
+    "posted": "2026-12-02T22:32:17.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$1.5B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:53df9671-a905-4acb-beb8-1c3642caa171",
+    "companyId": "company_6a4f054d7c9f610350b7fe2175fc56e8",
+    "company": "Coursera",
+    "companyDomain": "coursera.org",
+    "role": "Senior Solutions Engineer, Higher Ed/Government",
+    "applyUrl": "https://www.landed.jobs/jobs/53df9671-a905-4acb-beb8-1c3642caa171?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A53df9671-a905-4acb-beb8-1c3642caa171",
+    "location": "US · Mountain View, CA",
+    "locations": [
+      "US",
+      "Mountain View, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "AI agents"
+    ],
+    "posted": "2026-12-02T22:32:04.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$1.5B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:b4f75174-33b6-4cb9-83ce-f726df880f61",
+    "companyId": "company_c3a327a58933abe43eb0dea3cd56ef3a",
+    "company": "Five9",
+    "companyDomain": "five9.com",
+    "role": "Manager, AI & Automation Solutions",
+    "applyUrl": "https://www.landed.jobs/jobs/b4f75174-33b6-4cb9-83ce-f726df880f61?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ab4f75174-33b6-4cb9-83ce-f726df880f61",
+    "location": "US · San Ramon, CA",
+    "locations": [
+      "US",
+      "San Ramon, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-12-02T22:12:27.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$2.1B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:9bedc2f8-ba82-4cbb-8253-97699fd91857",
+    "companyId": "company_917cc781464b1b0b2f99dc71318f8b2e",
+    "company": "Confido",
+    "companyDomain": "confidotech.com",
+    "role": "Solution Engineer, Partners & Alliances",
+    "applyUrl": "https://www.landed.jobs/jobs/9bedc2f8-ba82-4cbb-8253-97699fd91857?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A9bedc2f8-ba82-4cbb-8253-97699fd91857",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
@@ -4642,70 +4544,162 @@
     "region": "remote",
     "family": "developer_relations_solutions",
     "level": "senior",
-    "skills": [
-      "AI agents",
-      "Snowflake"
-    ],
-    "posted": "2026-11-13T19:44:47.000Z",
-    "companyTier": "A",
+    "skills": [],
+    "posted": "2026-12-02T21:27:10.205Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Hot 200",
-      "$3.5B valuation"
+      "YC S21",
+      "Seed"
     ]
   },
   {
-    "dedupeKey": "job:ad288528-c053-4545-a384-608781ac453c",
-    "companyId": "company_b7d743f86b4f985c29fba924f8c32084",
-    "company": "Ramp",
-    "companyDomain": "ramp.com",
-    "role": "Technical Consultant, Strategic",
-    "applyUrl": "https://www.landed.jobs/jobs/ad288528-c053-4545-a384-608781ac453c?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Aad288528-c053-4545-a384-608781ac453c",
-    "location": "🌐 Remote (Canada, US)",
+    "dedupeKey": "job:95ddab57-df26-423c-a880-0f163740fbf0",
+    "companyId": "company_515780ce1652d9e5e97097bf665c1536",
+    "company": "Vitalize",
+    "companyDomain": "vitalize.care",
+    "role": "Solutions Engineer, UKG",
+    "applyUrl": "https://www.landed.jobs/jobs/95ddab57-df26-423c-a880-0f163740fbf0?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A95ddab57-df26-423c-a880-0f163740fbf0",
+    "location": "🌐 Remote (US)",
     "locations": [
-      "New York City, NY",
-      "Canada",
-      "San Francisco, CA",
-      "US",
-      "Miami, FL"
+      "San Francisco, CA"
     ],
     "remote": "remote",
     "region": "remote",
     "family": "developer_relations_solutions",
     "level": "",
-    "skills": [],
-    "posted": "2026-11-13T19:29:12.394Z",
-    "companyTier": "A",
+    "skills": [
+      "enterprise deals"
+    ],
+    "posted": "2026-12-02T19:10:39.065Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Hot 200",
-      "$44B valuation"
+      "YC W23",
+      "Series A"
     ]
   },
   {
-    "dedupeKey": "job:10970ce5-26d6-47c9-8505-76d1d9af16aa",
-    "companyId": "company_076e6ac2c0871a162bd55251ecdb8b75",
-    "company": "Onebrief",
-    "companyDomain": "onebrief.com",
-    "role": "Senior Solutions Engineer - Orlando, FL",
-    "applyUrl": "https://www.landed.jobs/jobs/10970ce5-26d6-47c9-8505-76d1d9af16aa?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A10970ce5-26d6-47c9-8505-76d1d9af16aa",
-    "location": "Orlando, FL · Colorado Springs, CO",
+    "dedupeKey": "job:2d42f6be-76f9-4120-a2f0-b164785baef7",
+    "companyId": "company_515780ce1652d9e5e97097bf665c1536",
+    "company": "Vitalize",
+    "companyDomain": "vitalize.care",
+    "role": "Solutions Engineer, Clinical & EHR Systems",
+    "applyUrl": "https://www.landed.jobs/jobs/2d42f6be-76f9-4120-a2f0-b164785baef7?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A2d42f6be-76f9-4120-a2f0-b164785baef7",
+    "location": "🌐 Remote (US)",
     "locations": [
-      "Orlando, FL",
-      "Colorado Springs, CO"
+      "San Francisco, CA"
     ],
-    "remote": "hybrid",
-    "region": "us",
+    "remote": "remote",
+    "region": "remote",
     "family": "developer_relations_solutions",
     "level": "senior",
     "skills": [
+      "enterprise deals"
+    ],
+    "posted": "2026-12-02T19:07:34.142Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "YC W23",
+      "Series A"
+    ]
+  },
+  {
+    "dedupeKey": "job:b21114a1-b937-4f69-a99f-8e4b2bc9112d",
+    "companyId": "company_b62e30e8b743399c39a38803c26347e3",
+    "company": "Dragos",
+    "companyDomain": "dragos.com",
+    "role": "Manager, Resident Engineering",
+    "applyUrl": "https://www.landed.jobs/jobs/b21114a1-b937-4f69-a99f-8e4b2bc9112d?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ab21114a1-b937-4f69-a99f-8e4b2bc9112d",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-02T17:45:32.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$1.7B valuation",
+      "Series D"
+    ]
+  },
+  {
+    "dedupeKey": "job:fa369ccc-a1a1-4d77-9748-bdfb2b51dc2e",
+    "companyId": "company_80ca3be7888c02329b03b84501cb830a",
+    "company": "Qualtrics",
+    "companyDomain": "qualtrics.com",
+    "role": "Solution Consultant - Federal",
+    "applyUrl": "https://www.landed.jobs/jobs/fa369ccc-a1a1-4d77-9748-bdfb2b51dc2e?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Afa369ccc-a1a1-4d77-9748-bdfb2b51dc2e",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US",
+      "Provo, UT"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [
+      "go"
+    ],
+    "posted": "2026-12-02T15:01:10.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$12.5B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:3655cd01-eb58-4ece-a388-450492acc6b0",
+    "companyId": "company_8930daa97389a83206fc68c0f866357c",
+    "company": "Nebius",
+    "companyDomain": "nebius.com",
+    "role": "Manager, ML Solutions Architecture - Token Factory",
+    "applyUrl": "https://www.landed.jobs/jobs/3655cd01-eb58-4ece-a388-450492acc6b0?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A3655cd01-eb58-4ece-a388-450492acc6b0",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [],
+    "posted": "2026-12-02T14:14:07.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$48.3B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:590f1fd5-c08a-4044-89c2-01e217d2b595",
+    "companyId": "company_75bfd51f25521a9f6db5e5e8b6b0fc4b",
+    "company": "BAE Systems",
+    "companyDomain": "baesystems.com",
+    "role": "Lead Integration Architect",
+    "applyUrl": "https://www.landed.jobs/jobs/590f1fd5-c08a-4044-89c2-01e217d2b595?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A590f1fd5-c08a-4044-89c2-01e217d2b595",
+    "location": "Fort Walton Beach, FL",
+    "locations": [
+      "Fort Walton Beach, FL"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "staff",
+    "skills": [
+      "Azure",
       "AWS",
       "Google Cloud",
-      "Azure"
+      "Kafka",
+      "Kubernetes",
+      "Docker"
     ],
-    "posted": "2026-11-13T17:03:31.102Z",
-    "companyTier": "A",
+    "posted": "2026-12-02T13:05:50.433Z",
+    "companyTier": "B",
     "companyBadges": [
-      "$2.1B valuation",
-      "Series D"
+      "Public"
     ]
   },
   {
@@ -4732,6 +4726,415 @@
     "companyTier": "B",
     "companyBadges": [
       "Series D"
+    ]
+  },
+  {
+    "dedupeKey": "job:0a53a8bf-c0c2-4027-9193-e806c815c011",
+    "companyId": "company_5ab4686cb44bbd5a0d76c5536061a8c2",
+    "company": "Red Hat",
+    "companyDomain": "redhat.com",
+    "role": "Senior Specialist Solution Architect",
+    "applyUrl": "https://www.landed.jobs/jobs/0a53a8bf-c0c2-4027-9193-e806c815c011?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A0a53a8bf-c0c2-4027-9193-e806c815c011",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "Kubernetes",
+      "IaC",
+      "CI/CD",
+      "containers"
+    ],
+    "posted": "2026-12-02T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "TrueUp Remote 200"
+    ]
+  },
+  {
+    "dedupeKey": "job:12bee4d5-c45e-4bcd-bd8d-2d9884750f3b",
+    "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
+    "company": "Cisco",
+    "companyDomain": "cisco.com",
+    "role": "Consulting Engineer I (Full Time) United States",
+    "applyUrl": "https://www.landed.jobs/jobs/12bee4d5-c45e-4bcd-bd8d-2d9884750f3b?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A12bee4d5-c45e-4bcd-bd8d-2d9884750f3b",
+    "location": "US +10",
+    "locations": [
+      "US",
+      "Ann Arbor, MI",
+      "Austin, TX",
+      "Boxborough, MA",
+      "Chicago, IL",
+      "Dallas, TX",
+      "Herndon, VA",
+      "Georgia",
+      "Miami, FL",
+      "Richardson, TX",
+      "Richfield, OH"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "entry",
+    "skills": [],
+    "posted": "2026-12-02T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:1aa084d0-7638-4798-86c0-b638d9607e50",
+    "companyId": "company_9d61174c99bfe8e347abf2cf62b6ad55",
+    "company": "Trane Technologies",
+    "companyDomain": "tranetechnologies.com",
+    "role": "Project Developer",
+    "applyUrl": "https://www.landed.jobs/jobs/1aa084d0-7638-4798-86c0-b638d9607e50?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A1aa084d0-7638-4798-86c0-b638d9607e50",
+    "location": "Bedford, NH · Westbrook, ME",
+    "locations": [
+      "Bedford, NH",
+      "Westbrook, ME"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "sales_business_development",
+    "level": "",
+    "skills": [],
+    "posted": "2026-12-02T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:1c9e19df-f1ed-4fb8-b2ea-7b76a475d2f9",
+    "companyId": "company_da51505795a3f650af3f7423264a3526",
+    "company": "Motorola Solutions",
+    "companyDomain": "motorolasolutions.com",
+    "role": "Presales Systems Engineer Intern (Summer 2027 Internship)",
+    "applyUrl": "https://www.landed.jobs/jobs/1c9e19df-f1ed-4fb8-b2ea-7b76a475d2f9?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A1c9e19df-f1ed-4fb8-b2ea-7b76a475d2f9",
+    "location": "San Diego, CA · Allen, TX",
+    "locations": [
+      "San Diego, CA",
+      "Allen, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "intern",
+    "skills": [],
+    "posted": "2026-12-02T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:1d684f1a-563e-42c4-884c-c6bbd2e41bd8",
+    "companyId": "company_0b390856f26b184641aee4406f46078d",
+    "company": "PTC",
+    "companyDomain": "ptc.com",
+    "role": "AI Hub Solution Consultant",
+    "applyUrl": "https://www.landed.jobs/jobs/1d684f1a-563e-42c4-884c-c6bbd2e41bd8?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A1d684f1a-563e-42c4-884c-c6bbd2e41bd8",
+    "location": "Boston, MA",
+    "locations": [
+      "Boston, MA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-02T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$15.8B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:5bfd8d61-3e06-40d1-885b-28fe3950b83d",
+    "companyId": "company_0b0a2e208e003d9ffe3c5fae5c685c0c",
+    "company": "Medtronic",
+    "companyDomain": "medtronic.com",
+    "role": "Senior Aortic Clinical Specialist - Tulsa, OK",
+    "applyUrl": "https://www.landed.jobs/jobs/5bfd8d61-3e06-40d1-885b-28fe3950b83d?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A5bfd8d61-3e06-40d1-885b-28fe3950b83d",
+    "location": "Tulsa, OK",
+    "locations": [
+      "Tulsa, OK"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "sales_business_development",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-02T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:6df06345-d70f-45dd-aa50-92d8705172cd",
+    "companyId": "company_0b0a2e208e003d9ffe3c5fae5c685c0c",
+    "company": "Medtronic",
+    "companyDomain": "medtronic.com",
+    "role": "Therapy Development Specialist, Pelvic Health - Southeast Michigan",
+    "applyUrl": "https://www.landed.jobs/jobs/6df06345-d70f-45dd-aa50-92d8705172cd?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A6df06345-d70f-45dd-aa50-92d8705172cd",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Ann Arbor, MI",
+      "Lansing, MI"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-02T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:8e142148-2489-4dfe-8457-83736dd90f2d",
+    "companyId": "company_75f3d63182bdeeb6c00395e656dadafc",
+    "company": "FIS",
+    "companyDomain": "fisglobal.com",
+    "role": "Pre-Sales Solutions Specialist II, Customer Engagement",
+    "applyUrl": "https://www.landed.jobs/jobs/8e142148-2489-4dfe-8457-83736dd90f2d?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A8e142148-2489-4dfe-8457-83736dd90f2d",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "sales_business_development",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-12-02T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$19.3B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:9d0f9811-a019-424a-91c7-445a87ea45ab",
+    "companyId": "company_0d97a44e579374045c03c74ab2a69a7a",
+    "company": "Global Payments",
+    "companyDomain": "globalpayments.com",
+    "role": "Solution Consultant - Nutrition",
+    "applyUrl": "https://www.landed.jobs/jobs/9d0f9811-a019-424a-91c7-445a87ea45ab?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A9d0f9811-a019-424a-91c7-445a87ea45ab",
+    "location": "Denver, CO +6",
+    "locations": [
+      "Denver, CO",
+      "Seattle, WA",
+      "Houston, TX",
+      "Georgia",
+      "Oklahoma City, OK",
+      "Milwaukee, WI",
+      "Dallas, TX"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [
+      "go",
+      "complex sales"
+    ],
+    "posted": "2026-12-02T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$23B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:ae8019e8-f50d-470e-b833-dca923a43c47",
+    "companyId": "company_1d67bbc9737b3cd194e4b9fa31509887",
+    "company": "Workday",
+    "companyDomain": "workday.com",
+    "role": "Solution Consulting - Enterprise Architect",
+    "applyUrl": "https://www.landed.jobs/jobs/ae8019e8-f50d-470e-b833-dca923a43c47?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Aae8019e8-f50d-470e-b833-dca923a43c47",
+    "location": "US · Home, WA",
+    "locations": [
+      "US",
+      "Home, WA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [],
+    "posted": "2026-12-02T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$39.6B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:b3c839d1-b22f-459a-8193-caa58d104f7f",
+    "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
+    "company": "Cisco",
+    "companyDomain": "cisco.com",
+    "role": "Leader, Solutions Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/b3c839d1-b22f-459a-8193-caa58d104f7f?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ab3c839d1-b22f-459a-8193-caa58d104f7f",
+    "location": "Chicago, IL",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-02T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:c0199e75-818b-4e9d-b90b-7396d263a2cd",
+    "companyId": "company_0b0a2e208e003d9ffe3c5fae5c685c0c",
+    "company": "Medtronic",
+    "companyDomain": "medtronic.com",
+    "role": "Clinical Specialist, Cranial & Spinal Technologies - Greenville, SC",
+    "applyUrl": "https://www.landed.jobs/jobs/c0199e75-818b-4e9d-b90b-7396d263a2cd?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ac0199e75-818b-4e9d-b90b-7396d263a2cd",
+    "location": "Greenville, SC",
+    "locations": [
+      "Greenville, SC"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "sales_business_development",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-02T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:c3d26c2d-ac54-4b93-9349-fb21f72ad520",
+    "companyId": "company_0b0a2e208e003d9ffe3c5fae5c685c0c",
+    "company": "Medtronic",
+    "companyDomain": "medtronic.com",
+    "role": "Associate Clinical Specialist CRM - Seattle, WA",
+    "applyUrl": "https://www.landed.jobs/jobs/c3d26c2d-ac54-4b93-9349-fb21f72ad520?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ac3d26c2d-ac54-4b93-9349-fb21f72ad520",
+    "location": "Seattle, WA",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "sales_business_development",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-12-02T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:ce7ba89c-aea4-4810-beb4-783e1614e04c",
+    "companyId": "company_6740a0e6dd230350eae2c785d4105c9c",
+    "company": "ITW",
+    "companyDomain": "itw.com",
+    "role": "Field Sales Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/ce7ba89c-aea4-4810-beb4-783e1614e04c?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ace7ba89c-aea4-4810-beb4-783e1614e04c",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Georgia",
+      "North Carolina, NC"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-12-02T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:d1e59bf0-59ec-4390-9d60-f9b1908394f6",
+    "companyId": "company_1d67bbc9737b3cd194e4b9fa31509887",
+    "company": "Workday",
+    "companyDomain": "workday.com",
+    "role": "Solution Consulting - Enterprise Architect",
+    "applyUrl": "https://www.landed.jobs/jobs/d1e59bf0-59ec-4390-9d60-f9b1908394f6?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ad1e59bf0-59ec-4390-9d60-f9b1908394f6",
+    "location": "US · Home, WA",
+    "locations": [
+      "US",
+      "Home, WA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [],
+    "posted": "2026-12-02T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$39.6B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:f141bf75-e040-4aea-abcc-f0caf291c9b7",
+    "companyId": "company_da51505795a3f650af3f7423264a3526",
+    "company": "Motorola Solutions",
+    "companyDomain": "motorolasolutions.com",
+    "role": "Presales Engineer - Ecosystem (West)",
+    "applyUrl": "https://www.landed.jobs/jobs/f141bf75-e040-4aea-abcc-f0caf291c9b7?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Af141bf75-e040-4aea-abcc-f0caf291c9b7",
+    "location": "Allen, TX",
+    "locations": [
+      "Allen, TX"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-12-02T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:f2b99713-f435-477e-86ec-f68e5b179a3b",
+    "companyId": "company_c16fac952b7d6b36fbb53d5f5e61abf3",
+    "company": "Cohesity",
+    "companyDomain": "cohesity.com",
+    "role": "Sales Engineer - Federal - DOE",
+    "applyUrl": "https://www.landed.jobs/jobs/f2b99713-f435-477e-86ec-f68e5b179a3b?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Af2b99713-f435-477e-86ec-f68e5b179a3b",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [],
+    "posted": "2026-12-02T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$3.7B valuation"
     ]
   },
   {
@@ -4762,7 +5165,7 @@
     "companyId": "company_bd841e26f6b9a4636b0af81a84813f3d",
     "company": "Staffbase",
     "companyDomain": "staffbase.com",
-    "role": "Solutions Engineer, Demo & AI Tooling",
+    "role": "Demo Engineer",
     "applyUrl": "https://www.landed.jobs/jobs/03bcecb2-7340-4b44-8f2b-6a6c2de45d63?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A03bcecb2-7340-4b44-8f2b-6a6c2de45d63",
     "location": "New York City, NY",
     "locations": [
@@ -5273,6 +5676,34 @@
     ]
   },
   {
+    "dedupeKey": "job:2228e7fb-0fd3-42f7-bd7c-7e29e5f79fe2",
+    "companyId": "company_20751c6afb30b56e8243e199076331ba",
+    "company": "CDW",
+    "companyDomain": "cdw.com",
+    "role": "Principal Consulting Snowflake Architect",
+    "applyUrl": "https://www.landed.jobs/jobs/2228e7fb-0fd3-42f7-bd7c-7e29e5f79fe2?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A2228e7fb-0fd3-42f7-bd7c-7e29e5f79fe2",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "principal",
+    "skills": [
+      "Python",
+      "SQL",
+      "Snowflake",
+      "observability"
+    ],
+    "posted": "2026-12-01T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$18.9B valuation",
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:4e508cda-c31e-49f6-b87c-ac9570187916",
     "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
     "company": "Cisco",
@@ -5320,6 +5751,108 @@
     ]
   },
   {
+    "dedupeKey": "job:5b8ebb4c-ba47-4a0b-bfbb-1ad78f97f53b",
+    "companyId": "company_e592825334f1fc744961095633b34508",
+    "company": "Bloom Energy",
+    "companyDomain": "bloomenergy.com",
+    "role": "Senior Manager - Natural Gas",
+    "applyUrl": "https://www.landed.jobs/jobs/5b8ebb4c-ba47-4a0b-bfbb-1ad78f97f53b?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A5b8ebb4c-ba47-4a0b-bfbb-1ad78f97f53b",
+    "location": "San Jose, CA · Delaware, DE",
+    "locations": [
+      "San Jose, CA",
+      "Delaware, DE"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "sales_business_development",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-01T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$60.6B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:7d4fc8fb-7e21-4c48-9df1-cb56dca2e6b0",
+    "companyId": "company_1fb60306dfee429de8a4090c4d118342",
+    "company": "Expedia",
+    "companyDomain": "expediagroup.com",
+    "role": "Principal Platform Solutions Architect",
+    "applyUrl": "https://www.landed.jobs/jobs/7d4fc8fb-7e21-4c48-9df1-cb56dca2e6b0?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A7d4fc8fb-7e21-4c48-9df1-cb56dca2e6b0",
+    "location": "Seattle, WA",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "principal",
+    "skills": [
+      "Python",
+      "TypeScript",
+      "JavaScript",
+      "LLM",
+      "RAG",
+      "agent orchestration"
+    ],
+    "posted": "2026-12-01T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$35.4B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:7ed80731-05e2-4c5d-93e6-ac6514112bbd",
+    "companyId": "company_e592825334f1fc744961095633b34508",
+    "company": "Bloom Energy",
+    "companyDomain": "bloomenergy.com",
+    "role": "Senior Energy Transition Solutions Champion - Data Center & Hyperscale",
+    "applyUrl": "https://www.landed.jobs/jobs/7ed80731-05e2-4c5d-93e6-ac6514112bbd?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A7ed80731-05e2-4c5d-93e6-ac6514112bbd",
+    "location": "San Jose, CA · Delaware, DE",
+    "locations": [
+      "San Jose, CA",
+      "Delaware, DE"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "go"
+    ],
+    "posted": "2026-12-01T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$60.6B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:87f40d71-b32b-4d34-92df-66ca5e6103ca",
+    "companyId": "company_0b0a2e208e003d9ffe3c5fae5c685c0c",
+    "company": "Medtronic",
+    "companyDomain": "medtronic.com",
+    "role": "Product Engineer I - AiBLE CST - Remote within USA",
+    "applyUrl": "https://www.landed.jobs/jobs/87f40d71-b32b-4d34-92df-66ca5e6103ca?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A87f40d71-b32b-4d34-92df-66ca5e6103ca",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Lafayette, CO"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "entry",
+    "skills": [],
+    "posted": "2026-12-01T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:93fb254f-73fe-443c-81c7-40edfb254935",
     "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
     "company": "Cisco",
@@ -5343,15 +5876,40 @@
     ]
   },
   {
-    "dedupeKey": "job:dab07ffc-9f27-40ba-abda-96d8b765edc0",
-    "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
-    "company": "Cisco",
-    "companyDomain": "cisco.com",
-    "role": "Solutions Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/dab07ffc-9f27-40ba-abda-96d8b765edc0?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Adab07ffc-9f27-40ba-abda-96d8b765edc0",
-    "location": "Columbia, SC",
+    "dedupeKey": "job:b9cae443-b426-4b7c-9546-d0f0a23f2d74",
+    "companyId": "company_e592825334f1fc744961095633b34508",
+    "company": "Bloom Energy",
+    "companyDomain": "bloomenergy.com",
+    "role": "Interconnection Planning Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/b9cae443-b426-4b7c-9546-d0f0a23f2d74?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ab9cae443-b426-4b7c-9546-d0f0a23f2d74",
+    "location": "San Jose, CA · Delaware, DE",
     "locations": [
-      "Columbia, SC"
+      "San Jose, CA",
+      "Delaware, DE"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "staff",
+    "skills": [],
+    "posted": "2026-12-01T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$60.6B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:cb5318c9-2e7e-4e03-830d-e78cbf3d14f0",
+    "companyId": "company_20751c6afb30b56e8243e199076331ba",
+    "company": "CDW",
+    "companyDomain": "cdw.com",
+    "role": "Senior Solution Architect - Enterprise Networking",
+    "applyUrl": "https://www.landed.jobs/jobs/cb5318c9-2e7e-4e03-830d-e78cbf3d14f0?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Acb5318c9-2e7e-4e03-830d-e78cbf3d14f0",
+    "location": "US · Oklahoma, OK",
+    "locations": [
+      "US",
+      "Oklahoma, OK"
     ],
     "remote": "",
     "region": "us",
@@ -5361,6 +5919,104 @@
     "posted": "2026-12-01T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
+      "$18.9B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:cc88e8ae-b892-4d6f-8861-0af106f41158",
+    "companyId": "company_ad4025c634174b7fd5bb39b779dc8b19",
+    "company": "Zebra Technologies",
+    "companyDomain": "zebra.com",
+    "role": "Software Solutions Consultant",
+    "applyUrl": "https://www.landed.jobs/jobs/cc88e8ae-b892-4d6f-8861-0af106f41158?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Acc88e8ae-b892-4d6f-8861-0af106f41158",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "sales_business_development",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-01T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$14B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:d2034698-2f61-49f5-9a2a-3e4e1f8764d0",
+    "companyId": "company_20751c6afb30b56e8243e199076331ba",
+    "company": "CDW",
+    "companyDomain": "cdw.com",
+    "role": "Principal Advisory Consultant - ServiceNow",
+    "applyUrl": "https://www.landed.jobs/jobs/d2034698-2f61-49f5-9a2a-3e4e1f8764d0?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ad2034698-2f61-49f5-9a2a-3e4e1f8764d0",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "principal",
+    "skills": [],
+    "posted": "2026-12-01T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$18.9B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:e52fdb26-00cf-42e5-9c02-494e54b9d03b",
+    "companyId": "company_e13396b2381453a8a61f98cea44f2af6",
+    "company": "Agilent",
+    "companyDomain": "agilent.com",
+    "role": "Application Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/e52fdb26-00cf-42e5-9c02-494e54b9d03b?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ae52fdb26-00cf-42e5-9c02-494e54b9d03b",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Chicago, IL",
+      "Boulder, CO"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-12-01T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$39.1B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:ef9792f3-b882-4065-852a-f40e6ce9976c",
+    "companyId": "company_0d41c92e2a48b017251dd17874b55454",
+    "company": "Wolters Kluwer",
+    "companyDomain": "wolterskluwer.com",
+    "role": "Director, Enterprise Software Engineering",
+    "applyUrl": "https://www.landed.jobs/jobs/ef9792f3-b882-4065-852a-f40e6ce9976c?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Aef9792f3-b882-4065-852a-f40e6ce9976c",
+    "location": "Riverwoods, IL",
+    "locations": [
+      "Riverwoods, IL"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "software_engineering",
+    "level": "director",
+    "skills": [
+      "Salesforce",
+      "observability",
+      "agentic workflows"
+    ],
+    "posted": "2026-12-01T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$17.4B valuation",
       "Public"
     ]
   },
@@ -5414,31 +6070,6 @@
     "companyBadges": [
       "TrueUp Remote 200",
       "$820M valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:90a105ae-c459-430c-8f82-358765ee5945",
-    "companyId": "company_e7be5e4ede08c17d09cd56d03799f8bf",
-    "company": "Wise",
-    "companyDomain": "wise.com",
-    "role": "Presales Consultant - Banks",
-    "applyUrl": "https://www.landed.jobs/jobs/90a105ae-c459-430c-8f82-358765ee5945?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A90a105ae-c459-430c-8f82-358765ee5945",
-    "location": "Austin, TX",
-    "locations": [
-      "Austin, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "complex sales"
-    ],
-    "posted": "2026-11-30T20:16:27.917Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$12.3B valuation",
-      "Public"
     ]
   },
   {
@@ -5696,12 +6327,63 @@
     ]
   },
   {
-    "dedupeKey": "job:6ade4aa1-9475-4a40-91a7-409bd9284024",
-    "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
-    "company": "Cisco",
-    "companyDomain": "cisco.com",
-    "role": "Technical Projects Systems Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/6ade4aa1-9475-4a40-91a7-409bd9284024?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A6ade4aa1-9475-4a40-91a7-409bd9284024",
+    "dedupeKey": "job:091ab7ad-84ac-4b75-98b7-0bf9563b1912",
+    "companyId": "company_2b00db9c2e2c3d6441160b132c1d4081",
+    "company": "Cadence",
+    "companyDomain": "cadence.com",
+    "role": "Sr Principal AE - Emulation",
+    "applyUrl": "https://www.landed.jobs/jobs/091ab7ad-84ac-4b75-98b7-0bf9563b1912?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A091ab7ad-84ac-4b75-98b7-0bf9563b1912",
+    "location": "San Jose, CA",
+    "locations": [
+      "San Jose, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "principal",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-11-30T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$93.6B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:163b17fb-650d-4241-b7d1-6a2d91c675ea",
+    "companyId": "company_c0df3da73ab6a4f316b6352d5ded4778",
+    "company": "HP",
+    "companyDomain": "hp.com",
+    "role": "Product and Solutions Technologist",
+    "applyUrl": "https://www.landed.jobs/jobs/163b17fb-650d-4241-b7d1-6a2d91c675ea?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A163b17fb-650d-4241-b7d1-6a2d91c675ea",
+    "location": "Corvallis, OR · Palo Alto, CA",
+    "locations": [
+      "Corvallis, OR",
+      "Palo Alto, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "staff",
+    "skills": [
+      "product strategy"
+    ],
+    "posted": "2026-11-30T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$24.9B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:26f33ded-e1d1-4f14-8526-83be67e816e8",
+    "companyId": "company_2b00db9c2e2c3d6441160b132c1d4081",
+    "company": "Cadence",
+    "companyDomain": "cadence.com",
+    "role": "Sr AE - DDR IC Design IP",
+    "applyUrl": "https://www.landed.jobs/jobs/26f33ded-e1d1-4f14-8526-83be67e816e8?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A26f33ded-e1d1-4f14-8526-83be67e816e8",
     "location": "San Jose, CA",
     "locations": [
       "San Jose, CA"
@@ -5710,11 +6392,159 @@
     "region": "us",
     "family": "developer_relations_solutions",
     "level": "senior",
+    "skills": [
+      "Python"
+    ],
+    "posted": "2026-11-30T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$93.6B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:59b83c29-3e18-4171-974b-b7824f5ac166",
+    "companyId": "company_c16fac952b7d6b36fbb53d5f5e61abf3",
+    "company": "Cohesity",
+    "companyDomain": "cohesity.com",
+    "role": "Manager, Sales Engineering - TOLA Commercial",
+    "applyUrl": "https://www.landed.jobs/jobs/59b83c29-3e18-4171-974b-b7824f5ac166?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A59b83c29-3e18-4171-974b-b7824f5ac166",
+    "location": "Illinois, IL · US",
+    "locations": [
+      "Illinois, IL",
+      "US"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
     "skills": [],
     "posted": "2026-11-30T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
+      "$3.7B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:8ea71789-543e-47e1-9c1d-82bec2af1168",
+    "companyId": "company_6c30eda6a0937246c560727512cf8afb",
+    "company": "CoStar Group",
+    "companyDomain": "costargroup.com",
+    "role": "Sales Engineer, Matterport - Atlanta, GA",
+    "applyUrl": "https://www.landed.jobs/jobs/8ea71789-543e-47e1-9c1d-82bec2af1168?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A8ea71789-543e-47e1-9c1d-82bec2af1168",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "JavaScript",
+      "GraphQL"
+    ],
+    "posted": "2026-11-30T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$11.7B valuation",
       "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:9e868e08-b9d5-400e-a5b0-382be05218b7",
+    "companyId": "company_ad4025c634174b7fd5bb39b779dc8b19",
+    "company": "Zebra Technologies",
+    "companyDomain": "zebra.com",
+    "role": "Sales Engineer - Healthcare (Remote Southeast)",
+    "applyUrl": "https://www.landed.jobs/jobs/9e868e08-b9d5-400e-a5b0-382be05218b7?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A9e868e08-b9d5-400e-a5b0-382be05218b7",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [],
+    "posted": "2026-11-30T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$14B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:9ed90346-59b9-4528-a431-ae88a7c40a86",
+    "companyId": "company_20751c6afb30b56e8243e199076331ba",
+    "company": "CDW",
+    "companyDomain": "cdw.com",
+    "role": "Solution Specialist - Data Center",
+    "applyUrl": "https://www.landed.jobs/jobs/9ed90346-59b9-4528-a431-ae88a7c40a86?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A9ed90346-59b9-4528-a431-ae88a7c40a86",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "sales_business_development",
+    "level": "mid",
+    "skills": [
+      "go"
+    ],
+    "posted": "2026-11-30T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$18.9B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:a9256093-95a4-4132-8faf-87a3d0530fe1",
+    "companyId": "company_6c30eda6a0937246c560727512cf8afb",
+    "company": "CoStar Group",
+    "companyDomain": "costargroup.com",
+    "role": "Sales Engineer, Matterport - Sunnyvale or San Francisco, CA",
+    "applyUrl": "https://www.landed.jobs/jobs/a9256093-95a4-4132-8faf-87a3d0530fe1?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Aa9256093-95a4-4132-8faf-87a3d0530fe1",
+    "location": "Sunnyvale, CA",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "JavaScript",
+      "GraphQL"
+    ],
+    "posted": "2026-11-30T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$11.7B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:ee2216fb-2957-49a5-8a58-4e7212070233",
+    "companyId": "company_c16fac952b7d6b36fbb53d5f5e61abf3",
+    "company": "Cohesity",
+    "companyDomain": "cohesity.com",
+    "role": "Sr. Manager, Sales Engineering - Federal/DOD",
+    "applyUrl": "https://www.landed.jobs/jobs/ee2216fb-2957-49a5-8a58-4e7212070233?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Aee2216fb-2957-49a5-8a58-4e7212070233",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-30T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$3.7B valuation"
     ]
   },
   {
@@ -5743,6 +6573,31 @@
     "companyBadges": [
       "$700M valuation",
       "Series B"
+    ]
+  },
+  {
+    "dedupeKey": "job:c3108969-0216-4989-bf98-b2d068b965c0",
+    "companyId": "company_80929f1f8ae945c803149bcea7ae6817",
+    "company": "Omnicom Group",
+    "companyDomain": "omc.com",
+    "role": "Solution Architect",
+    "applyUrl": "https://www.landed.jobs/jobs/c3108969-0216-4989-bf98-b2d068b965c0?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ac3108969-0216-4989-bf98-b2d068b965c0",
+    "location": "Addison, TX",
+    "locations": [
+      "Addison, TX"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "AWS",
+      "Azure"
+    ],
+    "posted": "2026-11-29T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
     ]
   },
   {
@@ -5818,6 +6673,28 @@
       "observability"
     ],
     "posted": "2026-11-27T05:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:5d20fd92-ba43-44f6-88b0-9361e1f7a439",
+    "companyId": "company_afeaace04b48c29218ee873b4fecc677",
+    "company": "Booz Allen Hamilton",
+    "companyDomain": "boozallen.com",
+    "role": "System Engineer, Senior",
+    "applyUrl": "https://www.landed.jobs/jobs/5d20fd92-ba43-44f6-88b0-9361e1f7a439?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A5d20fd92-ba43-44f6-88b0-9361e1f7a439",
+    "location": "Lexington, MA",
+    "locations": [
+      "Lexington, MA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-27T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
       "Public"
@@ -5977,31 +6854,6 @@
     ]
   },
   {
-    "dedupeKey": "job:0cc17e2f-1c05-4a94-94a5-c40db1b492d9",
-    "companyId": "company_e7be5e4ede08c17d09cd56d03799f8bf",
-    "company": "Wise",
-    "companyDomain": "wise.com",
-    "role": "Senior Presales Consultant - Online Platforms",
-    "applyUrl": "https://www.landed.jobs/jobs/0cc17e2f-1c05-4a94-94a5-c40db1b492d9?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A0cc17e2f-1c05-4a94-94a5-c40db1b492d9",
-    "location": "Austin, TX",
-    "locations": [
-      "Austin, TX"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "complex sales"
-    ],
-    "posted": "2026-11-25T05:16:19.492Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$12.3B valuation",
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:7c27c513-a04e-4056-aa27-fe51abf27e2d",
     "companyId": "company_b5290094d7c0113315eb78b712355fbf",
     "company": "Saviynt",
@@ -6134,29 +6986,6 @@
     ],
     "remote": "",
     "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-11-25T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:4087e1bf-ff68-40aa-b735-86a420b632a6",
-    "companyId": "company_0b0a2e208e003d9ffe3c5fae5c685c0c",
-    "company": "Medtronic",
-    "companyDomain": "medtronic.com",
-    "role": "Endoscopy Clinical Specialist - South Florida",
-    "applyUrl": "https://www.landed.jobs/jobs/4087e1bf-ff68-40aa-b735-86a420b632a6?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A4087e1bf-ff68-40aa-b735-86a420b632a6",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Fort Lauderdale, FL",
-      "Miami, FL"
-    ],
-    "remote": "remote",
-    "region": "remote",
     "family": "developer_relations_solutions",
     "level": "mid",
     "skills": [],
@@ -6347,28 +7176,6 @@
     ]
   },
   {
-    "dedupeKey": "job:d9702657-0073-4858-a152-cffca3734d80",
-    "companyId": "company_da51505795a3f650af3f7423264a3526",
-    "company": "Motorola Solutions",
-    "companyDomain": "motorolasolutions.com",
-    "role": "Solutions Architect - US Remote",
-    "applyUrl": "https://www.landed.jobs/jobs/d9702657-0073-4858-a152-cffca3734d80?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ad9702657-0073-4858-a152-cffca3734d80",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-25T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:4a1f0980-9898-41ce-8e37-07f0a103571b",
     "companyId": "company_21905049b00bc9149c512bbc795451f1",
     "company": "Anaplan",
@@ -6442,30 +7249,6 @@
     "companyBadges": [
       "$11B valuation",
       "Series E"
-    ]
-  },
-  {
-    "dedupeKey": "job:9d7bfa72-313e-46f3-abc5-5e5b4cb72719",
-    "companyId": "company_e7267cbc878d87f13c5b7b76554e0b0d",
-    "company": "Box",
-    "companyDomain": "box.com",
-    "role": "Mid-Market Solutions Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/9d7bfa72-313e-46f3-abc5-5e5b4cb72719?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A9d7bfa72-313e-46f3-abc5-5e5b4cb72719",
-    "location": "San Francisco, CA · Redwood City, CA",
-    "locations": [
-      "San Francisco, CA",
-      "Redwood City, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-11-24T17:49:01.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$4.4B valuation",
-      "Public"
     ]
   },
   {
@@ -6568,25 +7351,25 @@
     ]
   },
   {
-    "dedupeKey": "job:0a2d28e1-8375-4df0-b593-f292f52de452",
-    "companyId": "company_20751c6afb30b56e8243e199076331ba",
-    "company": "CDW",
-    "companyDomain": "cdw.com",
-    "role": "Managing Consultant Engineer - Managed Services",
-    "applyUrl": "https://www.landed.jobs/jobs/0a2d28e1-8375-4df0-b593-f292f52de452?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A0a2d28e1-8375-4df0-b593-f292f52de452",
-    "location": "🌐 Remote (US)",
+    "dedupeKey": "job:077bd1dd-4766-4650-b3f1-d4f332279197",
+    "companyId": "company_75f3d63182bdeeb6c00395e656dadafc",
+    "company": "FIS",
+    "companyDomain": "fisglobal.com",
+    "role": "Pre-Sales Solution Consultant, Network & Issuing Payments",
+    "applyUrl": "https://www.landed.jobs/jobs/077bd1dd-4766-4650-b3f1-d4f332279197?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A077bd1dd-4766-4650-b3f1-d4f332279197",
+    "location": "US",
     "locations": [
       "US"
     ],
-    "remote": "remote",
-    "region": "remote",
+    "remote": "",
+    "region": "us",
     "family": "developer_relations_solutions",
-    "level": "senior",
+    "level": "mid",
     "skills": [],
     "posted": "2026-11-24T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
-      "$18.9B valuation",
+      "$19.3B valuation",
       "Public"
     ]
   },
@@ -6613,24 +7396,26 @@
     ]
   },
   {
-    "dedupeKey": "job:1eb03315-2963-45fb-8894-75dd327186b9",
-    "companyId": "company_0b0a2e208e003d9ffe3c5fae5c685c0c",
-    "company": "Medtronic",
-    "companyDomain": "medtronic.com",
-    "role": "Clinical Specialist CRM - Denver",
-    "applyUrl": "https://www.landed.jobs/jobs/1eb03315-2963-45fb-8894-75dd327186b9?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A1eb03315-2963-45fb-8894-75dd327186b9",
-    "location": "Denver, CO",
+    "dedupeKey": "job:168bf2ac-326b-4412-8bc3-b3fa09980855",
+    "companyId": "company_84c33598585ab300e104a6fe98165004",
+    "company": "GlobalFoundries",
+    "companyDomain": "gf.com",
+    "role": "Member of Technical Staff- Field Application Engineering",
+    "applyUrl": "https://www.landed.jobs/jobs/168bf2ac-326b-4412-8bc3-b3fa09980855?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A168bf2ac-326b-4412-8bc3-b3fa09980855",
+    "location": "Austin, TX · Santa Clara, CA",
     "locations": [
-      "Denver, CO"
+      "Austin, TX",
+      "Santa Clara, CA"
     ],
     "remote": "",
     "region": "us",
-    "family": "sales_business_development",
+    "family": "developer_relations_solutions",
     "level": "senior",
     "skills": [],
     "posted": "2026-11-24T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
+      "$27.4B valuation",
       "Public"
     ]
   },
@@ -6704,27 +7489,27 @@
     ]
   },
   {
-    "dedupeKey": "job:5e271aa5-d758-4dc2-b338-fdca84fea661",
-    "companyId": "company_20751c6afb30b56e8243e199076331ba",
-    "company": "CDW",
-    "companyDomain": "cdw.com",
-    "role": "Principal Consulting Engineer - ServiceNow",
-    "applyUrl": "https://www.landed.jobs/jobs/5e271aa5-d758-4dc2-b338-fdca84fea661?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A5e271aa5-d758-4dc2-b338-fdca84fea661",
-    "location": "🌐 Remote (US)",
+    "dedupeKey": "job:5863eb1f-9c4e-422e-bb68-f0ecd4ca4d64",
+    "companyId": "company_afeaace04b48c29218ee873b4fecc677",
+    "company": "Booz Allen Hamilton",
+    "companyDomain": "boozallen.com",
+    "role": "Systems Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/5863eb1f-9c4e-422e-bb68-f0ecd4ca4d64?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A5863eb1f-9c4e-422e-bb68-f0ecd4ca4d64",
+    "location": "Warner Robins, GA · Norfolk, VA",
     "locations": [
-      "US"
+      "Warner Robins, GA",
+      "Norfolk, VA"
     ],
-    "remote": "remote",
-    "region": "remote",
+    "remote": "hybrid",
+    "region": "us",
     "family": "developer_relations_solutions",
-    "level": "principal",
+    "level": "mid",
     "skills": [
-      "go"
+      "TS"
     ],
     "posted": "2026-11-24T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
-      "$18.9B valuation",
       "Public"
     ]
   },
@@ -6766,25 +7551,63 @@
     ]
   },
   {
-    "dedupeKey": "job:90ee4a0e-72ba-4a67-ac95-247fd4a6fdcc",
-    "companyId": "company_0b0a2e208e003d9ffe3c5fae5c685c0c",
-    "company": "Medtronic",
-    "companyDomain": "medtronic.com",
-    "role": "Clinical Specialist CRM - Sacramento, CA",
-    "applyUrl": "https://www.landed.jobs/jobs/90ee4a0e-72ba-4a67-ac95-247fd4a6fdcc?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A90ee4a0e-72ba-4a67-ac95-247fd4a6fdcc",
-    "location": "Sacramento, CA",
+    "dedupeKey": "job:836a58df-2876-4604-a5cc-520669c946f7",
+    "companyId": "company_d4ed29c11d3e1867937f29b4a7b35de5",
+    "company": "RELX",
+    "companyDomain": "relx.com",
+    "role": "Sr Consulting/Principal Software Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/836a58df-2876-4604-a5cc-520669c946f7?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A836a58df-2876-4604-a5cc-520669c946f7",
+    "location": "Alpharetta, GA",
     "locations": [
-      "Sacramento, CA"
+      "Alpharetta, GA"
     ],
     "remote": "",
     "region": "us",
-    "family": "sales_business_development",
-    "level": "senior",
-    "skills": [],
+    "family": "software_engineering",
+    "level": "principal",
+    "skills": [
+      "Java",
+      "AWS",
+      "Azure",
+      "microservices",
+      "observability",
+      "Kubernetes",
+      "Docker",
+      "CI/CD",
+      "LLM",
+      "prompting"
+    ],
     "posted": "2026-11-24T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
+      "$61.5B valuation",
       "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:93bd3a9d-4fd2-4b52-8880-63a0f5a6b708",
+    "companyId": "company_8a0803fb8e3a80ce9027259a6a4703bc",
+    "company": "Mimecast",
+    "companyDomain": "mimecast.com",
+    "role": "Sales Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/93bd3a9d-4fd2-4b52-8880-63a0f5a6b708?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A93bd3a9d-4fd2-4b52-8880-63a0f5a6b708",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Massachusetts, MA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [
+      "Salesforce",
+      "Azure"
+    ],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$5.8B valuation",
+      "Series D"
     ]
   },
   {
@@ -6810,11 +7633,35 @@
     ]
   },
   {
+    "dedupeKey": "job:bbe1972c-f7c9-4bea-8a5c-41e6b59b6776",
+    "companyId": "company_8a0803fb8e3a80ce9027259a6a4703bc",
+    "company": "Mimecast",
+    "companyDomain": "mimecast.com",
+    "role": "Senior Sales Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/bbe1972c-f7c9-4bea-8a5c-41e6b59b6776?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Abbe1972c-f7c9-4bea-8a5c-41e6b59b6776",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "California, CA",
+      "Washington, WA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-11-24T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$5.8B valuation",
+      "Series D"
+    ]
+  },
+  {
     "dedupeKey": "job:ceb6a4f9-5e9f-40b6-9f1a-36f470e9b796",
     "companyId": "company_2b00db9c2e2c3d6441160b132c1d4081",
     "company": "Cadence",
     "companyDomain": "cadence.com",
-    "role": "Sr Application Engineer AE2",
+    "role": "IC Packaging, Sr AE",
     "applyUrl": "https://www.landed.jobs/jobs/ceb6a4f9-5e9f-40b6-9f1a-36f470e9b796?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Aceb6a4f9-5e9f-40b6-9f1a-36f470e9b796",
     "location": "San Jose, CA",
     "locations": [
@@ -6854,945 +7701,6 @@
     "companyTier": "B",
     "companyBadges": [
       "$3.7B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:da5c2b7b-1b25-4ee9-bb1e-439d95307e84",
-    "companyId": "company_20751c6afb30b56e8243e199076331ba",
-    "company": "CDW",
-    "companyDomain": "cdw.com",
-    "role": "Consulting Solution Architect - IBM Software Solutions",
-    "applyUrl": "https://www.landed.jobs/jobs/da5c2b7b-1b25-4ee9-bb1e-439d95307e84?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ada5c2b7b-1b25-4ee9-bb1e-439d95307e84",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "enterprise sales cycles"
-    ],
-    "posted": "2026-11-24T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$18.9B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:e990b602-a68e-4774-9c25-5d46bc884a76",
-    "companyId": "company_44fa6b50c755aac9f8df7257aaa72246",
-    "company": "Samsung",
-    "companyDomain": "samsung.com",
-    "role": "Sr. Manager, Technical Sales - OSS/NMS, Intelligent RAN, RIC & Autonomous Networks",
-    "applyUrl": "https://www.landed.jobs/jobs/e990b602-a68e-4774-9c25-5d46bc884a76?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ae990b602-a68e-4774-9c25-5d46bc884a76",
-    "location": "Berkeley Heights, NJ",
-    "locations": [
-      "Berkeley Heights, NJ"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "sales_business_development",
-    "level": "senior",
-    "skills": [
-      "LLM"
-    ],
-    "posted": "2026-11-24T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1.2T valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:4a6ad4b1-bd5a-4a1f-b936-d0100727ff8a",
-    "companyId": "company_b2cec97c4ab2309797bf15de3b70179f",
-    "company": "Sentry",
-    "companyDomain": "sentry.io",
-    "role": "Sales Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/4a6ad4b1-bd5a-4a1f-b936-d0100727ff8a?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A4a6ad4b1-bd5a-4a1f-b936-d0100727ff8a",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [
-      "React",
-      "React Native",
-      "Flutter",
-      "Python",
-      "JavaScript",
-      "Java",
-      "Swift",
-      "Go",
-      ".NET",
-      "Ruby"
-    ],
-    "posted": "2026-11-23T23:09:14.727Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$3B valuation",
-      "Series E"
-    ]
-  },
-  {
-    "dedupeKey": "job:2dc90214-d4c6-469c-b667-04f52b953d46",
-    "companyId": "company_8449deaf698f084ef9e527b134e4765d",
-    "company": "Vega",
-    "companyDomain": "vega.io",
-    "role": "Regional Sales Engineer, North Central",
-    "applyUrl": "https://www.landed.jobs/jobs/2dc90214-d4c6-469c-b667-04f52b953d46?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A2dc90214-d4c6-469c-b667-04f52b953d46",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "enterprise sales cycles"
-    ],
-    "posted": "2026-11-23T22:30:44.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$700M valuation",
-      "Series B"
-    ]
-  },
-  {
-    "dedupeKey": "job:40e6f01c-21e4-4a44-bf05-e1ae7a69461a",
-    "companyId": "company_75bfd51f25521a9f6db5e5e8b6b0fc4b",
-    "company": "BAE Systems",
-    "companyDomain": "baesystems.com",
-    "role": "Director – Solutions Architect",
-    "applyUrl": "https://www.landed.jobs/jobs/40e6f01c-21e4-4a44-bf05-e1ae7a69461a?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A40e6f01c-21e4-4a44-bf05-e1ae7a69461a",
-    "location": "McLean, VA · Sterling, VA",
-    "locations": [
-      "McLean, VA",
-      "Sterling, VA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "director",
-    "skills": [
-      "AWS",
-      "Azure"
-    ],
-    "posted": "2026-11-23T22:07:57.977Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:921cb60e-1ef4-438b-bedf-371375fdb83c",
-    "companyId": "company_6c65a9fe620c301adeaa5b7383d4bfe6",
-    "company": "Postscript",
-    "companyDomain": "postscript.io",
-    "role": "Sales Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/921cb60e-1ef4-438b-bedf-371375fdb83c?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A921cb60e-1ef4-438b-bedf-371375fdb83c",
-    "location": "🌐 Remote (Canada, US)",
-    "locations": [
-      "Remote",
-      "GTM"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [],
-    "posted": "2026-11-23T20:58:53.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "YC W19",
-      "Series C"
-    ]
-  },
-  {
-    "dedupeKey": "job:0b05660b-da3a-43f8-b68c-4e3379b1363d",
-    "companyId": "company_6dbbf975461d8ba0825f82bffb824e24",
-    "company": "TeamViewer",
-    "companyDomain": "teamviewer.com",
-    "role": "Senior Solutions Architect",
-    "applyUrl": "https://www.landed.jobs/jobs/0b05660b-da3a-43f8-b68c-4e3379b1363d?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A0b05660b-da3a-43f8-b68c-4e3379b1363d",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Tampa, FL"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-23T16:53:20.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1.1B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:4ece710e-7ded-4374-8ccc-98cdcb3cd58e",
-    "companyId": "company_8a2a099f86fbd1e25e4067a341b2ea35",
-    "company": "ServiceNow",
-    "companyDomain": "servicenow.com",
-    "role": "Sr Advisory Solution Consultant – Cyber Security & Risk",
-    "applyUrl": "https://www.landed.jobs/jobs/4ece710e-7ded-4374-8ccc-98cdcb3cd58e?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A4ece710e-7ded-4374-8ccc-98cdcb3cd58e",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Denver, CO"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "enterprise sales cycles",
-      "Python"
-    ],
-    "posted": "2026-11-23T16:51:22.748Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$115B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:c26a4e25-20ce-4ec5-9312-d80fcfd0fd13",
-    "companyId": "company_5e71c745e9b173cdc74762fae31f70b1",
-    "company": "Akamai Technologies",
-    "companyDomain": "akamai.com",
-    "role": "Senior Product Architect- Remote",
-    "applyUrl": "https://www.landed.jobs/jobs/c26a4e25-20ce-4ec5-9312-d80fcfd0fd13?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ac26a4e25-20ce-4ec5-9312-d80fcfd0fd13",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-23T16:36:56.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$15.1B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:99874291-552e-427a-8a38-bbcb348eb0bb",
-    "companyId": "company_8a2a099f86fbd1e25e4067a341b2ea35",
-    "company": "ServiceNow",
-    "companyDomain": "servicenow.com",
-    "role": "Sr Advisory Solution Consultant – Security, Identity & Exposure Management - Texas (Armis/Veza)",
-    "applyUrl": "https://www.landed.jobs/jobs/99874291-552e-427a-8a38-bbcb348eb0bb?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A99874291-552e-427a-8a38-bbcb348eb0bb",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Austin, TX"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "enterprise sales cycles",
-      "Python"
-    ],
-    "posted": "2026-11-23T15:40:38.824Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$115B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:82a3343b-eea0-46de-96f4-19f8d108e6ee",
-    "companyId": "company_f31599db003a2fac5f11ff69f0bb5d22",
-    "company": "Quantexa",
-    "companyDomain": "quantexa.com",
-    "role": "Data & AI Solution Architect - North America",
-    "applyUrl": "https://www.landed.jobs/jobs/82a3343b-eea0-46de-96f4-19f8d108e6ee?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A82a3343b-eea0-46de-96f4-19f8d108e6ee",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Boston, MA",
-      "New York City, NY"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [],
-    "posted": "2026-11-23T11:07:04.055Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$2.6B valuation",
-      "Series F"
-    ]
-  },
-  {
-    "dedupeKey": "job:5c693f2c-8f9e-487d-9acb-00bbf06e7e6d",
-    "companyId": "company_80ca3be7888c02329b03b84501cb830a",
-    "company": "Qualtrics",
-    "companyDomain": "qualtrics.com",
-    "role": "Senior Solution Consultant - FSI",
-    "applyUrl": "https://www.landed.jobs/jobs/5c693f2c-8f9e-487d-9acb-00bbf06e7e6d?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A5c693f2c-8f9e-487d-9acb-00bbf06e7e6d",
-    "location": "🌐 Remote (US, Canada)",
-    "locations": [
-      "US",
-      "Toronto, Canada"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-23T03:19:46.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$12.5B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:09d2f645-9d5f-4905-8b91-e2e4d089ed71",
-    "companyId": "company_03866735a7929b513430a27473f5caa7",
-    "company": "Fiserv",
-    "companyDomain": "fiserv.com",
-    "role": "Tech Lead Software Engineering Sr Advisor -Mainframe",
-    "applyUrl": "https://www.landed.jobs/jobs/09d2f645-9d5f-4905-8b91-e2e4d089ed71?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A09d2f645-9d5f-4905-8b91-e2e4d089ed71",
-    "location": "Omaha, NE · Berkeley Heights, NJ",
-    "locations": [
-      "Omaha, NE",
-      "Berkeley Heights, NJ"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "Java",
-      "CI/CD",
-      "AWS",
-      "Google Cloud",
-      "Azure",
-      "Python",
-      ".NET",
-      "Angular"
-    ],
-    "posted": "2026-11-23T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$28.8B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:20d26517-8dfe-4722-8b72-a477b482f5fe",
-    "companyId": "company_0b0a2e208e003d9ffe3c5fae5c685c0c",
-    "company": "Medtronic",
-    "companyDomain": "medtronic.com",
-    "role": "Clinical Specialist, Cranial & Spinal Technologies - Thousand Oaks/Ventura, CA",
-    "applyUrl": "https://www.landed.jobs/jobs/20d26517-8dfe-4722-8b72-a477b482f5fe?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A20d26517-8dfe-4722-8b72-a477b482f5fe",
-    "location": "Ventura, CA",
-    "locations": [
-      "Ventura, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "sales_business_development",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-23T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:26b23f12-182e-4072-828d-6d043ac39a68",
-    "companyId": "company_55c75470e87717e08d6ee6ad5871cef1",
-    "company": "Automation Anywhere",
-    "companyDomain": "automationanywhere.com",
-    "role": "Sr. Sales Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/26b23f12-182e-4072-828d-6d043ac39a68?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A26b23f12-182e-4072-828d-6d043ac39a68",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "AI agents",
-      "Python",
-      "JavaScript",
-      "Java"
-    ],
-    "posted": "2026-11-23T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$6.8B valuation",
-      "Late stage"
-    ]
-  },
-  {
-    "dedupeKey": "job:33ffee96-add9-4afa-a532-73af47652633",
-    "companyId": "company_9d61174c99bfe8e347abf2cf62b6ad55",
-    "company": "Trane Technologies",
-    "companyDomain": "tranetechnologies.com",
-    "role": "2027 Technical Sales Intern - Services",
-    "applyUrl": "https://www.landed.jobs/jobs/33ffee96-add9-4afa-a532-73af47652633?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A33ffee96-add9-4afa-a532-73af47652633",
-    "location": "San Diego, CA",
-    "locations": [
-      "San Diego, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "sales_business_development",
-    "level": "intern",
-    "skills": [],
-    "posted": "2026-11-23T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:4fa3c1f7-3fa7-468c-9803-117f28a1d03a",
-    "companyId": "company_20751c6afb30b56e8243e199076331ba",
-    "company": "CDW",
-    "companyDomain": "cdw.com",
-    "role": "Consulting Solution Architect – Power & Cooling",
-    "applyUrl": "https://www.landed.jobs/jobs/4fa3c1f7-3fa7-468c-9803-117f28a1d03a?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A4fa3c1f7-3fa7-468c-9803-117f28a1d03a",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-23T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$18.9B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:50b168b7-f629-4f2b-a945-e72ce54a2c09",
-    "companyId": "company_0b0a2e208e003d9ffe3c5fae5c685c0c",
-    "company": "Medtronic",
-    "companyDomain": "medtronic.com",
-    "role": "Clinical Specialist, Cranial & Spinal Technologies - Virginia Beach, VA",
-    "applyUrl": "https://www.landed.jobs/jobs/50b168b7-f629-4f2b-a945-e72ce54a2c09?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A50b168b7-f629-4f2b-a945-e72ce54a2c09",
-    "location": "Virginia Beach, VA",
-    "locations": [
-      "Virginia Beach, VA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-23T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:57c0a3c5-bf24-4672-8000-4f0c9f3aa696",
-    "companyId": "company_c0df3da73ab6a4f316b6352d5ded4778",
-    "company": "HP",
-    "companyDomain": "hp.com",
-    "role": "Solution Architect - Managed Services",
-    "applyUrl": "https://www.landed.jobs/jobs/57c0a3c5-bf24-4672-8000-4f0c9f3aa696?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A57c0a3c5-bf24-4672-8000-4f0c9f3aa696",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-23T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$24.9B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:64739e82-6bca-4e92-94d4-2a7604a096ed",
-    "companyId": "company_c9f11edc4e84b17e063df23e9ba34525",
-    "company": "SailPoint",
-    "companyDomain": "sailpoint.com",
-    "role": "Solution Architect",
-    "applyUrl": "https://www.landed.jobs/jobs/64739e82-6bca-4e92-94d4-2a7604a096ed?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A64739e82-6bca-4e92-94d4-2a7604a096ed",
-    "location": "US",
-    "locations": [
-      "US"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "Typescript",
-      "JavaScript",
-      "React",
-      "Angular",
-      "MySQL",
-      "MongoDB",
-      "Redis",
-      "Vue",
-      "usability testing"
-    ],
-    "posted": "2026-11-23T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$9.5B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:aa4e07b6-2b35-4d7b-ad12-d56e3a9f57b8",
-    "companyId": "company_56ad9432c3cd24bdd75c68396f2c7c15",
-    "company": "Microchip Technology",
-    "companyDomain": "microchip.com",
-    "role": "Engineer I- Applications",
-    "applyUrl": "https://www.landed.jobs/jobs/aa4e07b6-2b35-4d7b-ad12-d56e3a9f57b8?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Aaa4e07b6-2b35-4d7b-ad12-d56e3a9f57b8",
-    "location": "Austin, TX",
-    "locations": [
-      "Austin, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "entry",
-    "skills": [],
-    "posted": "2026-11-23T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$40.3B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:c62b2aab-9927-4ca5-a8ae-265423c6e0bd",
-    "companyId": "company_56ad9432c3cd24bdd75c68396f2c7c15",
-    "company": "Microchip Technology",
-    "companyDomain": "microchip.com",
-    "role": "Senior Engineer II - Applications",
-    "applyUrl": "https://www.landed.jobs/jobs/c62b2aab-9927-4ca5-a8ae-265423c6e0bd?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ac62b2aab-9927-4ca5-a8ae-265423c6e0bd",
-    "location": "San Jose, CA · Addison, TX",
-    "locations": [
-      "San Jose, CA",
-      "Addison, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-23T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$40.3B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:efd2a520-7e23-49cb-ba60-e781e0299038",
-    "companyId": "company_e41a97aa99e291b0a2e219a8605cd8ca",
-    "company": "Genesys",
-    "companyDomain": "genesys.com",
-    "role": "Professional Services Senior Principal Consultant",
-    "applyUrl": "https://www.landed.jobs/jobs/efd2a520-7e23-49cb-ba60-e781e0299038?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Aefd2a520-7e23-49cb-ba60-e781e0299038",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Indiana, PA",
-      "North Carolina, NC"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "principal",
-    "skills": [],
-    "posted": "2026-11-23T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$20B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:10000414-cceb-4465-a5cf-9ab4ff006587",
-    "companyId": "company_329a11ef0ed260e386501784ac672164",
-    "company": "Pirros",
-    "companyDomain": "pirros.com",
-    "role": "Forward Deployment Architect – AEC",
-    "applyUrl": "https://www.landed.jobs/jobs/10000414-cceb-4465-a5cf-9ab4ff006587?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A10000414-cceb-4465-a5cf-9ab4ff006587",
-    "location": "Los Angeles, CA",
-    "locations": [
-      "Los Angeles, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-22T02:26:30.226Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "YC W23",
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:01b3d32a-747e-4d23-a730-d70834fd302e",
-    "companyId": "company_dbbf47df8f3dfce30097651932d2950b",
-    "company": "SnapLogic",
-    "companyDomain": "snaplogic.com",
-    "role": "Senior Solutions Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/01b3d32a-747e-4d23-a730-d70834fd302e?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A01b3d32a-747e-4d23-a730-d70834fd302e",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "enterprise sales cycles",
-      "SQL",
-      "AWS",
-      "Azure",
-      "REST APIs",
-      "Python",
-      "JavaScript",
-      "Java"
-    ],
-    "posted": "2026-11-21T01:57:38.836Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1B valuation",
-      "Late stage"
-    ]
-  },
-  {
-    "dedupeKey": "job:a5813764-18cf-44ae-a488-d2b9cd2c30d5",
-    "companyId": "company_80ca3be7888c02329b03b84501cb830a",
-    "company": "Qualtrics",
-    "companyDomain": "qualtrics.com",
-    "role": "Senior Principal Solution Consultant",
-    "applyUrl": "https://www.landed.jobs/jobs/a5813764-18cf-44ae-a488-d2b9cd2c30d5?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Aa5813764-18cf-44ae-a488-d2b9cd2c30d5",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US",
-      "Provo, UT"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "principal",
-    "skills": [
-      "go"
-    ],
-    "posted": "2026-11-20T21:50:22.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$12.5B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:62f8c537-dcdb-424b-abf4-a9999d64583f",
-    "companyId": "company_8a2a099f86fbd1e25e4067a341b2ea35",
-    "company": "ServiceNow",
-    "companyDomain": "servicenow.com",
-    "role": "Staff AI Agent Engineer – Moveworks | Partner Success",
-    "applyUrl": "https://www.landed.jobs/jobs/62f8c537-dcdb-424b-abf4-a9999d64583f?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A62f8c537-dcdb-424b-abf4-a9999d64583f",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "staff",
-    "skills": [
-      "Python",
-      "JavaScript",
-      "Golang",
-      "AWS",
-      "Azure",
-      "REST APIs"
-    ],
-    "posted": "2026-11-20T21:34:46.329Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$115B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:47d822ee-24db-4644-ae86-22a2551dc04f",
-    "companyId": "company_8a2a099f86fbd1e25e4067a341b2ea35",
-    "company": "ServiceNow",
-    "companyDomain": "servicenow.com",
-    "role": "Cyber Advisory Solution Consultant",
-    "applyUrl": "https://www.landed.jobs/jobs/47d822ee-24db-4644-ae86-22a2551dc04f?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A47d822ee-24db-4644-ae86-22a2551dc04f",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Austin, TX"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "go"
-    ],
-    "posted": "2026-11-20T21:06:39.515Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$115B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:75deee35-4f0f-4b85-8104-13ed9a573823",
-    "companyId": "company_8a2a099f86fbd1e25e4067a341b2ea35",
-    "company": "ServiceNow",
-    "companyDomain": "servicenow.com",
-    "role": "Cyber Advisory Solution Consultant",
-    "applyUrl": "https://www.landed.jobs/jobs/75deee35-4f0f-4b85-8104-13ed9a573823?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A75deee35-4f0f-4b85-8104-13ed9a573823",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Chicago, IL"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "go"
-    ],
-    "posted": "2026-11-20T21:04:55.278Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$115B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:522e2b46-80fa-4801-ae4a-86246884af96",
-    "companyId": "company_5e71c745e9b173cdc74762fae31f70b1",
-    "company": "Akamai Technologies",
-    "companyDomain": "akamai.com",
-    "role": "Senior Solutions Architect",
-    "applyUrl": "https://www.landed.jobs/jobs/522e2b46-80fa-4801-ae4a-86246884af96?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A522e2b46-80fa-4801-ae4a-86246884af96",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "AWS",
-      "observability",
-      "Python",
-      "Java",
-      "Go",
-      "SQL"
-    ],
-    "posted": "2026-11-20T20:22:03.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$15.1B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:21216ce9-fc87-4d01-af2d-5044d6fc7d6e",
-    "companyId": "company_75bfd51f25521a9f6db5e5e8b6b0fc4b",
-    "company": "BAE Systems",
-    "companyDomain": "baesystems.com",
-    "role": "Software Engineering Lead (Hybrid)",
-    "applyUrl": "https://www.landed.jobs/jobs/21216ce9-fc87-4d01-af2d-5044d6fc7d6e?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A21216ce9-fc87-4d01-af2d-5044d6fc7d6e",
-    "location": "Hudson, NH",
-    "locations": [
-      "Hudson, NH"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "software_engineering",
-    "level": "staff",
-    "skills": [
-      "TS",
-      "C++",
-      "Docker",
-      "Rust"
-    ],
-    "posted": "2026-11-20T20:03:48.598Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:ed800d2b-4741-467a-ae58-f1fca5050fe7",
-    "companyId": "company_e96861c5e5152ede64618a0e277d9c81",
-    "company": "Charles Schwab",
-    "companyDomain": "schwab.com",
-    "role": "Director, Principal Architect - Application Architecture",
-    "applyUrl": "https://www.landed.jobs/jobs/ed800d2b-4741-467a-ae58-f1fca5050fe7?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Aed800d2b-4741-467a-ae58-f1fca5050fe7",
-    "location": "Southlake, TX · Austin, TX",
-    "locations": [
-      "Southlake, TX",
-      "Austin, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "director",
-    "skills": [],
-    "posted": "2026-11-20T20:00:32.908Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:f103fcd9-a031-4f5e-ab6b-f2efd39dda8f",
-    "companyId": "company_ff4b7edc9dcad53121a6330809d381c1",
-    "company": "NICE",
-    "companyDomain": "nice.com",
-    "role": "Solution Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/f103fcd9-a031-4f5e-ab6b-f2efd39dda8f?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Af103fcd9-a031-4f5e-ab6b-f2efd39dda8f",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-20T19:26:41.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$5.8B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:2abf98ae-47e9-4bd7-adb7-f2361d979aa9",
-    "companyId": "company_abb18c347e8359b8fad9de662c923998",
-    "company": "Tenable",
-    "companyDomain": "tenable.com",
-    "role": "Security Engineer (Pre-Sales) DFW Area",
-    "applyUrl": "https://www.landed.jobs/jobs/2abf98ae-47e9-4bd7-adb7-f2361d979aa9?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A2abf98ae-47e9-4bd7-adb7-f2361d979aa9",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Texas, TX"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "AWS",
-      "Google Cloud",
-      "Azure"
-    ],
-    "posted": "2026-11-20T19:09:29.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$3.6B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:440b7923-131e-4d46-a627-1c0f1d21cbee",
-    "companyId": "company_7179c7d5d3b27af7565b05dc11f577ac",
-    "company": "AbbVie",
-    "companyDomain": "abbvie.com",
-    "role": "Business Solutions Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/440b7923-131e-4d46-a627-1c0f1d21cbee?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A440b7923-131e-4d46-a627-1c0f1d21cbee",
-    "location": "North Chicago, IL",
-    "locations": [
-      "North Chicago, IL"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-20T18:40:37.585Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:492d592f-fbeb-4783-bb44-b88f84d078f8",
-    "companyId": "company_ea14ad64dbd79edcb3b39b729cdcb0ef",
-    "company": "Benchling",
-    "companyDomain": "benchling.com",
-    "role": "AI GTM Specialist, Model Hub",
-    "applyUrl": "https://www.landed.jobs/jobs/492d592f-fbeb-4783-bb44-b88f84d078f8?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3A492d592f-fbeb-4783-bb44-b88f84d078f8",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [
-      "Python"
-    ],
-    "posted": "2026-11-20T17:36:26.163Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$6.1B valuation",
-      "Series F"
-    ]
-  },
-  {
-    "dedupeKey": "job:d6b0d7ff-23d8-46ab-af8f-4108a296781a",
-    "companyId": "company_2412a11d937cd925979b43ccc383e95f",
-    "company": "Texas Instruments",
-    "companyDomain": "ti.com",
-    "role": "Applications Engineer | INT TRX",
-    "applyUrl": "https://www.landed.jobs/jobs/d6b0d7ff-23d8-46ab-af8f-4108a296781a?utm_source=github&utm_medium=referral&utm_campaign=github-solutions-engineer-and-architect-jobs&utm_content=job%3Ad6b0d7ff-23d8-46ab-af8f-4108a296781a",
-    "location": "Dallas, TX",
-    "locations": [
-      "Dallas, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [],
-    "posted": "2026-11-20T16:46:06.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
     ]
   }
 ]
